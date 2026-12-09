@@ -2,7 +2,7 @@
  "name": "Skills on AI",
  "url": "https://skills-on-ai.org/",
  "repository": "https://github.com/skills-on-ai/skills-on-ai",
- "skillCount": 1199,
+ "skillCount": 1409,
  "categories": [
   {
    "title": "Accessibility & inclusion",
@@ -4986,6 +4986,1481 @@
      "description": "Use when asked to write, explain, or debug general-purpose Zig code — explicit error handling and no hidden control flow, comptime, manual memory management with allocators — as a modern, safer alternative in the same low-level niche as c-programming.",
      "page": "https://skills-on-ai.org/skills/zig-programming/",
      "raw": "https://skills-on-ai.org/skills/zig-programming/SKILL.md"
+    }
+   ]
+  },
+  {
+   "title": "Software Engineering › Programming Language Conversion",
+   "skills": [
+    {
+     "name": "programming-from-c-into-cpp",
+     "title": "Programming From C Into Cpp",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from C into C++, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[c-programming]] and [[c-plus-plus-programming]] (writing the language itself), [[programming-from-cpp-into-c]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-c-into-cpp/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-c-into-cpp/SKILL.md"
+    },
+    {
+     "name": "programming-from-c-into-csharp",
+     "title": "Programming From C Into Csharp",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from C into C#, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[c-programming]] and [[c-sharp-programming]] (writing the language itself), [[programming-from-csharp-into-c]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-c-into-csharp/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-c-into-csharp/SKILL.md"
+    },
+    {
+     "name": "programming-from-c-into-delphi",
+     "title": "Programming From C Into Delphi",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from C into Delphi, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[c-programming]] and [[delphi-programming]] (writing the language itself), [[programming-from-delphi-into-c]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-c-into-delphi/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-c-into-delphi/SKILL.md"
+    },
+    {
+     "name": "programming-from-c-into-elixir",
+     "title": "Programming From C Into Elixir",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from C into Elixir, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[c-programming]] (writing the language itself), [[programming-from-elixir-into-c]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-c-into-elixir/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-c-into-elixir/SKILL.md"
+    },
+    {
+     "name": "programming-from-c-into-go",
+     "title": "Programming From C Into Go",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from C into Go, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[c-programming]] and [[go-programming]] (writing the language itself), [[programming-from-go-into-c]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-c-into-go/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-c-into-go/SKILL.md"
+    },
+    {
+     "name": "programming-from-c-into-java",
+     "title": "Programming From C Into Java",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from C into Java, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[c-programming]] (writing the language itself), [[programming-from-java-into-c]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-c-into-java/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-c-into-java/SKILL.md"
+    },
+    {
+     "name": "programming-from-c-into-javascript",
+     "title": "Programming From C Into JavaScript",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from C into JavaScript, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[c-programming]] and [[javascript-programming]] (writing the language itself), [[programming-from-javascript-into-c]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-c-into-javascript/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-c-into-javascript/SKILL.md"
+    },
+    {
+     "name": "programming-from-c-into-kotlin",
+     "title": "Programming From C Into Kotlin",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from C into Kotlin, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[c-programming]] and [[kotlin-programming]] (writing the language itself), [[programming-from-kotlin-into-c]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-c-into-kotlin/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-c-into-kotlin/SKILL.md"
+    },
+    {
+     "name": "programming-from-c-into-python",
+     "title": "Programming From C Into Python",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from C into Python, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[c-programming]] and [[python-programming]] (writing the language itself), [[programming-from-python-into-c]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-c-into-python/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-c-into-python/SKILL.md"
+    },
+    {
+     "name": "programming-from-c-into-ruby",
+     "title": "Programming From C Into Ruby",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from C into Ruby, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[c-programming]] (writing the language itself), [[programming-from-ruby-into-c]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-c-into-ruby/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-c-into-ruby/SKILL.md"
+    },
+    {
+     "name": "programming-from-c-into-rust",
+     "title": "Programming From C Into Rust",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from C into Rust, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[c-programming]] and [[rust-programming]] (writing the language itself), [[programming-from-rust-into-c]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-c-into-rust/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-c-into-rust/SKILL.md"
+    },
+    {
+     "name": "programming-from-c-into-swift",
+     "title": "Programming From C Into Swift",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from C into Swift, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[c-programming]] and [[swift-programming]] (writing the language itself), [[programming-from-swift-into-c]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-c-into-swift/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-c-into-swift/SKILL.md"
+    },
+    {
+     "name": "programming-from-c-into-typescript",
+     "title": "Programming From C Into TypeScript",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from C into TypeScript, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[c-programming]] and [[typescript-programming]] (writing the language itself), [[programming-from-typescript-into-c]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-c-into-typescript/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-c-into-typescript/SKILL.md"
+    },
+    {
+     "name": "programming-from-c-into-zig",
+     "title": "Programming From C Into Zig",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from C into Zig, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[c-programming]] and [[zig-programming]] (writing the language itself), [[programming-from-zig-into-c]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-c-into-zig/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-c-into-zig/SKILL.md"
+    },
+    {
+     "name": "programming-from-cpp-into-c",
+     "title": "Programming From Cpp Into C",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from C++ into C, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[c-plus-plus-programming]] and [[c-programming]] (writing the language itself), [[programming-from-c-into-cpp]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-cpp-into-c/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-cpp-into-c/SKILL.md"
+    },
+    {
+     "name": "programming-from-cpp-into-csharp",
+     "title": "Programming From Cpp Into Csharp",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from C++ into C#, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[c-plus-plus-programming]] and [[c-sharp-programming]] (writing the language itself), [[programming-from-csharp-into-cpp]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-cpp-into-csharp/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-cpp-into-csharp/SKILL.md"
+    },
+    {
+     "name": "programming-from-cpp-into-delphi",
+     "title": "Programming From Cpp Into Delphi",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from C++ into Delphi, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[c-plus-plus-programming]] and [[delphi-programming]] (writing the language itself), [[programming-from-delphi-into-cpp]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-cpp-into-delphi/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-cpp-into-delphi/SKILL.md"
+    },
+    {
+     "name": "programming-from-cpp-into-elixir",
+     "title": "Programming From Cpp Into Elixir",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from C++ into Elixir, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[c-plus-plus-programming]] (writing the language itself), [[programming-from-elixir-into-cpp]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-cpp-into-elixir/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-cpp-into-elixir/SKILL.md"
+    },
+    {
+     "name": "programming-from-cpp-into-go",
+     "title": "Programming From Cpp Into Go",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from C++ into Go, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[c-plus-plus-programming]] and [[go-programming]] (writing the language itself), [[programming-from-go-into-cpp]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-cpp-into-go/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-cpp-into-go/SKILL.md"
+    },
+    {
+     "name": "programming-from-cpp-into-java",
+     "title": "Programming From Cpp Into Java",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from C++ into Java, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[c-plus-plus-programming]] (writing the language itself), [[programming-from-java-into-cpp]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-cpp-into-java/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-cpp-into-java/SKILL.md"
+    },
+    {
+     "name": "programming-from-cpp-into-javascript",
+     "title": "Programming From Cpp Into JavaScript",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from C++ into JavaScript, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[c-plus-plus-programming]] and [[javascript-programming]] (writing the language itself), [[programming-from-javascript-into-cpp]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-cpp-into-javascript/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-cpp-into-javascript/SKILL.md"
+    },
+    {
+     "name": "programming-from-cpp-into-kotlin",
+     "title": "Programming From Cpp Into Kotlin",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from C++ into Kotlin, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[c-plus-plus-programming]] and [[kotlin-programming]] (writing the language itself), [[programming-from-kotlin-into-cpp]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-cpp-into-kotlin/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-cpp-into-kotlin/SKILL.md"
+    },
+    {
+     "name": "programming-from-cpp-into-python",
+     "title": "Programming From Cpp Into Python",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from C++ into Python, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[c-plus-plus-programming]] and [[python-programming]] (writing the language itself), [[programming-from-python-into-cpp]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-cpp-into-python/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-cpp-into-python/SKILL.md"
+    },
+    {
+     "name": "programming-from-cpp-into-ruby",
+     "title": "Programming From Cpp Into Ruby",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from C++ into Ruby, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[c-plus-plus-programming]] (writing the language itself), [[programming-from-ruby-into-cpp]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-cpp-into-ruby/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-cpp-into-ruby/SKILL.md"
+    },
+    {
+     "name": "programming-from-cpp-into-rust",
+     "title": "Programming From Cpp Into Rust",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from C++ into Rust, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[c-plus-plus-programming]] and [[rust-programming]] (writing the language itself), [[programming-from-rust-into-cpp]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-cpp-into-rust/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-cpp-into-rust/SKILL.md"
+    },
+    {
+     "name": "programming-from-cpp-into-swift",
+     "title": "Programming From Cpp Into Swift",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from C++ into Swift, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[c-plus-plus-programming]] and [[swift-programming]] (writing the language itself), [[programming-from-swift-into-cpp]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-cpp-into-swift/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-cpp-into-swift/SKILL.md"
+    },
+    {
+     "name": "programming-from-cpp-into-typescript",
+     "title": "Programming From Cpp Into TypeScript",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from C++ into TypeScript, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[c-plus-plus-programming]] and [[typescript-programming]] (writing the language itself), [[programming-from-typescript-into-cpp]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-cpp-into-typescript/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-cpp-into-typescript/SKILL.md"
+    },
+    {
+     "name": "programming-from-cpp-into-zig",
+     "title": "Programming From Cpp Into Zig",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from C++ into Zig, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[c-plus-plus-programming]] and [[zig-programming]] (writing the language itself), [[programming-from-zig-into-cpp]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-cpp-into-zig/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-cpp-into-zig/SKILL.md"
+    },
+    {
+     "name": "programming-from-csharp-into-c",
+     "title": "Programming From Csharp Into C",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from C# into C, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[c-sharp-programming]] and [[c-programming]] (writing the language itself), [[programming-from-c-into-csharp]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-csharp-into-c/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-csharp-into-c/SKILL.md"
+    },
+    {
+     "name": "programming-from-csharp-into-cpp",
+     "title": "Programming From Csharp Into Cpp",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from C# into C++, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[c-sharp-programming]] and [[c-plus-plus-programming]] (writing the language itself), [[programming-from-cpp-into-csharp]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-csharp-into-cpp/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-csharp-into-cpp/SKILL.md"
+    },
+    {
+     "name": "programming-from-csharp-into-delphi",
+     "title": "Programming From Csharp Into Delphi",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from C# into Delphi, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[c-sharp-programming]] and [[delphi-programming]] (writing the language itself), [[programming-from-delphi-into-csharp]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-csharp-into-delphi/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-csharp-into-delphi/SKILL.md"
+    },
+    {
+     "name": "programming-from-csharp-into-elixir",
+     "title": "Programming From Csharp Into Elixir",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from C# into Elixir, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[c-sharp-programming]] (writing the language itself), [[programming-from-elixir-into-csharp]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-csharp-into-elixir/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-csharp-into-elixir/SKILL.md"
+    },
+    {
+     "name": "programming-from-csharp-into-go",
+     "title": "Programming From Csharp Into Go",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from C# into Go, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[c-sharp-programming]] and [[go-programming]] (writing the language itself), [[programming-from-go-into-csharp]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-csharp-into-go/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-csharp-into-go/SKILL.md"
+    },
+    {
+     "name": "programming-from-csharp-into-java",
+     "title": "Programming From Csharp Into Java",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from C# into Java, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[c-sharp-programming]] (writing the language itself), [[programming-from-java-into-csharp]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-csharp-into-java/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-csharp-into-java/SKILL.md"
+    },
+    {
+     "name": "programming-from-csharp-into-javascript",
+     "title": "Programming From Csharp Into JavaScript",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from C# into JavaScript, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[c-sharp-programming]] and [[javascript-programming]] (writing the language itself), [[programming-from-javascript-into-csharp]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-csharp-into-javascript/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-csharp-into-javascript/SKILL.md"
+    },
+    {
+     "name": "programming-from-csharp-into-kotlin",
+     "title": "Programming From Csharp Into Kotlin",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from C# into Kotlin, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[c-sharp-programming]] and [[kotlin-programming]] (writing the language itself), [[programming-from-kotlin-into-csharp]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-csharp-into-kotlin/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-csharp-into-kotlin/SKILL.md"
+    },
+    {
+     "name": "programming-from-csharp-into-python",
+     "title": "Programming From Csharp Into Python",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from C# into Python, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[c-sharp-programming]] and [[python-programming]] (writing the language itself), [[programming-from-python-into-csharp]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-csharp-into-python/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-csharp-into-python/SKILL.md"
+    },
+    {
+     "name": "programming-from-csharp-into-ruby",
+     "title": "Programming From Csharp Into Ruby",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from C# into Ruby, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[c-sharp-programming]] (writing the language itself), [[programming-from-ruby-into-csharp]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-csharp-into-ruby/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-csharp-into-ruby/SKILL.md"
+    },
+    {
+     "name": "programming-from-csharp-into-rust",
+     "title": "Programming From Csharp Into Rust",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from C# into Rust, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[c-sharp-programming]] and [[rust-programming]] (writing the language itself), [[programming-from-rust-into-csharp]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-csharp-into-rust/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-csharp-into-rust/SKILL.md"
+    },
+    {
+     "name": "programming-from-csharp-into-swift",
+     "title": "Programming From Csharp Into Swift",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from C# into Swift, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[c-sharp-programming]] and [[swift-programming]] (writing the language itself), [[programming-from-swift-into-csharp]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-csharp-into-swift/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-csharp-into-swift/SKILL.md"
+    },
+    {
+     "name": "programming-from-csharp-into-typescript",
+     "title": "Programming From Csharp Into TypeScript",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from C# into TypeScript, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[c-sharp-programming]] and [[typescript-programming]] (writing the language itself), [[programming-from-typescript-into-csharp]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-csharp-into-typescript/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-csharp-into-typescript/SKILL.md"
+    },
+    {
+     "name": "programming-from-csharp-into-zig",
+     "title": "Programming From Csharp Into Zig",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from C# into Zig, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[c-sharp-programming]] and [[zig-programming]] (writing the language itself), [[programming-from-zig-into-csharp]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-csharp-into-zig/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-csharp-into-zig/SKILL.md"
+    },
+    {
+     "name": "programming-from-delphi-into-c",
+     "title": "Programming From Delphi Into C",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Delphi into C, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[delphi-programming]] and [[c-programming]] (writing the language itself), [[programming-from-c-into-delphi]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-delphi-into-c/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-delphi-into-c/SKILL.md"
+    },
+    {
+     "name": "programming-from-delphi-into-cpp",
+     "title": "Programming From Delphi Into Cpp",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Delphi into C++, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[delphi-programming]] and [[c-plus-plus-programming]] (writing the language itself), [[programming-from-cpp-into-delphi]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-delphi-into-cpp/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-delphi-into-cpp/SKILL.md"
+    },
+    {
+     "name": "programming-from-delphi-into-csharp",
+     "title": "Programming From Delphi Into Csharp",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Delphi into C#, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[delphi-programming]] and [[c-sharp-programming]] (writing the language itself), [[programming-from-csharp-into-delphi]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-delphi-into-csharp/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-delphi-into-csharp/SKILL.md"
+    },
+    {
+     "name": "programming-from-delphi-into-elixir",
+     "title": "Programming From Delphi Into Elixir",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Delphi into Elixir, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[delphi-programming]] (writing the language itself), [[programming-from-elixir-into-delphi]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-delphi-into-elixir/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-delphi-into-elixir/SKILL.md"
+    },
+    {
+     "name": "programming-from-delphi-into-go",
+     "title": "Programming From Delphi Into Go",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Delphi into Go, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[delphi-programming]] and [[go-programming]] (writing the language itself), [[programming-from-go-into-delphi]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-delphi-into-go/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-delphi-into-go/SKILL.md"
+    },
+    {
+     "name": "programming-from-delphi-into-java",
+     "title": "Programming From Delphi Into Java",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Delphi into Java, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[delphi-programming]] (writing the language itself), [[programming-from-java-into-delphi]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-delphi-into-java/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-delphi-into-java/SKILL.md"
+    },
+    {
+     "name": "programming-from-delphi-into-javascript",
+     "title": "Programming From Delphi Into JavaScript",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Delphi into JavaScript, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[delphi-programming]] and [[javascript-programming]] (writing the language itself), [[programming-from-javascript-into-delphi]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-delphi-into-javascript/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-delphi-into-javascript/SKILL.md"
+    },
+    {
+     "name": "programming-from-delphi-into-kotlin",
+     "title": "Programming From Delphi Into Kotlin",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Delphi into Kotlin, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[delphi-programming]] and [[kotlin-programming]] (writing the language itself), [[programming-from-kotlin-into-delphi]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-delphi-into-kotlin/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-delphi-into-kotlin/SKILL.md"
+    },
+    {
+     "name": "programming-from-delphi-into-python",
+     "title": "Programming From Delphi Into Python",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Delphi into Python, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[delphi-programming]] and [[python-programming]] (writing the language itself), [[programming-from-python-into-delphi]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-delphi-into-python/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-delphi-into-python/SKILL.md"
+    },
+    {
+     "name": "programming-from-delphi-into-ruby",
+     "title": "Programming From Delphi Into Ruby",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Delphi into Ruby, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[delphi-programming]] (writing the language itself), [[programming-from-ruby-into-delphi]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-delphi-into-ruby/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-delphi-into-ruby/SKILL.md"
+    },
+    {
+     "name": "programming-from-delphi-into-rust",
+     "title": "Programming From Delphi Into Rust",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Delphi into Rust, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[delphi-programming]] and [[rust-programming]] (writing the language itself), [[programming-from-rust-into-delphi]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-delphi-into-rust/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-delphi-into-rust/SKILL.md"
+    },
+    {
+     "name": "programming-from-delphi-into-swift",
+     "title": "Programming From Delphi Into Swift",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Delphi into Swift, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[delphi-programming]] and [[swift-programming]] (writing the language itself), [[programming-from-swift-into-delphi]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-delphi-into-swift/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-delphi-into-swift/SKILL.md"
+    },
+    {
+     "name": "programming-from-delphi-into-typescript",
+     "title": "Programming From Delphi Into TypeScript",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Delphi into TypeScript, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[delphi-programming]] and [[typescript-programming]] (writing the language itself), [[programming-from-typescript-into-delphi]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-delphi-into-typescript/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-delphi-into-typescript/SKILL.md"
+    },
+    {
+     "name": "programming-from-delphi-into-zig",
+     "title": "Programming From Delphi Into Zig",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Delphi into Zig, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[delphi-programming]] and [[zig-programming]] (writing the language itself), [[programming-from-zig-into-delphi]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-delphi-into-zig/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-delphi-into-zig/SKILL.md"
+    },
+    {
+     "name": "programming-from-elixir-into-c",
+     "title": "Programming From Elixir Into C",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Elixir into C, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[c-programming]] (writing the language itself), [[programming-from-c-into-elixir]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-elixir-into-c/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-elixir-into-c/SKILL.md"
+    },
+    {
+     "name": "programming-from-elixir-into-cpp",
+     "title": "Programming From Elixir Into Cpp",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Elixir into C++, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[c-plus-plus-programming]] (writing the language itself), [[programming-from-cpp-into-elixir]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-elixir-into-cpp/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-elixir-into-cpp/SKILL.md"
+    },
+    {
+     "name": "programming-from-elixir-into-csharp",
+     "title": "Programming From Elixir Into Csharp",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Elixir into C#, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[c-sharp-programming]] (writing the language itself), [[programming-from-csharp-into-elixir]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-elixir-into-csharp/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-elixir-into-csharp/SKILL.md"
+    },
+    {
+     "name": "programming-from-elixir-into-delphi",
+     "title": "Programming From Elixir Into Delphi",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Elixir into Delphi, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[delphi-programming]] (writing the language itself), [[programming-from-delphi-into-elixir]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-elixir-into-delphi/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-elixir-into-delphi/SKILL.md"
+    },
+    {
+     "name": "programming-from-elixir-into-go",
+     "title": "Programming From Elixir Into Go",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Elixir into Go, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[go-programming]] (writing the language itself), [[programming-from-go-into-elixir]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-elixir-into-go/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-elixir-into-go/SKILL.md"
+    },
+    {
+     "name": "programming-from-elixir-into-java",
+     "title": "Programming From Elixir Into Java",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Elixir into Java, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from  (writing the language itself), [[programming-from-java-into-elixir]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-elixir-into-java/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-elixir-into-java/SKILL.md"
+    },
+    {
+     "name": "programming-from-elixir-into-javascript",
+     "title": "Programming From Elixir Into JavaScript",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Elixir into JavaScript, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[javascript-programming]] (writing the language itself), [[programming-from-javascript-into-elixir]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-elixir-into-javascript/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-elixir-into-javascript/SKILL.md"
+    },
+    {
+     "name": "programming-from-elixir-into-kotlin",
+     "title": "Programming From Elixir Into Kotlin",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Elixir into Kotlin, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[kotlin-programming]] (writing the language itself), [[programming-from-kotlin-into-elixir]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-elixir-into-kotlin/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-elixir-into-kotlin/SKILL.md"
+    },
+    {
+     "name": "programming-from-elixir-into-python",
+     "title": "Programming From Elixir Into Python",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Elixir into Python, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[python-programming]] (writing the language itself), [[programming-from-python-into-elixir]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-elixir-into-python/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-elixir-into-python/SKILL.md"
+    },
+    {
+     "name": "programming-from-elixir-into-ruby",
+     "title": "Programming From Elixir Into Ruby",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Elixir into Ruby, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from  (writing the language itself), [[programming-from-ruby-into-elixir]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-elixir-into-ruby/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-elixir-into-ruby/SKILL.md"
+    },
+    {
+     "name": "programming-from-elixir-into-rust",
+     "title": "Programming From Elixir Into Rust",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Elixir into Rust, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[rust-programming]] (writing the language itself), [[programming-from-rust-into-elixir]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-elixir-into-rust/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-elixir-into-rust/SKILL.md"
+    },
+    {
+     "name": "programming-from-elixir-into-swift",
+     "title": "Programming From Elixir Into Swift",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Elixir into Swift, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[swift-programming]] (writing the language itself), [[programming-from-swift-into-elixir]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-elixir-into-swift/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-elixir-into-swift/SKILL.md"
+    },
+    {
+     "name": "programming-from-elixir-into-typescript",
+     "title": "Programming From Elixir Into TypeScript",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Elixir into TypeScript, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[typescript-programming]] (writing the language itself), [[programming-from-typescript-into-elixir]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-elixir-into-typescript/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-elixir-into-typescript/SKILL.md"
+    },
+    {
+     "name": "programming-from-elixir-into-zig",
+     "title": "Programming From Elixir Into Zig",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Elixir into Zig, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[zig-programming]] (writing the language itself), [[programming-from-zig-into-elixir]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-elixir-into-zig/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-elixir-into-zig/SKILL.md"
+    },
+    {
+     "name": "programming-from-go-into-c",
+     "title": "Programming From Go Into C",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Go into C, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[go-programming]] and [[c-programming]] (writing the language itself), [[programming-from-c-into-go]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-go-into-c/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-go-into-c/SKILL.md"
+    },
+    {
+     "name": "programming-from-go-into-cpp",
+     "title": "Programming From Go Into Cpp",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Go into C++, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[go-programming]] and [[c-plus-plus-programming]] (writing the language itself), [[programming-from-cpp-into-go]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-go-into-cpp/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-go-into-cpp/SKILL.md"
+    },
+    {
+     "name": "programming-from-go-into-csharp",
+     "title": "Programming From Go Into Csharp",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Go into C#, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[go-programming]] and [[c-sharp-programming]] (writing the language itself), [[programming-from-csharp-into-go]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-go-into-csharp/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-go-into-csharp/SKILL.md"
+    },
+    {
+     "name": "programming-from-go-into-delphi",
+     "title": "Programming From Go Into Delphi",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Go into Delphi, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[go-programming]] and [[delphi-programming]] (writing the language itself), [[programming-from-delphi-into-go]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-go-into-delphi/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-go-into-delphi/SKILL.md"
+    },
+    {
+     "name": "programming-from-go-into-elixir",
+     "title": "Programming From Go Into Elixir",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Go into Elixir, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[go-programming]] (writing the language itself), [[programming-from-elixir-into-go]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-go-into-elixir/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-go-into-elixir/SKILL.md"
+    },
+    {
+     "name": "programming-from-go-into-java",
+     "title": "Programming From Go Into Java",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Go into Java, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[go-programming]] (writing the language itself), [[programming-from-java-into-go]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-go-into-java/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-go-into-java/SKILL.md"
+    },
+    {
+     "name": "programming-from-go-into-javascript",
+     "title": "Programming From Go Into JavaScript",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Go into JavaScript, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[go-programming]] and [[javascript-programming]] (writing the language itself), [[programming-from-javascript-into-go]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-go-into-javascript/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-go-into-javascript/SKILL.md"
+    },
+    {
+     "name": "programming-from-go-into-kotlin",
+     "title": "Programming From Go Into Kotlin",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Go into Kotlin, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[go-programming]] and [[kotlin-programming]] (writing the language itself), [[programming-from-kotlin-into-go]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-go-into-kotlin/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-go-into-kotlin/SKILL.md"
+    },
+    {
+     "name": "programming-from-go-into-python",
+     "title": "Programming From Go Into Python",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Go into Python, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[go-programming]] and [[python-programming]] (writing the language itself), [[programming-from-python-into-go]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-go-into-python/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-go-into-python/SKILL.md"
+    },
+    {
+     "name": "programming-from-go-into-ruby",
+     "title": "Programming From Go Into Ruby",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Go into Ruby, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[go-programming]] (writing the language itself), [[programming-from-ruby-into-go]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-go-into-ruby/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-go-into-ruby/SKILL.md"
+    },
+    {
+     "name": "programming-from-go-into-rust",
+     "title": "Programming From Go Into Rust",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Go into Rust, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[go-programming]] and [[rust-programming]] (writing the language itself), [[programming-from-rust-into-go]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-go-into-rust/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-go-into-rust/SKILL.md"
+    },
+    {
+     "name": "programming-from-go-into-swift",
+     "title": "Programming From Go Into Swift",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Go into Swift, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[go-programming]] and [[swift-programming]] (writing the language itself), [[programming-from-swift-into-go]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-go-into-swift/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-go-into-swift/SKILL.md"
+    },
+    {
+     "name": "programming-from-go-into-typescript",
+     "title": "Programming From Go Into TypeScript",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Go into TypeScript, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[go-programming]] and [[typescript-programming]] (writing the language itself), [[programming-from-typescript-into-go]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-go-into-typescript/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-go-into-typescript/SKILL.md"
+    },
+    {
+     "name": "programming-from-go-into-zig",
+     "title": "Programming From Go Into Zig",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Go into Zig, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[go-programming]] and [[zig-programming]] (writing the language itself), [[programming-from-zig-into-go]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-go-into-zig/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-go-into-zig/SKILL.md"
+    },
+    {
+     "name": "programming-from-java-into-c",
+     "title": "Programming From Java Into C",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Java into C, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[c-programming]] (writing the language itself), [[programming-from-c-into-java]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-java-into-c/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-java-into-c/SKILL.md"
+    },
+    {
+     "name": "programming-from-java-into-cpp",
+     "title": "Programming From Java Into Cpp",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Java into C++, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[c-plus-plus-programming]] (writing the language itself), [[programming-from-cpp-into-java]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-java-into-cpp/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-java-into-cpp/SKILL.md"
+    },
+    {
+     "name": "programming-from-java-into-csharp",
+     "title": "Programming From Java Into Csharp",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Java into C#, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[c-sharp-programming]] (writing the language itself), [[programming-from-csharp-into-java]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-java-into-csharp/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-java-into-csharp/SKILL.md"
+    },
+    {
+     "name": "programming-from-java-into-delphi",
+     "title": "Programming From Java Into Delphi",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Java into Delphi, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[delphi-programming]] (writing the language itself), [[programming-from-delphi-into-java]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-java-into-delphi/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-java-into-delphi/SKILL.md"
+    },
+    {
+     "name": "programming-from-java-into-elixir",
+     "title": "Programming From Java Into Elixir",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Java into Elixir, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from  (writing the language itself), [[programming-from-elixir-into-java]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-java-into-elixir/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-java-into-elixir/SKILL.md"
+    },
+    {
+     "name": "programming-from-java-into-go",
+     "title": "Programming From Java Into Go",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Java into Go, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[go-programming]] (writing the language itself), [[programming-from-go-into-java]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-java-into-go/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-java-into-go/SKILL.md"
+    },
+    {
+     "name": "programming-from-java-into-javascript",
+     "title": "Programming From Java Into JavaScript",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Java into JavaScript, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[javascript-programming]] (writing the language itself), [[programming-from-javascript-into-java]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-java-into-javascript/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-java-into-javascript/SKILL.md"
+    },
+    {
+     "name": "programming-from-java-into-kotlin",
+     "title": "Programming From Java Into Kotlin",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Java into Kotlin, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[kotlin-programming]] (writing the language itself), [[programming-from-kotlin-into-java]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-java-into-kotlin/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-java-into-kotlin/SKILL.md"
+    },
+    {
+     "name": "programming-from-java-into-python",
+     "title": "Programming From Java Into Python",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Java into Python, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[python-programming]] (writing the language itself), [[programming-from-python-into-java]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-java-into-python/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-java-into-python/SKILL.md"
+    },
+    {
+     "name": "programming-from-java-into-ruby",
+     "title": "Programming From Java Into Ruby",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Java into Ruby, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from  (writing the language itself), [[programming-from-ruby-into-java]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-java-into-ruby/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-java-into-ruby/SKILL.md"
+    },
+    {
+     "name": "programming-from-java-into-rust",
+     "title": "Programming From Java Into Rust",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Java into Rust, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[rust-programming]] (writing the language itself), [[programming-from-rust-into-java]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-java-into-rust/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-java-into-rust/SKILL.md"
+    },
+    {
+     "name": "programming-from-java-into-swift",
+     "title": "Programming From Java Into Swift",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Java into Swift, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[swift-programming]] (writing the language itself), [[programming-from-swift-into-java]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-java-into-swift/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-java-into-swift/SKILL.md"
+    },
+    {
+     "name": "programming-from-java-into-typescript",
+     "title": "Programming From Java Into TypeScript",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Java into TypeScript, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[typescript-programming]] (writing the language itself), [[programming-from-typescript-into-java]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-java-into-typescript/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-java-into-typescript/SKILL.md"
+    },
+    {
+     "name": "programming-from-java-into-zig",
+     "title": "Programming From Java Into Zig",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Java into Zig, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[zig-programming]] (writing the language itself), [[programming-from-zig-into-java]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-java-into-zig/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-java-into-zig/SKILL.md"
+    },
+    {
+     "name": "programming-from-javascript-into-c",
+     "title": "Programming From JavaScript Into C",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from JavaScript into C, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[javascript-programming]] and [[c-programming]] (writing the language itself), [[programming-from-c-into-javascript]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-javascript-into-c/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-javascript-into-c/SKILL.md"
+    },
+    {
+     "name": "programming-from-javascript-into-cpp",
+     "title": "Programming From JavaScript Into Cpp",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from JavaScript into C++, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[javascript-programming]] and [[c-plus-plus-programming]] (writing the language itself), [[programming-from-cpp-into-javascript]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-javascript-into-cpp/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-javascript-into-cpp/SKILL.md"
+    },
+    {
+     "name": "programming-from-javascript-into-csharp",
+     "title": "Programming From JavaScript Into Csharp",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from JavaScript into C#, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[javascript-programming]] and [[c-sharp-programming]] (writing the language itself), [[programming-from-csharp-into-javascript]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-javascript-into-csharp/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-javascript-into-csharp/SKILL.md"
+    },
+    {
+     "name": "programming-from-javascript-into-delphi",
+     "title": "Programming From JavaScript Into Delphi",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from JavaScript into Delphi, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[javascript-programming]] and [[delphi-programming]] (writing the language itself), [[programming-from-delphi-into-javascript]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-javascript-into-delphi/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-javascript-into-delphi/SKILL.md"
+    },
+    {
+     "name": "programming-from-javascript-into-elixir",
+     "title": "Programming From JavaScript Into Elixir",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from JavaScript into Elixir, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[javascript-programming]] (writing the language itself), [[programming-from-elixir-into-javascript]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-javascript-into-elixir/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-javascript-into-elixir/SKILL.md"
+    },
+    {
+     "name": "programming-from-javascript-into-go",
+     "title": "Programming From JavaScript Into Go",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from JavaScript into Go, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[javascript-programming]] and [[go-programming]] (writing the language itself), [[programming-from-go-into-javascript]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-javascript-into-go/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-javascript-into-go/SKILL.md"
+    },
+    {
+     "name": "programming-from-javascript-into-java",
+     "title": "Programming From JavaScript Into Java",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from JavaScript into Java, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[javascript-programming]] (writing the language itself), [[programming-from-java-into-javascript]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-javascript-into-java/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-javascript-into-java/SKILL.md"
+    },
+    {
+     "name": "programming-from-javascript-into-kotlin",
+     "title": "Programming From JavaScript Into Kotlin",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from JavaScript into Kotlin, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[javascript-programming]] and [[kotlin-programming]] (writing the language itself), [[programming-from-kotlin-into-javascript]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-javascript-into-kotlin/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-javascript-into-kotlin/SKILL.md"
+    },
+    {
+     "name": "programming-from-javascript-into-python",
+     "title": "Programming From JavaScript Into Python",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from JavaScript into Python, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[javascript-programming]] and [[python-programming]] (writing the language itself), [[programming-from-python-into-javascript]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-javascript-into-python/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-javascript-into-python/SKILL.md"
+    },
+    {
+     "name": "programming-from-javascript-into-ruby",
+     "title": "Programming From JavaScript Into Ruby",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from JavaScript into Ruby, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[javascript-programming]] (writing the language itself), [[programming-from-ruby-into-javascript]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-javascript-into-ruby/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-javascript-into-ruby/SKILL.md"
+    },
+    {
+     "name": "programming-from-javascript-into-rust",
+     "title": "Programming From JavaScript Into Rust",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from JavaScript into Rust, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[javascript-programming]] and [[rust-programming]] (writing the language itself), [[programming-from-rust-into-javascript]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-javascript-into-rust/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-javascript-into-rust/SKILL.md"
+    },
+    {
+     "name": "programming-from-javascript-into-swift",
+     "title": "Programming From JavaScript Into Swift",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from JavaScript into Swift, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[javascript-programming]] and [[swift-programming]] (writing the language itself), [[programming-from-swift-into-javascript]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-javascript-into-swift/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-javascript-into-swift/SKILL.md"
+    },
+    {
+     "name": "programming-from-javascript-into-typescript",
+     "title": "Programming From JavaScript Into TypeScript",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from JavaScript into TypeScript, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[javascript-programming]] and [[typescript-programming]] (writing the language itself), [[programming-from-typescript-into-javascript]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-javascript-into-typescript/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-javascript-into-typescript/SKILL.md"
+    },
+    {
+     "name": "programming-from-javascript-into-zig",
+     "title": "Programming From JavaScript Into Zig",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from JavaScript into Zig, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[javascript-programming]] and [[zig-programming]] (writing the language itself), [[programming-from-zig-into-javascript]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-javascript-into-zig/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-javascript-into-zig/SKILL.md"
+    },
+    {
+     "name": "programming-from-kotlin-into-c",
+     "title": "Programming From Kotlin Into C",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Kotlin into C, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[kotlin-programming]] and [[c-programming]] (writing the language itself), [[programming-from-c-into-kotlin]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-kotlin-into-c/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-kotlin-into-c/SKILL.md"
+    },
+    {
+     "name": "programming-from-kotlin-into-cpp",
+     "title": "Programming From Kotlin Into Cpp",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Kotlin into C++, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[kotlin-programming]] and [[c-plus-plus-programming]] (writing the language itself), [[programming-from-cpp-into-kotlin]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-kotlin-into-cpp/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-kotlin-into-cpp/SKILL.md"
+    },
+    {
+     "name": "programming-from-kotlin-into-csharp",
+     "title": "Programming From Kotlin Into Csharp",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Kotlin into C#, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[kotlin-programming]] and [[c-sharp-programming]] (writing the language itself), [[programming-from-csharp-into-kotlin]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-kotlin-into-csharp/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-kotlin-into-csharp/SKILL.md"
+    },
+    {
+     "name": "programming-from-kotlin-into-delphi",
+     "title": "Programming From Kotlin Into Delphi",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Kotlin into Delphi, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[kotlin-programming]] and [[delphi-programming]] (writing the language itself), [[programming-from-delphi-into-kotlin]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-kotlin-into-delphi/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-kotlin-into-delphi/SKILL.md"
+    },
+    {
+     "name": "programming-from-kotlin-into-elixir",
+     "title": "Programming From Kotlin Into Elixir",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Kotlin into Elixir, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[kotlin-programming]] (writing the language itself), [[programming-from-elixir-into-kotlin]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-kotlin-into-elixir/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-kotlin-into-elixir/SKILL.md"
+    },
+    {
+     "name": "programming-from-kotlin-into-go",
+     "title": "Programming From Kotlin Into Go",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Kotlin into Go, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[kotlin-programming]] and [[go-programming]] (writing the language itself), [[programming-from-go-into-kotlin]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-kotlin-into-go/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-kotlin-into-go/SKILL.md"
+    },
+    {
+     "name": "programming-from-kotlin-into-java",
+     "title": "Programming From Kotlin Into Java",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Kotlin into Java, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[kotlin-programming]] (writing the language itself), [[programming-from-java-into-kotlin]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-kotlin-into-java/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-kotlin-into-java/SKILL.md"
+    },
+    {
+     "name": "programming-from-kotlin-into-javascript",
+     "title": "Programming From Kotlin Into JavaScript",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Kotlin into JavaScript, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[kotlin-programming]] and [[javascript-programming]] (writing the language itself), [[programming-from-javascript-into-kotlin]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-kotlin-into-javascript/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-kotlin-into-javascript/SKILL.md"
+    },
+    {
+     "name": "programming-from-kotlin-into-python",
+     "title": "Programming From Kotlin Into Python",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Kotlin into Python, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[kotlin-programming]] and [[python-programming]] (writing the language itself), [[programming-from-python-into-kotlin]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-kotlin-into-python/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-kotlin-into-python/SKILL.md"
+    },
+    {
+     "name": "programming-from-kotlin-into-ruby",
+     "title": "Programming From Kotlin Into Ruby",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Kotlin into Ruby, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[kotlin-programming]] (writing the language itself), [[programming-from-ruby-into-kotlin]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-kotlin-into-ruby/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-kotlin-into-ruby/SKILL.md"
+    },
+    {
+     "name": "programming-from-kotlin-into-rust",
+     "title": "Programming From Kotlin Into Rust",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Kotlin into Rust, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[kotlin-programming]] and [[rust-programming]] (writing the language itself), [[programming-from-rust-into-kotlin]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-kotlin-into-rust/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-kotlin-into-rust/SKILL.md"
+    },
+    {
+     "name": "programming-from-kotlin-into-swift",
+     "title": "Programming From Kotlin Into Swift",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Kotlin into Swift, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[kotlin-programming]] and [[swift-programming]] (writing the language itself), [[programming-from-swift-into-kotlin]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-kotlin-into-swift/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-kotlin-into-swift/SKILL.md"
+    },
+    {
+     "name": "programming-from-kotlin-into-typescript",
+     "title": "Programming From Kotlin Into TypeScript",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Kotlin into TypeScript, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[kotlin-programming]] and [[typescript-programming]] (writing the language itself), [[programming-from-typescript-into-kotlin]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-kotlin-into-typescript/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-kotlin-into-typescript/SKILL.md"
+    },
+    {
+     "name": "programming-from-kotlin-into-zig",
+     "title": "Programming From Kotlin Into Zig",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Kotlin into Zig, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[kotlin-programming]] and [[zig-programming]] (writing the language itself), [[programming-from-zig-into-kotlin]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-kotlin-into-zig/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-kotlin-into-zig/SKILL.md"
+    },
+    {
+     "name": "programming-from-python-into-c",
+     "title": "Programming From Python Into C",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Python into C, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[python-programming]] and [[c-programming]] (writing the language itself), [[programming-from-c-into-python]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-python-into-c/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-python-into-c/SKILL.md"
+    },
+    {
+     "name": "programming-from-python-into-cpp",
+     "title": "Programming From Python Into Cpp",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Python into C++, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[python-programming]] and [[c-plus-plus-programming]] (writing the language itself), [[programming-from-cpp-into-python]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-python-into-cpp/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-python-into-cpp/SKILL.md"
+    },
+    {
+     "name": "programming-from-python-into-csharp",
+     "title": "Programming From Python Into Csharp",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Python into C#, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[python-programming]] and [[c-sharp-programming]] (writing the language itself), [[programming-from-csharp-into-python]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-python-into-csharp/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-python-into-csharp/SKILL.md"
+    },
+    {
+     "name": "programming-from-python-into-delphi",
+     "title": "Programming From Python Into Delphi",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Python into Delphi, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[python-programming]] and [[delphi-programming]] (writing the language itself), [[programming-from-delphi-into-python]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-python-into-delphi/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-python-into-delphi/SKILL.md"
+    },
+    {
+     "name": "programming-from-python-into-elixir",
+     "title": "Programming From Python Into Elixir",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Python into Elixir, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[python-programming]] (writing the language itself), [[programming-from-elixir-into-python]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-python-into-elixir/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-python-into-elixir/SKILL.md"
+    },
+    {
+     "name": "programming-from-python-into-go",
+     "title": "Programming From Python Into Go",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Python into Go, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[python-programming]] and [[go-programming]] (writing the language itself), [[programming-from-go-into-python]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-python-into-go/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-python-into-go/SKILL.md"
+    },
+    {
+     "name": "programming-from-python-into-java",
+     "title": "Programming From Python Into Java",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Python into Java, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[python-programming]] (writing the language itself), [[programming-from-java-into-python]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-python-into-java/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-python-into-java/SKILL.md"
+    },
+    {
+     "name": "programming-from-python-into-javascript",
+     "title": "Programming From Python Into JavaScript",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Python into JavaScript, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[python-programming]] and [[javascript-programming]] (writing the language itself), [[programming-from-javascript-into-python]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-python-into-javascript/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-python-into-javascript/SKILL.md"
+    },
+    {
+     "name": "programming-from-python-into-kotlin",
+     "title": "Programming From Python Into Kotlin",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Python into Kotlin, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[python-programming]] and [[kotlin-programming]] (writing the language itself), [[programming-from-kotlin-into-python]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-python-into-kotlin/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-python-into-kotlin/SKILL.md"
+    },
+    {
+     "name": "programming-from-python-into-ruby",
+     "title": "Programming From Python Into Ruby",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Python into Ruby, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[python-programming]] (writing the language itself), [[programming-from-ruby-into-python]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-python-into-ruby/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-python-into-ruby/SKILL.md"
+    },
+    {
+     "name": "programming-from-python-into-rust",
+     "title": "Programming From Python Into Rust",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Python into Rust, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[python-programming]] and [[rust-programming]] (writing the language itself), [[programming-from-rust-into-python]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-python-into-rust/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-python-into-rust/SKILL.md"
+    },
+    {
+     "name": "programming-from-python-into-swift",
+     "title": "Programming From Python Into Swift",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Python into Swift, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[python-programming]] and [[swift-programming]] (writing the language itself), [[programming-from-swift-into-python]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-python-into-swift/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-python-into-swift/SKILL.md"
+    },
+    {
+     "name": "programming-from-python-into-typescript",
+     "title": "Programming From Python Into TypeScript",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Python into TypeScript, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[python-programming]] and [[typescript-programming]] (writing the language itself), [[programming-from-typescript-into-python]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-python-into-typescript/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-python-into-typescript/SKILL.md"
+    },
+    {
+     "name": "programming-from-python-into-zig",
+     "title": "Programming From Python Into Zig",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Python into Zig, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[python-programming]] and [[zig-programming]] (writing the language itself), [[programming-from-zig-into-python]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-python-into-zig/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-python-into-zig/SKILL.md"
+    },
+    {
+     "name": "programming-from-ruby-into-c",
+     "title": "Programming From Ruby Into C",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Ruby into C, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[c-programming]] (writing the language itself), [[programming-from-c-into-ruby]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-ruby-into-c/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-ruby-into-c/SKILL.md"
+    },
+    {
+     "name": "programming-from-ruby-into-cpp",
+     "title": "Programming From Ruby Into Cpp",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Ruby into C++, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[c-plus-plus-programming]] (writing the language itself), [[programming-from-cpp-into-ruby]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-ruby-into-cpp/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-ruby-into-cpp/SKILL.md"
+    },
+    {
+     "name": "programming-from-ruby-into-csharp",
+     "title": "Programming From Ruby Into Csharp",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Ruby into C#, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[c-sharp-programming]] (writing the language itself), [[programming-from-csharp-into-ruby]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-ruby-into-csharp/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-ruby-into-csharp/SKILL.md"
+    },
+    {
+     "name": "programming-from-ruby-into-delphi",
+     "title": "Programming From Ruby Into Delphi",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Ruby into Delphi, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[delphi-programming]] (writing the language itself), [[programming-from-delphi-into-ruby]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-ruby-into-delphi/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-ruby-into-delphi/SKILL.md"
+    },
+    {
+     "name": "programming-from-ruby-into-elixir",
+     "title": "Programming From Ruby Into Elixir",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Ruby into Elixir, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from  (writing the language itself), [[programming-from-elixir-into-ruby]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-ruby-into-elixir/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-ruby-into-elixir/SKILL.md"
+    },
+    {
+     "name": "programming-from-ruby-into-go",
+     "title": "Programming From Ruby Into Go",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Ruby into Go, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[go-programming]] (writing the language itself), [[programming-from-go-into-ruby]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-ruby-into-go/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-ruby-into-go/SKILL.md"
+    },
+    {
+     "name": "programming-from-ruby-into-java",
+     "title": "Programming From Ruby Into Java",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Ruby into Java, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from  (writing the language itself), [[programming-from-java-into-ruby]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-ruby-into-java/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-ruby-into-java/SKILL.md"
+    },
+    {
+     "name": "programming-from-ruby-into-javascript",
+     "title": "Programming From Ruby Into JavaScript",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Ruby into JavaScript, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[javascript-programming]] (writing the language itself), [[programming-from-javascript-into-ruby]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-ruby-into-javascript/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-ruby-into-javascript/SKILL.md"
+    },
+    {
+     "name": "programming-from-ruby-into-kotlin",
+     "title": "Programming From Ruby Into Kotlin",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Ruby into Kotlin, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[kotlin-programming]] (writing the language itself), [[programming-from-kotlin-into-ruby]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-ruby-into-kotlin/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-ruby-into-kotlin/SKILL.md"
+    },
+    {
+     "name": "programming-from-ruby-into-python",
+     "title": "Programming From Ruby Into Python",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Ruby into Python, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[python-programming]] (writing the language itself), [[programming-from-python-into-ruby]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-ruby-into-python/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-ruby-into-python/SKILL.md"
+    },
+    {
+     "name": "programming-from-ruby-into-rust",
+     "title": "Programming From Ruby Into Rust",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Ruby into Rust, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[rust-programming]] (writing the language itself), [[programming-from-rust-into-ruby]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-ruby-into-rust/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-ruby-into-rust/SKILL.md"
+    },
+    {
+     "name": "programming-from-ruby-into-swift",
+     "title": "Programming From Ruby Into Swift",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Ruby into Swift, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[swift-programming]] (writing the language itself), [[programming-from-swift-into-ruby]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-ruby-into-swift/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-ruby-into-swift/SKILL.md"
+    },
+    {
+     "name": "programming-from-ruby-into-typescript",
+     "title": "Programming From Ruby Into TypeScript",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Ruby into TypeScript, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[typescript-programming]] (writing the language itself), [[programming-from-typescript-into-ruby]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-ruby-into-typescript/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-ruby-into-typescript/SKILL.md"
+    },
+    {
+     "name": "programming-from-ruby-into-zig",
+     "title": "Programming From Ruby Into Zig",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Ruby into Zig, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[zig-programming]] (writing the language itself), [[programming-from-zig-into-ruby]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-ruby-into-zig/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-ruby-into-zig/SKILL.md"
+    },
+    {
+     "name": "programming-from-rust-into-c",
+     "title": "Programming From Rust Into C",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Rust into C, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[rust-programming]] and [[c-programming]] (writing the language itself), [[programming-from-c-into-rust]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-rust-into-c/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-rust-into-c/SKILL.md"
+    },
+    {
+     "name": "programming-from-rust-into-cpp",
+     "title": "Programming From Rust Into Cpp",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Rust into C++, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[rust-programming]] and [[c-plus-plus-programming]] (writing the language itself), [[programming-from-cpp-into-rust]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-rust-into-cpp/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-rust-into-cpp/SKILL.md"
+    },
+    {
+     "name": "programming-from-rust-into-csharp",
+     "title": "Programming From Rust Into Csharp",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Rust into C#, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[rust-programming]] and [[c-sharp-programming]] (writing the language itself), [[programming-from-csharp-into-rust]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-rust-into-csharp/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-rust-into-csharp/SKILL.md"
+    },
+    {
+     "name": "programming-from-rust-into-delphi",
+     "title": "Programming From Rust Into Delphi",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Rust into Delphi, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[rust-programming]] and [[delphi-programming]] (writing the language itself), [[programming-from-delphi-into-rust]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-rust-into-delphi/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-rust-into-delphi/SKILL.md"
+    },
+    {
+     "name": "programming-from-rust-into-elixir",
+     "title": "Programming From Rust Into Elixir",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Rust into Elixir, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[rust-programming]] (writing the language itself), [[programming-from-elixir-into-rust]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-rust-into-elixir/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-rust-into-elixir/SKILL.md"
+    },
+    {
+     "name": "programming-from-rust-into-go",
+     "title": "Programming From Rust Into Go",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Rust into Go, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[rust-programming]] and [[go-programming]] (writing the language itself), [[programming-from-go-into-rust]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-rust-into-go/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-rust-into-go/SKILL.md"
+    },
+    {
+     "name": "programming-from-rust-into-java",
+     "title": "Programming From Rust Into Java",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Rust into Java, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[rust-programming]] (writing the language itself), [[programming-from-java-into-rust]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-rust-into-java/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-rust-into-java/SKILL.md"
+    },
+    {
+     "name": "programming-from-rust-into-javascript",
+     "title": "Programming From Rust Into JavaScript",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Rust into JavaScript, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[rust-programming]] and [[javascript-programming]] (writing the language itself), [[programming-from-javascript-into-rust]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-rust-into-javascript/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-rust-into-javascript/SKILL.md"
+    },
+    {
+     "name": "programming-from-rust-into-kotlin",
+     "title": "Programming From Rust Into Kotlin",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Rust into Kotlin, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[rust-programming]] and [[kotlin-programming]] (writing the language itself), [[programming-from-kotlin-into-rust]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-rust-into-kotlin/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-rust-into-kotlin/SKILL.md"
+    },
+    {
+     "name": "programming-from-rust-into-python",
+     "title": "Programming From Rust Into Python",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Rust into Python, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[rust-programming]] and [[python-programming]] (writing the language itself), [[programming-from-python-into-rust]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-rust-into-python/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-rust-into-python/SKILL.md"
+    },
+    {
+     "name": "programming-from-rust-into-ruby",
+     "title": "Programming From Rust Into Ruby",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Rust into Ruby, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[rust-programming]] (writing the language itself), [[programming-from-ruby-into-rust]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-rust-into-ruby/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-rust-into-ruby/SKILL.md"
+    },
+    {
+     "name": "programming-from-rust-into-swift",
+     "title": "Programming From Rust Into Swift",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Rust into Swift, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[rust-programming]] and [[swift-programming]] (writing the language itself), [[programming-from-swift-into-rust]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-rust-into-swift/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-rust-into-swift/SKILL.md"
+    },
+    {
+     "name": "programming-from-rust-into-typescript",
+     "title": "Programming From Rust Into TypeScript",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Rust into TypeScript, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[rust-programming]] and [[typescript-programming]] (writing the language itself), [[programming-from-typescript-into-rust]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-rust-into-typescript/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-rust-into-typescript/SKILL.md"
+    },
+    {
+     "name": "programming-from-rust-into-zig",
+     "title": "Programming From Rust Into Zig",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Rust into Zig, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[rust-programming]] and [[zig-programming]] (writing the language itself), [[programming-from-zig-into-rust]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-rust-into-zig/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-rust-into-zig/SKILL.md"
+    },
+    {
+     "name": "programming-from-swift-into-c",
+     "title": "Programming From Swift Into C",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Swift into C, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[swift-programming]] and [[c-programming]] (writing the language itself), [[programming-from-c-into-swift]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-swift-into-c/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-swift-into-c/SKILL.md"
+    },
+    {
+     "name": "programming-from-swift-into-cpp",
+     "title": "Programming From Swift Into Cpp",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Swift into C++, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[swift-programming]] and [[c-plus-plus-programming]] (writing the language itself), [[programming-from-cpp-into-swift]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-swift-into-cpp/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-swift-into-cpp/SKILL.md"
+    },
+    {
+     "name": "programming-from-swift-into-csharp",
+     "title": "Programming From Swift Into Csharp",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Swift into C#, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[swift-programming]] and [[c-sharp-programming]] (writing the language itself), [[programming-from-csharp-into-swift]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-swift-into-csharp/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-swift-into-csharp/SKILL.md"
+    },
+    {
+     "name": "programming-from-swift-into-delphi",
+     "title": "Programming From Swift Into Delphi",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Swift into Delphi, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[swift-programming]] and [[delphi-programming]] (writing the language itself), [[programming-from-delphi-into-swift]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-swift-into-delphi/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-swift-into-delphi/SKILL.md"
+    },
+    {
+     "name": "programming-from-swift-into-elixir",
+     "title": "Programming From Swift Into Elixir",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Swift into Elixir, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[swift-programming]] (writing the language itself), [[programming-from-elixir-into-swift]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-swift-into-elixir/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-swift-into-elixir/SKILL.md"
+    },
+    {
+     "name": "programming-from-swift-into-go",
+     "title": "Programming From Swift Into Go",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Swift into Go, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[swift-programming]] and [[go-programming]] (writing the language itself), [[programming-from-go-into-swift]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-swift-into-go/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-swift-into-go/SKILL.md"
+    },
+    {
+     "name": "programming-from-swift-into-java",
+     "title": "Programming From Swift Into Java",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Swift into Java, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[swift-programming]] (writing the language itself), [[programming-from-java-into-swift]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-swift-into-java/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-swift-into-java/SKILL.md"
+    },
+    {
+     "name": "programming-from-swift-into-javascript",
+     "title": "Programming From Swift Into JavaScript",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Swift into JavaScript, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[swift-programming]] and [[javascript-programming]] (writing the language itself), [[programming-from-javascript-into-swift]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-swift-into-javascript/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-swift-into-javascript/SKILL.md"
+    },
+    {
+     "name": "programming-from-swift-into-kotlin",
+     "title": "Programming From Swift Into Kotlin",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Swift into Kotlin, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[swift-programming]] and [[kotlin-programming]] (writing the language itself), [[programming-from-kotlin-into-swift]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-swift-into-kotlin/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-swift-into-kotlin/SKILL.md"
+    },
+    {
+     "name": "programming-from-swift-into-python",
+     "title": "Programming From Swift Into Python",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Swift into Python, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[swift-programming]] and [[python-programming]] (writing the language itself), [[programming-from-python-into-swift]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-swift-into-python/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-swift-into-python/SKILL.md"
+    },
+    {
+     "name": "programming-from-swift-into-ruby",
+     "title": "Programming From Swift Into Ruby",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Swift into Ruby, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[swift-programming]] (writing the language itself), [[programming-from-ruby-into-swift]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-swift-into-ruby/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-swift-into-ruby/SKILL.md"
+    },
+    {
+     "name": "programming-from-swift-into-rust",
+     "title": "Programming From Swift Into Rust",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Swift into Rust, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[swift-programming]] and [[rust-programming]] (writing the language itself), [[programming-from-rust-into-swift]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-swift-into-rust/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-swift-into-rust/SKILL.md"
+    },
+    {
+     "name": "programming-from-swift-into-typescript",
+     "title": "Programming From Swift Into TypeScript",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Swift into TypeScript, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[swift-programming]] and [[typescript-programming]] (writing the language itself), [[programming-from-typescript-into-swift]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-swift-into-typescript/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-swift-into-typescript/SKILL.md"
+    },
+    {
+     "name": "programming-from-swift-into-zig",
+     "title": "Programming From Swift Into Zig",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Swift into Zig, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[swift-programming]] and [[zig-programming]] (writing the language itself), [[programming-from-zig-into-swift]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-swift-into-zig/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-swift-into-zig/SKILL.md"
+    },
+    {
+     "name": "programming-from-typescript-into-c",
+     "title": "Programming From TypeScript Into C",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from TypeScript into C, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[typescript-programming]] and [[c-programming]] (writing the language itself), [[programming-from-c-into-typescript]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-typescript-into-c/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-typescript-into-c/SKILL.md"
+    },
+    {
+     "name": "programming-from-typescript-into-cpp",
+     "title": "Programming From TypeScript Into Cpp",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from TypeScript into C++, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[typescript-programming]] and [[c-plus-plus-programming]] (writing the language itself), [[programming-from-cpp-into-typescript]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-typescript-into-cpp/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-typescript-into-cpp/SKILL.md"
+    },
+    {
+     "name": "programming-from-typescript-into-csharp",
+     "title": "Programming From TypeScript Into Csharp",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from TypeScript into C#, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[typescript-programming]] and [[c-sharp-programming]] (writing the language itself), [[programming-from-csharp-into-typescript]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-typescript-into-csharp/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-typescript-into-csharp/SKILL.md"
+    },
+    {
+     "name": "programming-from-typescript-into-delphi",
+     "title": "Programming From TypeScript Into Delphi",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from TypeScript into Delphi, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[typescript-programming]] and [[delphi-programming]] (writing the language itself), [[programming-from-delphi-into-typescript]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-typescript-into-delphi/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-typescript-into-delphi/SKILL.md"
+    },
+    {
+     "name": "programming-from-typescript-into-elixir",
+     "title": "Programming From TypeScript Into Elixir",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from TypeScript into Elixir, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[typescript-programming]] (writing the language itself), [[programming-from-elixir-into-typescript]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-typescript-into-elixir/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-typescript-into-elixir/SKILL.md"
+    },
+    {
+     "name": "programming-from-typescript-into-go",
+     "title": "Programming From TypeScript Into Go",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from TypeScript into Go, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[typescript-programming]] and [[go-programming]] (writing the language itself), [[programming-from-go-into-typescript]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-typescript-into-go/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-typescript-into-go/SKILL.md"
+    },
+    {
+     "name": "programming-from-typescript-into-java",
+     "title": "Programming From TypeScript Into Java",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from TypeScript into Java, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[typescript-programming]] (writing the language itself), [[programming-from-java-into-typescript]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-typescript-into-java/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-typescript-into-java/SKILL.md"
+    },
+    {
+     "name": "programming-from-typescript-into-javascript",
+     "title": "Programming From TypeScript Into JavaScript",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from TypeScript into JavaScript, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[typescript-programming]] and [[javascript-programming]] (writing the language itself), [[programming-from-javascript-into-typescript]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-typescript-into-javascript/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-typescript-into-javascript/SKILL.md"
+    },
+    {
+     "name": "programming-from-typescript-into-kotlin",
+     "title": "Programming From TypeScript Into Kotlin",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from TypeScript into Kotlin, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[typescript-programming]] and [[kotlin-programming]] (writing the language itself), [[programming-from-kotlin-into-typescript]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-typescript-into-kotlin/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-typescript-into-kotlin/SKILL.md"
+    },
+    {
+     "name": "programming-from-typescript-into-python",
+     "title": "Programming From TypeScript Into Python",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from TypeScript into Python, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[typescript-programming]] and [[python-programming]] (writing the language itself), [[programming-from-python-into-typescript]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-typescript-into-python/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-typescript-into-python/SKILL.md"
+    },
+    {
+     "name": "programming-from-typescript-into-ruby",
+     "title": "Programming From TypeScript Into Ruby",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from TypeScript into Ruby, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[typescript-programming]] (writing the language itself), [[programming-from-ruby-into-typescript]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-typescript-into-ruby/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-typescript-into-ruby/SKILL.md"
+    },
+    {
+     "name": "programming-from-typescript-into-rust",
+     "title": "Programming From TypeScript Into Rust",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from TypeScript into Rust, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[typescript-programming]] and [[rust-programming]] (writing the language itself), [[programming-from-rust-into-typescript]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-typescript-into-rust/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-typescript-into-rust/SKILL.md"
+    },
+    {
+     "name": "programming-from-typescript-into-swift",
+     "title": "Programming From TypeScript Into Swift",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from TypeScript into Swift, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[typescript-programming]] and [[swift-programming]] (writing the language itself), [[programming-from-swift-into-typescript]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-typescript-into-swift/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-typescript-into-swift/SKILL.md"
+    },
+    {
+     "name": "programming-from-typescript-into-zig",
+     "title": "Programming From TypeScript Into Zig",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from TypeScript into Zig, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[typescript-programming]] and [[zig-programming]] (writing the language itself), [[programming-from-zig-into-typescript]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-typescript-into-zig/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-typescript-into-zig/SKILL.md"
+    },
+    {
+     "name": "programming-from-zig-into-c",
+     "title": "Programming From Zig Into C",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Zig into C, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[zig-programming]] and [[c-programming]] (writing the language itself), [[programming-from-c-into-zig]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-zig-into-c/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-zig-into-c/SKILL.md"
+    },
+    {
+     "name": "programming-from-zig-into-cpp",
+     "title": "Programming From Zig Into Cpp",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Zig into C++, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[zig-programming]] and [[c-plus-plus-programming]] (writing the language itself), [[programming-from-cpp-into-zig]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-zig-into-cpp/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-zig-into-cpp/SKILL.md"
+    },
+    {
+     "name": "programming-from-zig-into-csharp",
+     "title": "Programming From Zig Into Csharp",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Zig into C#, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[zig-programming]] and [[c-sharp-programming]] (writing the language itself), [[programming-from-csharp-into-zig]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-zig-into-csharp/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-zig-into-csharp/SKILL.md"
+    },
+    {
+     "name": "programming-from-zig-into-delphi",
+     "title": "Programming From Zig Into Delphi",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Zig into Delphi, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[zig-programming]] and [[delphi-programming]] (writing the language itself), [[programming-from-delphi-into-zig]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-zig-into-delphi/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-zig-into-delphi/SKILL.md"
+    },
+    {
+     "name": "programming-from-zig-into-elixir",
+     "title": "Programming From Zig Into Elixir",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Zig into Elixir, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[zig-programming]] (writing the language itself), [[programming-from-elixir-into-zig]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-zig-into-elixir/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-zig-into-elixir/SKILL.md"
+    },
+    {
+     "name": "programming-from-zig-into-go",
+     "title": "Programming From Zig Into Go",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Zig into Go, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[zig-programming]] and [[go-programming]] (writing the language itself), [[programming-from-go-into-zig]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-zig-into-go/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-zig-into-go/SKILL.md"
+    },
+    {
+     "name": "programming-from-zig-into-java",
+     "title": "Programming From Zig Into Java",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Zig into Java, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[zig-programming]] (writing the language itself), [[programming-from-java-into-zig]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-zig-into-java/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-zig-into-java/SKILL.md"
+    },
+    {
+     "name": "programming-from-zig-into-javascript",
+     "title": "Programming From Zig Into JavaScript",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Zig into JavaScript, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[zig-programming]] and [[javascript-programming]] (writing the language itself), [[programming-from-javascript-into-zig]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-zig-into-javascript/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-zig-into-javascript/SKILL.md"
+    },
+    {
+     "name": "programming-from-zig-into-kotlin",
+     "title": "Programming From Zig Into Kotlin",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Zig into Kotlin, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[zig-programming]] and [[kotlin-programming]] (writing the language itself), [[programming-from-kotlin-into-zig]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-zig-into-kotlin/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-zig-into-kotlin/SKILL.md"
+    },
+    {
+     "name": "programming-from-zig-into-python",
+     "title": "Programming From Zig Into Python",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Zig into Python, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[zig-programming]] and [[python-programming]] (writing the language itself), [[programming-from-python-into-zig]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-zig-into-python/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-zig-into-python/SKILL.md"
+    },
+    {
+     "name": "programming-from-zig-into-ruby",
+     "title": "Programming From Zig Into Ruby",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Zig into Ruby, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[zig-programming]] (writing the language itself), [[programming-from-ruby-into-zig]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-zig-into-ruby/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-zig-into-ruby/SKILL.md"
+    },
+    {
+     "name": "programming-from-zig-into-rust",
+     "title": "Programming From Zig Into Rust",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Zig into Rust, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[zig-programming]] and [[rust-programming]] (writing the language itself), [[programming-from-rust-into-zig]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-zig-into-rust/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-zig-into-rust/SKILL.md"
+    },
+    {
+     "name": "programming-from-zig-into-swift",
+     "title": "Programming From Zig Into Swift",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Zig into Swift, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[zig-programming]] and [[swift-programming]] (writing the language itself), [[programming-from-swift-into-zig]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-zig-into-swift/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-zig-into-swift/SKILL.md"
+    },
+    {
+     "name": "programming-from-zig-into-typescript",
+     "title": "Programming From Zig Into TypeScript",
+     "description": "Use when asked to convert, port, migrate, or rewrite code from Zig into TypeScript, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[zig-programming]] and [[typescript-programming]] (writing the language itself), [[programming-from-typescript-into-zig]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).",
+     "page": "https://skills-on-ai.org/skills/programming-from-zig-into-typescript/",
+     "raw": "https://skills-on-ai.org/skills/programming-from-zig-into-typescript/SKILL.md"
     }
    ]
   },
