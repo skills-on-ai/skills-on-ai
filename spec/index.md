@@ -45,6 +45,8 @@ Skills:
 - {javascript,python,rust,typescript}-programming
 - loinc-clinical-coding
 - opcs-clinical-coding
+- snomed-clinical-coding
+- fhir
 - unified-code-for-units-of-measure
 - {java,elixir,ruby}-programming
 - {c-sharp,dot-net,delphi,r,julia,go,pascal,lisp,scheme,zig}-programming

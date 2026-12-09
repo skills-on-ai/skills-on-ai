@@ -2,7 +2,7 @@
  "name": "Skills on AI",
  "url": "https://skills-on-ai.org/",
  "repository": "https://github.com/skills-on-ai/skills-on-ai",
- "skillCount": 1459,
+ "skillCount": 1461,
  "categories": [
   {
    "title": "Accessibility & inclusion",
@@ -922,6 +922,13 @@
      "raw": "https://skills-on-ai.org/skills/digital-health-metrics/SKILL.md"
     },
     {
+     "name": "fhir",
+     "title": "Fhir",
+     "description": "Use when asked to design, read, write, validate, profile, or debug HL7 FHIR (Fast Healthcare Interoperability Resources) resources and APIs, such as a Patient, Condition, or Observation payload, a REST search, a Bundle, a profile or implementation guide, a terminology-server call, or a SMART on FHIR app. Covers resources, data types, RESTful interactions, search, profiles, terminology operations, and versions. Distinct from [[snomed-clinical-coding]], [[loinc-clinical-coding]], and [[unified-code-for-units-of-measure]], which supply the codes and units that FHIR carries, and from [[digital-health-guide]], which covers delivering digital health services in general.",
+     "page": "https://skills-on-ai.org/skills/fhir/",
+     "raw": "https://skills-on-ai.org/skills/fhir/SKILL.md"
+    },
+    {
      "name": "loinc-clinical-coding",
      "title": "Loinc Clinical Coding",
      "description": "Use when asked to find, choose, validate, map, or explain LOINC (Logical Observation Identifiers Names and Codes) codes for laboratory tests, clinical observations, survey instruments, or clinical document types, so that health records exchange results with the same meaning. Covers the six-axis name, code format and check digit, panels, answer lists, units, FHIR and HL7 v2 usage, and local-code mapping. Distinct from [[digital-health-guide]], which covers delivering digital health services in general, and from [[data-quality]], which covers data fitness generally.",
@@ -934,6 +941,13 @@
      "description": "Use when asked to find, parse, validate, place in a chapter, or sequence OPCS-4 (OPCS Classification of Interventions and Procedures) codes for operations, procedures, and interventions recorded in NHS hospital data, or to build or review tooling that does this, including a Rust crate. Covers code structure, chapters, Y and Z subsidiary codes, Volume II indexing, and the National Clinical Coding Standards. Distinct from [[loinc-clinical-coding]], which identifies laboratory tests and observations rather than procedures, and from [[digital-health-guide]], which covers delivering digital health services in general.",
      "page": "https://skills-on-ai.org/skills/opcs-clinical-coding/",
      "raw": "https://skills-on-ai.org/skills/opcs-clinical-coding/SKILL.md"
+    },
+    {
+     "name": "snomed-clinical-coding",
+     "title": "Snomed Clinical Coding",
+     "description": "Use when asked to find, choose, validate, map, query, or explain SNOMED CT (Systematized Nomenclature of Medicine Clinical Terms) concepts for findings, diagnoses, procedures, body structures, organisms, substances, and other clinical content in electronic health records, or to write Expression Constraint Language queries and reference-set or ICD-10 maps. Covers concepts, descriptions, relationships, identifiers, hierarchies, editions, post-coordination, and licensing. Distinct from [[loinc-clinical-coding]] (tests and observations), [[opcs-clinical-coding]] (UK procedure classification for reporting), and [[unified-code-for-units-of-measure]] (units).",
+     "page": "https://skills-on-ai.org/skills/snomed-clinical-coding/",
+     "raw": "https://skills-on-ai.org/skills/snomed-clinical-coding/SKILL.md"
     },
     {
      "name": "unified-code-for-units-of-measure",
