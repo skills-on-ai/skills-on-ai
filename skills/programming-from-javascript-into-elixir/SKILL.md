@@ -1,6 +1,6 @@
 ---
 name: programming-from-javascript-into-elixir
-description: Use when asked to convert, port, migrate, or rewrite code from JavaScript into Elixir, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[javascript-programming]] (writing the language itself), [[programming-from-elixir-into-javascript]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).
+description: Use when asked to convert, port, migrate, or rewrite code from JavaScript into Elixir, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[javascript-programming]] and [[elixir-programming]] (writing the language itself), [[programming-from-elixir-into-javascript]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).
 ---
 
 # Programming from JavaScript into Elixir
@@ -175,6 +175,7 @@ Open questions and risks: [list]
 - JavaScript: [https://developer.mozilla.org/docs/Web/JavaScript](https://developer.mozilla.org/docs/Web/JavaScript) for the official documentation.
 - Elixir: [https://elixir-lang.org/](https://elixir-lang.org/) for the official documentation.
 - [[javascript-programming]] for JavaScript.
+- [[elixir-programming]] for Elixir.
 - [[programming-from-elixir-into-javascript]] for the reverse direction.
 - [[refactoring]] for restructuring within one language.
 - [[unit-testing]] and [[test-driven-development]] for tests.

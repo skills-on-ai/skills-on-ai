@@ -1,6 +1,6 @@
 ---
 name: programming-from-ruby-into-go
-description: Use when asked to convert, port, migrate, or rewrite code from Ruby into Go, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[go-programming]] (writing the language itself), [[programming-from-go-into-ruby]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).
+description: Use when asked to convert, port, migrate, or rewrite code from Ruby into Go, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[ruby-programming]] and [[go-programming]] (writing the language itself), [[programming-from-go-into-ruby]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).
 ---
 
 # Programming from Ruby into Go
@@ -174,6 +174,7 @@ Open questions and risks: [list]
 
 - Ruby: [https://www.ruby-lang.org/](https://www.ruby-lang.org/) for the official documentation.
 - Go: [https://go.dev/](https://go.dev/) for the official documentation.
+- [[ruby-programming]] for Ruby.
 - [[go-programming]] for Go.
 - [[programming-from-go-into-ruby]] for the reverse direction.
 - [[refactoring]] for restructuring within one language.

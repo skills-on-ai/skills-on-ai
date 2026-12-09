@@ -1,6 +1,6 @@
 ---
 name: programming-from-ruby-into-csharp
-description: Use when asked to convert, port, migrate, or rewrite code from Ruby into C#, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[c-sharp-programming]] (writing the language itself), [[programming-from-csharp-into-ruby]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).
+description: Use when asked to convert, port, migrate, or rewrite code from Ruby into C#, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[ruby-programming]] and [[c-sharp-programming]] (writing the language itself), [[programming-from-csharp-into-ruby]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).
 ---
 
 # Programming from Ruby into C#
@@ -174,6 +174,7 @@ Open questions and risks: [list]
 
 - Ruby: [https://www.ruby-lang.org/](https://www.ruby-lang.org/) for the official documentation.
 - C#: [https://learn.microsoft.com/dotnet/csharp/](https://learn.microsoft.com/dotnet/csharp/) for the official documentation.
+- [[ruby-programming]] for Ruby.
 - [[c-sharp-programming]] for C#.
 - [[programming-from-csharp-into-ruby]] for the reverse direction.
 - [[refactoring]] for restructuring within one language.

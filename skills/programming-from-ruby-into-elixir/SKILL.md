@@ -1,6 +1,6 @@
 ---
 name: programming-from-ruby-into-elixir
-description: Use when asked to convert, port, migrate, or rewrite code from Ruby into Elixir, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from  (writing the language itself), [[programming-from-elixir-into-ruby]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).
+description: Use when asked to convert, port, migrate, or rewrite code from Ruby into Elixir, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[ruby-programming]] and [[elixir-programming]] (writing the language itself), [[programming-from-elixir-into-ruby]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).
 ---
 
 # Programming from Ruby into Elixir
@@ -174,7 +174,8 @@ Open questions and risks: [list]
 
 - Ruby: [https://www.ruby-lang.org/](https://www.ruby-lang.org/) for the official documentation.
 - Elixir: [https://elixir-lang.org/](https://elixir-lang.org/) for the official documentation.
-
+- [[ruby-programming]] for Ruby.
+- [[elixir-programming]] for Elixir.
 - [[programming-from-elixir-into-ruby]] for the reverse direction.
 - [[refactoring]] for restructuring within one language.
 - [[unit-testing]] and [[test-driven-development]] for tests.

@@ -1,6 +1,6 @@
 ---
 name: programming-from-elixir-into-rust
-description: Use when asked to convert, port, migrate, or rewrite code from Elixir into Rust, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[rust-programming]] (writing the language itself), [[programming-from-rust-into-elixir]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).
+description: Use when asked to convert, port, migrate, or rewrite code from Elixir into Rust, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[elixir-programming]] and [[rust-programming]] (writing the language itself), [[programming-from-rust-into-elixir]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).
 ---
 
 # Programming from Elixir into Rust
@@ -174,6 +174,7 @@ Open questions and risks: [list]
 
 - Elixir: [https://elixir-lang.org/](https://elixir-lang.org/) for the official documentation.
 - Rust: [https://www.rust-lang.org/](https://www.rust-lang.org/) for the official documentation.
+- [[elixir-programming]] for Elixir.
 - [[rust-programming]] for Rust.
 - [[programming-from-rust-into-elixir]] for the reverse direction.
 - [[refactoring]] for restructuring within one language.

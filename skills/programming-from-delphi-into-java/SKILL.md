@@ -1,6 +1,6 @@
 ---
 name: programming-from-delphi-into-java
-description: Use when asked to convert, port, migrate, or rewrite code from Delphi into Java, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[delphi-programming]] (writing the language itself), [[programming-from-java-into-delphi]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).
+description: Use when asked to convert, port, migrate, or rewrite code from Delphi into Java, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[delphi-programming]] and [[java-programming]] (writing the language itself), [[programming-from-java-into-delphi]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).
 ---
 
 # Programming from Delphi into Java
@@ -177,6 +177,7 @@ Open questions and risks: [list]
 - Delphi: [https://docwiki.embarcadero.com/](https://docwiki.embarcadero.com/) for the official documentation.
 - Java: [https://dev.java/](https://dev.java/) for the official documentation.
 - [[delphi-programming]] for Delphi.
+- [[java-programming]] for Java.
 - [[programming-from-java-into-delphi]] for the reverse direction.
 - [[refactoring]] for restructuring within one language.
 - [[unit-testing]] and [[test-driven-development]] for tests.

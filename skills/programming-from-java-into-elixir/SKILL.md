@@ -1,6 +1,6 @@
 ---
 name: programming-from-java-into-elixir
-description: Use when asked to convert, port, migrate, or rewrite code from Java into Elixir, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from  (writing the language itself), [[programming-from-elixir-into-java]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).
+description: Use when asked to convert, port, migrate, or rewrite code from Java into Elixir, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[java-programming]] and [[elixir-programming]] (writing the language itself), [[programming-from-elixir-into-java]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).
 ---
 
 # Programming from Java into Elixir
@@ -174,7 +174,8 @@ Open questions and risks: [list]
 
 - Java: [https://dev.java/](https://dev.java/) for the official documentation.
 - Elixir: [https://elixir-lang.org/](https://elixir-lang.org/) for the official documentation.
-
+- [[java-programming]] for Java.
+- [[elixir-programming]] for Elixir.
 - [[programming-from-elixir-into-java]] for the reverse direction.
 - [[refactoring]] for restructuring within one language.
 - [[unit-testing]] and [[test-driven-development]] for tests.

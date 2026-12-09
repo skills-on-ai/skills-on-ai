@@ -1,6 +1,6 @@
 ---
 name: programming-from-javascript-into-java
-description: Use when asked to convert, port, migrate, or rewrite code from JavaScript into Java, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[javascript-programming]] (writing the language itself), [[programming-from-java-into-javascript]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).
+description: Use when asked to convert, port, migrate, or rewrite code from JavaScript into Java, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[javascript-programming]] and [[java-programming]] (writing the language itself), [[programming-from-java-into-javascript]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).
 ---
 
 # Programming from JavaScript into Java
@@ -175,6 +175,7 @@ Open questions and risks: [list]
 - JavaScript: [https://developer.mozilla.org/docs/Web/JavaScript](https://developer.mozilla.org/docs/Web/JavaScript) for the official documentation.
 - Java: [https://dev.java/](https://dev.java/) for the official documentation.
 - [[javascript-programming]] for JavaScript.
+- [[java-programming]] for Java.
 - [[programming-from-java-into-javascript]] for the reverse direction.
 - [[refactoring]] for restructuring within one language.
 - [[unit-testing]] and [[test-driven-development]] for tests.

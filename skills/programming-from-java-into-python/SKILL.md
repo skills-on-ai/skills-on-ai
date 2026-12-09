@@ -1,6 +1,6 @@
 ---
 name: programming-from-java-into-python
-description: Use when asked to convert, port, migrate, or rewrite code from Java into Python, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[python-programming]] (writing the language itself), [[programming-from-python-into-java]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).
+description: Use when asked to convert, port, migrate, or rewrite code from Java into Python, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[java-programming]] and [[python-programming]] (writing the language itself), [[programming-from-python-into-java]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).
 ---
 
 # Programming from Java into Python
@@ -174,6 +174,7 @@ Open questions and risks: [list]
 
 - Java: [https://dev.java/](https://dev.java/) for the official documentation.
 - Python: [https://www.python.org/](https://www.python.org/) for the official documentation.
+- [[java-programming]] for Java.
 - [[python-programming]] for Python.
 - [[programming-from-python-into-java]] for the reverse direction.
 - [[refactoring]] for restructuring within one language.

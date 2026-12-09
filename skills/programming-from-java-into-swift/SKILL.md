@@ -1,6 +1,6 @@
 ---
 name: programming-from-java-into-swift
-description: Use when asked to convert, port, migrate, or rewrite code from Java into Swift, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[swift-programming]] (writing the language itself), [[programming-from-swift-into-java]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).
+description: Use when asked to convert, port, migrate, or rewrite code from Java into Swift, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[java-programming]] and [[swift-programming]] (writing the language itself), [[programming-from-swift-into-java]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).
 ---
 
 # Programming from Java into Swift
@@ -174,6 +174,7 @@ Open questions and risks: [list]
 
 - Java: [https://dev.java/](https://dev.java/) for the official documentation.
 - Swift: [https://www.swift.org/](https://www.swift.org/) for the official documentation.
+- [[java-programming]] for Java.
 - [[swift-programming]] for Swift.
 - [[programming-from-swift-into-java]] for the reverse direction.
 - [[refactoring]] for restructuring within one language.

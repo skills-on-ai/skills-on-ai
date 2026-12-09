@@ -1,6 +1,6 @@
 ---
 name: programming-from-go-into-java
-description: Use when asked to convert, port, migrate, or rewrite code from Go into Java, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[go-programming]] (writing the language itself), [[programming-from-java-into-go]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).
+description: Use when asked to convert, port, migrate, or rewrite code from Go into Java, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[go-programming]] and [[java-programming]] (writing the language itself), [[programming-from-java-into-go]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).
 ---
 
 # Programming from Go into Java
@@ -175,6 +175,7 @@ Open questions and risks: [list]
 - Go: [https://go.dev/](https://go.dev/) for the official documentation.
 - Java: [https://dev.java/](https://dev.java/) for the official documentation.
 - [[go-programming]] for Go.
+- [[java-programming]] for Java.
 - [[programming-from-java-into-go]] for the reverse direction.
 - [[refactoring]] for restructuring within one language.
 - [[unit-testing]] and [[test-driven-development]] for tests.

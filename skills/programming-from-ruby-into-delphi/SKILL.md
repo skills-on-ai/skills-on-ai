@@ -1,6 +1,6 @@
 ---
 name: programming-from-ruby-into-delphi
-description: Use when asked to convert, port, migrate, or rewrite code from Ruby into Delphi, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[delphi-programming]] (writing the language itself), [[programming-from-delphi-into-ruby]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).
+description: Use when asked to convert, port, migrate, or rewrite code from Ruby into Delphi, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[ruby-programming]] and [[delphi-programming]] (writing the language itself), [[programming-from-delphi-into-ruby]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).
 ---
 
 # Programming from Ruby into Delphi
@@ -175,6 +175,7 @@ Open questions and risks: [list]
 
 - Ruby: [https://www.ruby-lang.org/](https://www.ruby-lang.org/) for the official documentation.
 - Delphi: [https://docwiki.embarcadero.com/](https://docwiki.embarcadero.com/) for the official documentation.
+- [[ruby-programming]] for Ruby.
 - [[delphi-programming]] for Delphi.
 - [[programming-from-delphi-into-ruby]] for the reverse direction.
 - [[refactoring]] for restructuring within one language.

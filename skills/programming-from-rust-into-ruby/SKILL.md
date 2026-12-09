@@ -1,6 +1,6 @@
 ---
 name: programming-from-rust-into-ruby
-description: Use when asked to convert, port, migrate, or rewrite code from Rust into Ruby, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[rust-programming]] (writing the language itself), [[programming-from-ruby-into-rust]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).
+description: Use when asked to convert, port, migrate, or rewrite code from Rust into Ruby, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[rust-programming]] and [[ruby-programming]] (writing the language itself), [[programming-from-ruby-into-rust]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).
 ---
 
 # Programming from Rust into Ruby
@@ -175,6 +175,7 @@ Open questions and risks: [list]
 - Rust: [https://www.rust-lang.org/](https://www.rust-lang.org/) for the official documentation.
 - Ruby: [https://www.ruby-lang.org/](https://www.ruby-lang.org/) for the official documentation.
 - [[rust-programming]] for Rust.
+- [[ruby-programming]] for Ruby.
 - [[programming-from-ruby-into-rust]] for the reverse direction.
 - [[refactoring]] for restructuring within one language.
 - [[unit-testing]] and [[test-driven-development]] for tests.

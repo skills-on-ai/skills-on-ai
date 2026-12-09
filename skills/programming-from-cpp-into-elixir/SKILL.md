@@ -1,6 +1,6 @@
 ---
 name: programming-from-cpp-into-elixir
-description: Use when asked to convert, port, migrate, or rewrite code from C++ into Elixir, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[c-plus-plus-programming]] (writing the language itself), [[programming-from-elixir-into-cpp]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).
+description: Use when asked to convert, port, migrate, or rewrite code from C++ into Elixir, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[c-plus-plus-programming]] and [[elixir-programming]] (writing the language itself), [[programming-from-elixir-into-cpp]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).
 ---
 
 # Programming from C++ into Elixir
@@ -175,6 +175,7 @@ Open questions and risks: [list]
 - C++: [https://isocpp.org/](https://isocpp.org/) for the official documentation.
 - Elixir: [https://elixir-lang.org/](https://elixir-lang.org/) for the official documentation.
 - [[c-plus-plus-programming]] for C++.
+- [[elixir-programming]] for Elixir.
 - [[programming-from-elixir-into-cpp]] for the reverse direction.
 - [[refactoring]] for restructuring within one language.
 - [[unit-testing]] and [[test-driven-development]] for tests.

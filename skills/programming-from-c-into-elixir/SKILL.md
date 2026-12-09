@@ -1,6 +1,6 @@
 ---
 name: programming-from-c-into-elixir
-description: Use when asked to convert, port, migrate, or rewrite code from C into Elixir, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[c-programming]] (writing the language itself), [[programming-from-elixir-into-c]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).
+description: Use when asked to convert, port, migrate, or rewrite code from C into Elixir, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[c-programming]] and [[elixir-programming]] (writing the language itself), [[programming-from-elixir-into-c]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).
 ---
 
 # Programming from C into Elixir
@@ -175,6 +175,7 @@ Open questions and risks: [list]
 - C: [https://www.open-std.org/jtc1/sc22/wg14/](https://www.open-std.org/jtc1/sc22/wg14/) for the official documentation.
 - Elixir: [https://elixir-lang.org/](https://elixir-lang.org/) for the official documentation.
 - [[c-programming]] for C.
+- [[elixir-programming]] for Elixir.
 - [[programming-from-elixir-into-c]] for the reverse direction.
 - [[refactoring]] for restructuring within one language.
 - [[unit-testing]] and [[test-driven-development]] for tests.

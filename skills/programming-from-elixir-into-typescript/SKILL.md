@@ -1,6 +1,6 @@
 ---
 name: programming-from-elixir-into-typescript
-description: Use when asked to convert, port, migrate, or rewrite code from Elixir into TypeScript, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[typescript-programming]] (writing the language itself), [[programming-from-typescript-into-elixir]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).
+description: Use when asked to convert, port, migrate, or rewrite code from Elixir into TypeScript, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[elixir-programming]] and [[typescript-programming]] (writing the language itself), [[programming-from-typescript-into-elixir]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).
 ---
 
 # Programming from Elixir into TypeScript
@@ -174,6 +174,7 @@ Open questions and risks: [list]
 
 - Elixir: [https://elixir-lang.org/](https://elixir-lang.org/) for the official documentation.
 - TypeScript: [https://www.typescriptlang.org/](https://www.typescriptlang.org/) for the official documentation.
+- [[elixir-programming]] for Elixir.
 - [[typescript-programming]] for TypeScript.
 - [[programming-from-typescript-into-elixir]] for the reverse direction.
 - [[refactoring]] for restructuring within one language.

@@ -1,6 +1,6 @@
 ---
 name: programming-from-elixir-into-go
-description: Use when asked to convert, port, migrate, or rewrite code from Elixir into Go, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[go-programming]] (writing the language itself), [[programming-from-go-into-elixir]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).
+description: Use when asked to convert, port, migrate, or rewrite code from Elixir into Go, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[elixir-programming]] and [[go-programming]] (writing the language itself), [[programming-from-go-into-elixir]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).
 ---
 
 # Programming from Elixir into Go
@@ -174,6 +174,7 @@ Open questions and risks: [list]
 
 - Elixir: [https://elixir-lang.org/](https://elixir-lang.org/) for the official documentation.
 - Go: [https://go.dev/](https://go.dev/) for the official documentation.
+- [[elixir-programming]] for Elixir.
 - [[go-programming]] for Go.
 - [[programming-from-go-into-elixir]] for the reverse direction.
 - [[refactoring]] for restructuring within one language.

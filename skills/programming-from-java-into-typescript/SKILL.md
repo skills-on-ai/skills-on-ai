@@ -1,6 +1,6 @@
 ---
 name: programming-from-java-into-typescript
-description: Use when asked to convert, port, migrate, or rewrite code from Java into TypeScript, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[typescript-programming]] (writing the language itself), [[programming-from-typescript-into-java]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).
+description: Use when asked to convert, port, migrate, or rewrite code from Java into TypeScript, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[java-programming]] and [[typescript-programming]] (writing the language itself), [[programming-from-typescript-into-java]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).
 ---
 
 # Programming from Java into TypeScript
@@ -174,6 +174,7 @@ Open questions and risks: [list]
 
 - Java: [https://dev.java/](https://dev.java/) for the official documentation.
 - TypeScript: [https://www.typescriptlang.org/](https://www.typescriptlang.org/) for the official documentation.
+- [[java-programming]] for Java.
 - [[typescript-programming]] for TypeScript.
 - [[programming-from-typescript-into-java]] for the reverse direction.
 - [[refactoring]] for restructuring within one language.

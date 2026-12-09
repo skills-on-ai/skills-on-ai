@@ -1,6 +1,6 @@
 ---
 name: programming-from-ruby-into-javascript
-description: Use when asked to convert, port, migrate, or rewrite code from Ruby into JavaScript, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[javascript-programming]] (writing the language itself), [[programming-from-javascript-into-ruby]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).
+description: Use when asked to convert, port, migrate, or rewrite code from Ruby into JavaScript, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[ruby-programming]] and [[javascript-programming]] (writing the language itself), [[programming-from-javascript-into-ruby]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).
 ---
 
 # Programming from Ruby into JavaScript
@@ -174,6 +174,7 @@ Open questions and risks: [list]
 
 - Ruby: [https://www.ruby-lang.org/](https://www.ruby-lang.org/) for the official documentation.
 - JavaScript: [https://developer.mozilla.org/docs/Web/JavaScript](https://developer.mozilla.org/docs/Web/JavaScript) for the official documentation.
+- [[ruby-programming]] for Ruby.
 - [[javascript-programming]] for JavaScript.
 - [[programming-from-javascript-into-ruby]] for the reverse direction.
 - [[refactoring]] for restructuring within one language.

@@ -1,6 +1,6 @@
 ---
 name: programming-from-ruby-into-swift
-description: Use when asked to convert, port, migrate, or rewrite code from Ruby into Swift, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[swift-programming]] (writing the language itself), [[programming-from-swift-into-ruby]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).
+description: Use when asked to convert, port, migrate, or rewrite code from Ruby into Swift, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[ruby-programming]] and [[swift-programming]] (writing the language itself), [[programming-from-swift-into-ruby]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).
 ---
 
 # Programming from Ruby into Swift
@@ -174,6 +174,7 @@ Open questions and risks: [list]
 
 - Ruby: [https://www.ruby-lang.org/](https://www.ruby-lang.org/) for the official documentation.
 - Swift: [https://www.swift.org/](https://www.swift.org/) for the official documentation.
+- [[ruby-programming]] for Ruby.
 - [[swift-programming]] for Swift.
 - [[programming-from-swift-into-ruby]] for the reverse direction.
 - [[refactoring]] for restructuring within one language.

@@ -1,6 +1,6 @@
 ---
 name: programming-from-typescript-into-ruby
-description: Use when asked to convert, port, migrate, or rewrite code from TypeScript into Ruby, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[typescript-programming]] (writing the language itself), [[programming-from-ruby-into-typescript]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).
+description: Use when asked to convert, port, migrate, or rewrite code from TypeScript into Ruby, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[typescript-programming]] and [[ruby-programming]] (writing the language itself), [[programming-from-ruby-into-typescript]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).
 ---
 
 # Programming from TypeScript into Ruby
@@ -175,6 +175,7 @@ Open questions and risks: [list]
 - TypeScript: [https://www.typescriptlang.org/](https://www.typescriptlang.org/) for the official documentation.
 - Ruby: [https://www.ruby-lang.org/](https://www.ruby-lang.org/) for the official documentation.
 - [[typescript-programming]] for TypeScript.
+- [[ruby-programming]] for Ruby.
 - [[programming-from-ruby-into-typescript]] for the reverse direction.
 - [[refactoring]] for restructuring within one language.
 - [[unit-testing]] and [[test-driven-development]] for tests.

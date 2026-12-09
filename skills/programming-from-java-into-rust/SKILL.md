@@ -1,6 +1,6 @@
 ---
 name: programming-from-java-into-rust
-description: Use when asked to convert, port, migrate, or rewrite code from Java into Rust, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[rust-programming]] (writing the language itself), [[programming-from-rust-into-java]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).
+description: Use when asked to convert, port, migrate, or rewrite code from Java into Rust, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[java-programming]] and [[rust-programming]] (writing the language itself), [[programming-from-rust-into-java]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).
 ---
 
 # Programming from Java into Rust
@@ -174,6 +174,7 @@ Open questions and risks: [list]
 
 - Java: [https://dev.java/](https://dev.java/) for the official documentation.
 - Rust: [https://www.rust-lang.org/](https://www.rust-lang.org/) for the official documentation.
+- [[java-programming]] for Java.
 - [[rust-programming]] for Rust.
 - [[programming-from-rust-into-java]] for the reverse direction.
 - [[refactoring]] for restructuring within one language.

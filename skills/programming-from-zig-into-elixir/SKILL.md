@@ -1,6 +1,6 @@
 ---
 name: programming-from-zig-into-elixir
-description: Use when asked to convert, port, migrate, or rewrite code from Zig into Elixir, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[zig-programming]] (writing the language itself), [[programming-from-elixir-into-zig]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).
+description: Use when asked to convert, port, migrate, or rewrite code from Zig into Elixir, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[zig-programming]] and [[elixir-programming]] (writing the language itself), [[programming-from-elixir-into-zig]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).
 ---
 
 # Programming from Zig into Elixir
@@ -175,6 +175,7 @@ Open questions and risks: [list]
 - Zig: [https://ziglang.org/](https://ziglang.org/) for the official documentation.
 - Elixir: [https://elixir-lang.org/](https://elixir-lang.org/) for the official documentation.
 - [[zig-programming]] for Zig.
+- [[elixir-programming]] for Elixir.
 - [[programming-from-elixir-into-zig]] for the reverse direction.
 - [[refactoring]] for restructuring within one language.
 - [[unit-testing]] and [[test-driven-development]] for tests.

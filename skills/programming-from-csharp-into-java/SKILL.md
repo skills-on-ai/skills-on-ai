@@ -1,6 +1,6 @@
 ---
 name: programming-from-csharp-into-java
-description: Use when asked to convert, port, migrate, or rewrite code from C# into Java, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[c-sharp-programming]] (writing the language itself), [[programming-from-java-into-csharp]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).
+description: Use when asked to convert, port, migrate, or rewrite code from C# into Java, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[c-sharp-programming]] and [[java-programming]] (writing the language itself), [[programming-from-java-into-csharp]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).
 ---
 
 # Programming from C# into Java
@@ -179,6 +179,7 @@ Open questions and risks: [list]
 - C#: [https://learn.microsoft.com/dotnet/csharp/](https://learn.microsoft.com/dotnet/csharp/) for the official documentation.
 - Java: [https://dev.java/](https://dev.java/) for the official documentation.
 - [[c-sharp-programming]] for C#.
+- [[java-programming]] for Java.
 - [[programming-from-java-into-csharp]] for the reverse direction.
 - [[refactoring]] for restructuring within one language.
 - [[unit-testing]] and [[test-driven-development]] for tests.

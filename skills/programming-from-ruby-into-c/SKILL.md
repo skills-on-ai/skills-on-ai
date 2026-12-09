@@ -1,6 +1,6 @@
 ---
 name: programming-from-ruby-into-c
-description: Use when asked to convert, port, migrate, or rewrite code from Ruby into C, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[c-programming]] (writing the language itself), [[programming-from-c-into-ruby]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).
+description: Use when asked to convert, port, migrate, or rewrite code from Ruby into C, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[ruby-programming]] and [[c-programming]] (writing the language itself), [[programming-from-c-into-ruby]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).
 ---
 
 # Programming from Ruby into C
@@ -174,6 +174,7 @@ Open questions and risks: [list]
 
 - Ruby: [https://www.ruby-lang.org/](https://www.ruby-lang.org/) for the official documentation.
 - C: [https://www.open-std.org/jtc1/sc22/wg14/](https://www.open-std.org/jtc1/sc22/wg14/) for the official documentation.
+- [[ruby-programming]] for Ruby.
 - [[c-programming]] for C.
 - [[programming-from-c-into-ruby]] for the reverse direction.
 - [[refactoring]] for restructuring within one language.

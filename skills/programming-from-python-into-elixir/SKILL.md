@@ -1,6 +1,6 @@
 ---
 name: programming-from-python-into-elixir
-description: Use when asked to convert, port, migrate, or rewrite code from Python into Elixir, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[python-programming]] (writing the language itself), [[programming-from-elixir-into-python]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).
+description: Use when asked to convert, port, migrate, or rewrite code from Python into Elixir, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[python-programming]] and [[elixir-programming]] (writing the language itself), [[programming-from-elixir-into-python]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).
 ---
 
 # Programming from Python into Elixir
@@ -175,6 +175,7 @@ Open questions and risks: [list]
 - Python: [https://www.python.org/](https://www.python.org/) for the official documentation.
 - Elixir: [https://elixir-lang.org/](https://elixir-lang.org/) for the official documentation.
 - [[python-programming]] for Python.
+- [[elixir-programming]] for Elixir.
 - [[programming-from-elixir-into-python]] for the reverse direction.
 - [[refactoring]] for restructuring within one language.
 - [[unit-testing]] and [[test-driven-development]] for tests.

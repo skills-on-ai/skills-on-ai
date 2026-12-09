@@ -1,6 +1,6 @@
 ---
 name: programming-from-ruby-into-zig
-description: Use when asked to convert, port, migrate, or rewrite code from Ruby into Zig, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[zig-programming]] (writing the language itself), [[programming-from-zig-into-ruby]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).
+description: Use when asked to convert, port, migrate, or rewrite code from Ruby into Zig, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[ruby-programming]] and [[zig-programming]] (writing the language itself), [[programming-from-zig-into-ruby]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).
 ---
 
 # Programming from Ruby into Zig
@@ -174,6 +174,7 @@ Open questions and risks: [list]
 
 - Ruby: [https://www.ruby-lang.org/](https://www.ruby-lang.org/) for the official documentation.
 - Zig: [https://ziglang.org/](https://ziglang.org/) for the official documentation.
+- [[ruby-programming]] for Ruby.
 - [[zig-programming]] for Zig.
 - [[programming-from-zig-into-ruby]] for the reverse direction.
 - [[refactoring]] for restructuring within one language.

@@ -1,6 +1,6 @@
 ---
 name: programming-from-elixir-into-kotlin
-description: Use when asked to convert, port, migrate, or rewrite code from Elixir into Kotlin, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[kotlin-programming]] (writing the language itself), [[programming-from-kotlin-into-elixir]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).
+description: Use when asked to convert, port, migrate, or rewrite code from Elixir into Kotlin, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[elixir-programming]] and [[kotlin-programming]] (writing the language itself), [[programming-from-kotlin-into-elixir]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).
 ---
 
 # Programming from Elixir into Kotlin
@@ -174,6 +174,7 @@ Open questions and risks: [list]
 
 - Elixir: [https://elixir-lang.org/](https://elixir-lang.org/) for the official documentation.
 - Kotlin: [https://kotlinlang.org/](https://kotlinlang.org/) for the official documentation.
+- [[elixir-programming]] for Elixir.
 - [[kotlin-programming]] for Kotlin.
 - [[programming-from-kotlin-into-elixir]] for the reverse direction.
 - [[refactoring]] for restructuring within one language.

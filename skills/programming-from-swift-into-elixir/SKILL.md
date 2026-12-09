@@ -1,6 +1,6 @@
 ---
 name: programming-from-swift-into-elixir
-description: Use when asked to convert, port, migrate, or rewrite code from Swift into Elixir, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[swift-programming]] (writing the language itself), [[programming-from-elixir-into-swift]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).
+description: Use when asked to convert, port, migrate, or rewrite code from Swift into Elixir, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[swift-programming]] and [[elixir-programming]] (writing the language itself), [[programming-from-elixir-into-swift]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).
 ---
 
 # Programming from Swift into Elixir
@@ -175,6 +175,7 @@ Open questions and risks: [list]
 - Swift: [https://www.swift.org/](https://www.swift.org/) for the official documentation.
 - Elixir: [https://elixir-lang.org/](https://elixir-lang.org/) for the official documentation.
 - [[swift-programming]] for Swift.
+- [[elixir-programming]] for Elixir.
 - [[programming-from-elixir-into-swift]] for the reverse direction.
 - [[refactoring]] for restructuring within one language.
 - [[unit-testing]] and [[test-driven-development]] for tests.

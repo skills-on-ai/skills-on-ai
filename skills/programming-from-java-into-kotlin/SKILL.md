@@ -1,6 +1,6 @@
 ---
 name: programming-from-java-into-kotlin
-description: Use when asked to convert, port, migrate, or rewrite code from Java into Kotlin, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[kotlin-programming]] (writing the language itself), [[programming-from-kotlin-into-java]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).
+description: Use when asked to convert, port, migrate, or rewrite code from Java into Kotlin, including mapping types, error handling, memory, concurrency, libraries, and tests, while keeping behavior the same and the result idiomatic. Distinct from [[java-programming]] and [[kotlin-programming]] (writing the language itself), [[programming-from-kotlin-into-java]] (the reverse direction), [[refactoring]] (restructuring code within one language), and [[test-driven-development]] (writing new code test-first).
 ---
 
 # Programming from Java into Kotlin
@@ -178,6 +178,7 @@ Open questions and risks: [list]
 
 - Java: [https://dev.java/](https://dev.java/) for the official documentation.
 - Kotlin: [https://kotlinlang.org/](https://kotlinlang.org/) for the official documentation.
+- [[java-programming]] for Java.
 - [[kotlin-programming]] for Kotlin.
 - [[programming-from-kotlin-into-java]] for the reverse direction.
 - [[refactoring]] for restructuring within one language.
