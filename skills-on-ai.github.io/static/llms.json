@@ -2,7 +2,7 @@
  "name": "Skills on AI",
  "url": "https://skills-on-ai.org/",
  "repository": "https://github.com/skills-on-ai/skills-on-ai",
- "skillCount": 1195,
+ "skillCount": 1196,
  "categories": [
   {
    "title": "Accessibility & inclusion",
@@ -1286,6 +1286,13 @@
      "description": "Use when asked to explain, apply, teach, or check how UK emergency services and partner agencies work together using JESIP (Joint Emergency Services Interoperability Principles) — its purpose, five principles for joint working, Joint Decision Model, M/ETHANE and IIMARCH tools, and command tiers — as the umbrella over the individual tools. Distinct from [[methane-emergency-communication]] and [[ethane-emergency-communication]] (the live scene report), [[iimarch-emergency-briefing]] (the briefing format), [[government-emergency-management-plan]] (an organization's plan), [[incident-response-plan]] (internal operational or technical response), and [[ooda-loop]] (a general decision cycle).",
      "page": "https://skills-on-ai.org/skills/jesip-emergency-response/",
      "raw": "https://skills-on-ai.org/skills/jesip-emergency-response/SKILL.md"
+    },
+    {
+     "name": "joint-decision-model-emergency-response",
+     "title": "Joint Decision Model Emergency Response",
+     "description": "Use when asked to run, record, teach, or check a Joint Decision Model (JDM) decision — the JESIP model that helps commanders from different emergency services and partner agencies bring information together, reconcile objectives, and make a joint decision, then review it. Distinct from [[jesip-emergency-response]] (the whole framework: principles, tools, and command levels), [[methane-emergency-communication]] and [[ethane-emergency-communication]] (the scene reports that feed the first step), [[iimarch-emergency-briefing]] (briefing the people who carry out the decision), [[ooda-loop]] (a general single-party decision cycle), and [[decision-records]] (records of decisions in general).",
+     "page": "https://skills-on-ai.org/skills/joint-decision-model-emergency-response/",
+     "raw": "https://skills-on-ai.org/skills/joint-decision-model-emergency-response/SKILL.md"
     },
     {
      "name": "methane-emergency-communication",

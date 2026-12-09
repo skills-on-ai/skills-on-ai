@@ -231,6 +231,7 @@ Skills:
 - {methane,ethane}-emergency-communication
 - iimarch-emergency-briefing
 - jesip-emergency-response
+- joint-decision-model-emergency-response
 - {project,program,portfolio,practice,product}-management
 - {critical-path,critical-chain}
 - {public-relations,marketing,sales,legal,finance,communications,operations,information}-manager
