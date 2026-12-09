@@ -228,7 +228,7 @@ Skills:
 - {mariadb,mysql,mssql,oracle,postgresql,sqlite}-database
 - {playwright,selenium}-testing-with-{javascript,python,rust,typescript}
 - {health-care,urgent-emergency-care,first-aid}
-- methane-emergency-communication
+- {methane,ethane}-emergency-communication
 - {project,program,portfolio,practice,product}-management
 - {critical-path,critical-chain}
 - {public-relations,marketing,sales,legal,finance,communications,operations,information}-manager

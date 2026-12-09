@@ -241,6 +241,7 @@ and every skill is listed once, in alphabetical order.
 ## Health & safety
 
 - [care-plan](skills/care-plan/)
+- [ethane-emergency-communication](skills/ethane-emergency-communication/)
 - [first-aid](skills/first-aid/)
 - [health-care](skills/health-care/)
 - [methane-emergency-communication](skills/methane-emergency-communication/)

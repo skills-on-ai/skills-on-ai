@@ -159,6 +159,7 @@ is already understood, plus a written version for logs.
 
 - [JESIP: M/ETHANE](https://www.jesip.org.uk/methane) — the official
   model, aide memoires, and completion form.
+- [[ethane-emergency-communication]] for the six-part version used below the major-incident threshold.
 - [[medical-sbar-handoff]] for the parallel structured format used to
   hand over a single patient.
 - [[incident-response-plan]] and [[government-emergency-management-plan]]

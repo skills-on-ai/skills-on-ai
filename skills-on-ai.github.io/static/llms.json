@@ -2,7 +2,7 @@
  "name": "Skills on AI",
  "url": "https://skills-on-ai.org/",
  "repository": "https://github.com/skills-on-ai/skills-on-ai",
- "skillCount": 1192,
+ "skillCount": 1193,
  "categories": [
   {
    "title": "Accessibility & inclusion",
@@ -1251,6 +1251,13 @@
      "description": "Use when asked to organize a care plan for an aging or ill family member — a checklist covering legal, medical, financial, and long-term care areas — grounded in joelparkerhenderson/care-plan. This is general organizational guidance, not medical, legal, or financial advice for a specific person's situation.",
      "page": "https://skills-on-ai.org/skills/care-plan/",
      "raw": "https://skills-on-ai.org/skills/care-plan/SKILL.md"
+    },
+    {
+     "name": "ethane-emergency-communication",
+     "title": "Ethane Emergency Communication",
+     "description": "Use when asked to compose, structure, teach, or check an ETHANE report — the six-part message responders, control rooms, and venue staff use to pass essential scene information during an emergency that is below the threshold of a declared major incident, from the UK's Joint Emergency Services Interoperability Principles (JESIP). Distinct from [[methane-emergency-communication]], which adds a leading M when a major incident is declared or on standby; also distinct from [[medical-sbar-handoff]] (a clinical handover of one patient), [[incident-response-plan]] (a plan, not a live message), and [[crisis-communication-plan]] (external messaging to media and the public).",
+     "page": "https://skills-on-ai.org/skills/ethane-emergency-communication/",
+     "raw": "https://skills-on-ai.org/skills/ethane-emergency-communication/SKILL.md"
     },
     {
      "name": "first-aid",
