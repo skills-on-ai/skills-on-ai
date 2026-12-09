@@ -1071,10 +1071,12 @@ and every skill is listed once, in alphabetical order.
 
 ### Web frameworks
 
+- [alpine-programming](skills/alpine-programming/)
 - [angular-programming](skills/angular-programming/)
 - [blazor-programming](skills/blazor-programming/)
 - [nunjucks-programming](skills/nunjucks-programming/)
 - [react-programming](skills/react-programming/)
+- [solid-programming](skills/solid-programming/)
 - [svelte-programming](skills/svelte-programming/)
 - [sveltia-i18n](skills/sveltia-i18n/)
 - [vue-programming](skills/vue-programming/)

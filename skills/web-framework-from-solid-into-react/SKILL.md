@@ -1,6 +1,6 @@
 ---
 name: web-framework-from-solid-into-react
-description: Use when asked to convert, port, migrate, or rewrite a web UI from Solid into React, including components, templates, state, effects, props and events, forms, styling, routing, rendering mode, and tests, while keeping behavior and accessibility the same. Distinct from [[react-programming]] (writing in the framework itself), [[web-framework-from-react-into-solid]] (the reverse direction), [[refactoring]] (restructuring code within one framework), and [[programming-from-javascript-into-typescript]] (converting a language, not a framework).
+description: Use when asked to convert, port, migrate, or rewrite a web UI from Solid into React, including components, templates, state, effects, props and events, forms, styling, routing, rendering mode, and tests, while keeping behavior and accessibility the same. Distinct from [[solid-programming]] and [[react-programming]] (writing in the framework itself), [[web-framework-from-react-into-solid]] (the reverse direction), [[refactoring]] (restructuring code within one framework), and [[programming-from-javascript-into-typescript]] (converting a language, not a framework).
 ---
 
 # Web Framework from Solid into React
@@ -179,6 +179,7 @@ Open questions and risks: [list]
 
 - Solid: [https://www.solidjs.com/](https://www.solidjs.com/) for the official documentation.
 - React: [https://react.dev/](https://react.dev/) for the official documentation.
+- [[solid-programming]] for Solid.
 - [[react-programming]] for React.
 - [[web-framework-from-react-into-solid]] for the reverse direction.
 - [[refactoring]] for restructuring within one framework.

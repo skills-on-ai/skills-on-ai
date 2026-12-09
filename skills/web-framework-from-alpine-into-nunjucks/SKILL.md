@@ -1,6 +1,6 @@
 ---
 name: web-framework-from-alpine-into-nunjucks
-description: Use when asked to convert, port, migrate, or rewrite a web UI from Alpine into Nunjucks, including components, templates, state, effects, props and events, forms, styling, routing, rendering mode, and tests, while keeping behavior and accessibility the same. Distinct from [[nunjucks-programming]] (writing in the framework itself), [[web-framework-from-nunjucks-into-alpine]] (the reverse direction), [[refactoring]] (restructuring code within one framework), and [[programming-from-javascript-into-typescript]] (converting a language, not a framework).
+description: Use when asked to convert, port, migrate, or rewrite a web UI from Alpine into Nunjucks, including components, templates, state, effects, props and events, forms, styling, routing, rendering mode, and tests, while keeping behavior and accessibility the same. Distinct from [[alpine-programming]] and [[nunjucks-programming]] (writing in the framework itself), [[web-framework-from-nunjucks-into-alpine]] (the reverse direction), [[refactoring]] (restructuring code within one framework), and [[programming-from-javascript-into-typescript]] (converting a language, not a framework).
 ---
 
 # Web Framework from Alpine into Nunjucks
@@ -181,6 +181,7 @@ Open questions and risks: [list]
 
 - Alpine: [https://alpinejs.dev/](https://alpinejs.dev/) for the official documentation.
 - Nunjucks: [https://mozilla.github.io/nunjucks/](https://mozilla.github.io/nunjucks/) for the official documentation.
+- [[alpine-programming]] for Alpine.
 - [[nunjucks-programming]] for Nunjucks.
 - [[web-framework-from-nunjucks-into-alpine]] for the reverse direction.
 - [[refactoring]] for restructuring within one framework.

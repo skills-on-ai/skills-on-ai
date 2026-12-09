@@ -1,6 +1,6 @@
 ---
 name: web-framework-from-alpine-into-svelte
-description: Use when asked to convert, port, migrate, or rewrite a web UI from Alpine into Svelte, including components, templates, state, effects, props and events, forms, styling, routing, rendering mode, and tests, while keeping behavior and accessibility the same. Distinct from [[svelte-programming]] (writing in the framework itself), [[web-framework-from-svelte-into-alpine]] (the reverse direction), [[refactoring]] (restructuring code within one framework), and [[programming-from-javascript-into-typescript]] (converting a language, not a framework).
+description: Use when asked to convert, port, migrate, or rewrite a web UI from Alpine into Svelte, including components, templates, state, effects, props and events, forms, styling, routing, rendering mode, and tests, while keeping behavior and accessibility the same. Distinct from [[alpine-programming]] and [[svelte-programming]] (writing in the framework itself), [[web-framework-from-svelte-into-alpine]] (the reverse direction), [[refactoring]] (restructuring code within one framework), and [[programming-from-javascript-into-typescript]] (converting a language, not a framework).
 ---
 
 # Web Framework from Alpine into Svelte
@@ -176,6 +176,7 @@ Open questions and risks: [list]
 
 - Alpine: [https://alpinejs.dev/](https://alpinejs.dev/) for the official documentation.
 - Svelte: [https://svelte.dev/](https://svelte.dev/) for the official documentation.
+- [[alpine-programming]] for Alpine.
 - [[svelte-programming]] for Svelte.
 - [[web-framework-from-svelte-into-alpine]] for the reverse direction.
 - [[refactoring]] for restructuring within one framework.

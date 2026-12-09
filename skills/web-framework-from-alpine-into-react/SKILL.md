@@ -1,6 +1,6 @@
 ---
 name: web-framework-from-alpine-into-react
-description: Use when asked to convert, port, migrate, or rewrite a web UI from Alpine into React, including components, templates, state, effects, props and events, forms, styling, routing, rendering mode, and tests, while keeping behavior and accessibility the same. Distinct from [[react-programming]] (writing in the framework itself), [[web-framework-from-react-into-alpine]] (the reverse direction), [[refactoring]] (restructuring code within one framework), and [[programming-from-javascript-into-typescript]] (converting a language, not a framework).
+description: Use when asked to convert, port, migrate, or rewrite a web UI from Alpine into React, including components, templates, state, effects, props and events, forms, styling, routing, rendering mode, and tests, while keeping behavior and accessibility the same. Distinct from [[alpine-programming]] and [[react-programming]] (writing in the framework itself), [[web-framework-from-react-into-alpine]] (the reverse direction), [[refactoring]] (restructuring code within one framework), and [[programming-from-javascript-into-typescript]] (converting a language, not a framework).
 ---
 
 # Web Framework from Alpine into React
@@ -176,6 +176,7 @@ Open questions and risks: [list]
 
 - Alpine: [https://alpinejs.dev/](https://alpinejs.dev/) for the official documentation.
 - React: [https://react.dev/](https://react.dev/) for the official documentation.
+- [[alpine-programming]] for Alpine.
 - [[react-programming]] for React.
 - [[web-framework-from-react-into-alpine]] for the reverse direction.
 - [[refactoring]] for restructuring within one framework.

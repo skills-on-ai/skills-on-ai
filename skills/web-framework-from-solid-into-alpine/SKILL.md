@@ -1,6 +1,6 @@
 ---
 name: web-framework-from-solid-into-alpine
-description: Use when asked to convert, port, migrate, or rewrite a web UI from Solid into Alpine, including components, templates, state, effects, props and events, forms, styling, routing, rendering mode, and tests, while keeping behavior and accessibility the same. Distinct from  (writing in the framework itself), [[web-framework-from-alpine-into-solid]] (the reverse direction), [[refactoring]] (restructuring code within one framework), and [[programming-from-javascript-into-typescript]] (converting a language, not a framework).
+description: Use when asked to convert, port, migrate, or rewrite a web UI from Solid into Alpine, including components, templates, state, effects, props and events, forms, styling, routing, rendering mode, and tests, while keeping behavior and accessibility the same. Distinct from [[solid-programming]] and [[alpine-programming]] (writing in the framework itself), [[web-framework-from-alpine-into-solid]] (the reverse direction), [[refactoring]] (restructuring code within one framework), and [[programming-from-javascript-into-typescript]] (converting a language, not a framework).
 ---
 
 # Web Framework from Solid into Alpine
@@ -176,7 +176,8 @@ Open questions and risks: [list]
 
 - Solid: [https://www.solidjs.com/](https://www.solidjs.com/) for the official documentation.
 - Alpine: [https://alpinejs.dev/](https://alpinejs.dev/) for the official documentation.
-
+- [[solid-programming]] for Solid.
+- [[alpine-programming]] for Alpine.
 - [[web-framework-from-alpine-into-solid]] for the reverse direction.
 - [[refactoring]] for restructuring within one framework.
 - [[unit-testing]] for tests, and [[web-content-accessibility-guidelines]]
