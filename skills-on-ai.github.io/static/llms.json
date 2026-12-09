@@ -2,7 +2,7 @@
  "name": "Skills on AI",
  "url": "https://skills-on-ai.org/",
  "repository": "https://github.com/skills-on-ai/skills-on-ai",
- "skillCount": 1191,
+ "skillCount": 1192,
  "categories": [
   {
    "title": "Accessibility & inclusion",
@@ -1265,6 +1265,13 @@
      "description": "Use when asked general questions about how health care systems and terminology work — care tiers (primary/secondary/tertiary), health insurance concepts, patient rights, or navigating a health system. This is general educational information about how health care works, not medical advice, diagnosis, or guidance for a specific person's condition — for symptoms or an actual emergency, see urgent-emergency-care.",
      "page": "https://skills-on-ai.org/skills/health-care/",
      "raw": "https://skills-on-ai.org/skills/health-care/SKILL.md"
+    },
+    {
+     "name": "methane-emergency-communication",
+     "title": "Methane Emergency Communication",
+     "description": "Use when asked to compose, structure, teach, or check a METHANE report (also written M/ETHANE) — the standard message first responders and control rooms use to pass critical information in the opening minutes of a major incident, from the UK's Joint Emergency Services Interoperability Principles (JESIP). Distinct from [[medical-sbar-handoff]] (a clinical handover of one patient), [[incident-response-plan]] (a plan, not a live message), [[crisis-communication-plan]] (external messaging to media and the public), and [[government-emergency-management-plan]] (the whole-of-government plan); this skill is the short, live, structured report.",
+     "page": "https://skills-on-ai.org/skills/methane-emergency-communication/",
+     "raw": "https://skills-on-ai.org/skills/methane-emergency-communication/SKILL.md"
     },
     {
      "name": "urgent-emergency-care",

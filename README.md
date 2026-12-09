@@ -243,6 +243,7 @@ and every skill is listed once, in alphabetical order.
 - [care-plan](skills/care-plan/)
 - [first-aid](skills/first-aid/)
 - [health-care](skills/health-care/)
+- [methane-emergency-communication](skills/methane-emergency-communication/)
 - [urgent-emergency-care](skills/urgent-emergency-care/)
 
 ## Health care
