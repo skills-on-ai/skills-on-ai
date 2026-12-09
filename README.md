@@ -244,6 +244,7 @@ and every skill is listed once, in alphabetical order.
 - [ethane-emergency-communication](skills/ethane-emergency-communication/)
 - [first-aid](skills/first-aid/)
 - [health-care](skills/health-care/)
+- [iimarch-emergency-briefing](skills/iimarch-emergency-briefing/)
 - [methane-emergency-communication](skills/methane-emergency-communication/)
 - [urgent-emergency-care](skills/urgent-emergency-care/)
 

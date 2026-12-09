@@ -229,6 +229,7 @@ Skills:
 - {playwright,selenium}-testing-with-{javascript,python,rust,typescript}
 - {health-care,urgent-emergency-care,first-aid}
 - {methane,ethane}-emergency-communication
+- iimarch-emergency-briefing
 - {project,program,portfolio,practice,product}-management
 - {critical-path,critical-chain}
 - {public-relations,marketing,sales,legal,finance,communications,operations,information}-manager
