@@ -180,6 +180,9 @@ and every skill is listed once, in alphabetical order.
 
 - [digital-health-guide](skills/digital-health-guide/)
 - [digital-health-metrics](skills/digital-health-metrics/)
+- [loinc-clinical-coding](skills/loinc-clinical-coding/)
+- [opcs-clinical-coding](skills/opcs-clinical-coding/)
+- [unified-code-for-units-of-measure](skills/unified-code-for-units-of-measure/)
 
 ## Enterprise
 

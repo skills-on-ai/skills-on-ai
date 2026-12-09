@@ -43,6 +43,9 @@ Skills:
 - {aws,azure,civo,google,scaleway}-cloud
 - {claude,gemini,gpt,mistral,gb1,glimmer,ollama}-ai
 - {javascript,python,rust,typescript}-programming
+- loinc-clinical-coding
+- opcs-clinical-coding
+- unified-code-for-units-of-measure
 - {java,elixir,ruby}-programming
 - {c-sharp,dot-net,delphi,r,julia,go,pascal,lisp,scheme,zig}-programming
 - {c-plus-plus,c,objective-c,swift,kotlin}-programming
