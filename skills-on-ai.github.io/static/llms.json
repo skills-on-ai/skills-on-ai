@@ -2,7 +2,7 @@
  "name": "Skills on AI",
  "url": "https://skills-on-ai.org/",
  "repository": "https://github.com/skills-on-ai/skills-on-ai",
- "skillCount": 1198,
+ "skillCount": 1199,
  "categories": [
   {
    "title": "Accessibility & inclusion",
@@ -1279,6 +1279,13 @@
      "description": "Use when asked to prepare, deliver, structure, or check an IIMARCH briefing — the seven-heading format UK emergency services use to brief the people who will carry out an operation or incident response (Information, Intent, Method, Administration, Risk assessment, Communications, Humanitarian issues), from the Joint Emergency Services Interoperability Principles (JESIP). Distinct from [[methane-emergency-communication]] and [[ethane-emergency-communication]] (short live reports of what is happening, which feed the I for Information), [[medical-sbar-handoff]] (a clinical handover of one patient), [[incident-response-plan]] (a standing plan), and [[crisis-communication-plan]] (external messaging).",
      "page": "https://skills-on-ai.org/skills/iimarch-emergency-briefing/",
      "raw": "https://skills-on-ai.org/skills/iimarch-emergency-briefing/SKILL.md"
+    },
+    {
+     "name": "incident-command-system-emergency-response",
+     "title": "Incident Command System Emergency Response",
+     "description": "Use when asked to explain, apply, teach, or check the US Incident Command System (ICS) — the standardized on-scene management structure within FEMA's National Incident Management System (NIMS) — including its five functional areas, Command Staff, Unified Command, span of control, Incident Action Plan, and ICS forms, or to compare it with UK JESIP. Distinct from [[jesip-emergency-response]] (the UK behavioral framework), [[joint-decision-model-emergency-response]] (the UK joint decision loop), [[government-emergency-management-plan]] (an organization's plan), [[incident-response-plan]] (internal operational or technical response), and [[stakeholder-engagement-emergency-response]] (engaging the wider stakeholders).",
+     "page": "https://skills-on-ai.org/skills/incident-command-system-emergency-response/",
+     "raw": "https://skills-on-ai.org/skills/incident-command-system-emergency-response/SKILL.md"
     },
     {
      "name": "jesip-emergency-response",

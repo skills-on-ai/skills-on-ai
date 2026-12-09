@@ -230,6 +230,7 @@ Skills:
 - {health-care,urgent-emergency-care,first-aid}
 - {methane,ethane}-emergency-communication
 - iimarch-emergency-briefing
+- incident-command-system-emergency-response
 - jesip-emergency-response
 - joint-decision-model-emergency-response
 - public-relations-emergency-response
