@@ -230,6 +230,7 @@ Skills:
 - {health-care,urgent-emergency-care,first-aid}
 - {methane,ethane}-emergency-communication
 - iimarch-emergency-briefing
+- jesip-emergency-response
 - {project,program,portfolio,practice,product}-management
 - {critical-path,critical-chain}
 - {public-relations,marketing,sales,legal,finance,communications,operations,information}-manager

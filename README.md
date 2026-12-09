@@ -245,6 +245,7 @@ and every skill is listed once, in alphabetical order.
 - [first-aid](skills/first-aid/)
 - [health-care](skills/health-care/)
 - [iimarch-emergency-briefing](skills/iimarch-emergency-briefing/)
+- [jesip-emergency-response](skills/jesip-emergency-response/)
 - [methane-emergency-communication](skills/methane-emergency-communication/)
 - [urgent-emergency-care](skills/urgent-emergency-care/)
 
