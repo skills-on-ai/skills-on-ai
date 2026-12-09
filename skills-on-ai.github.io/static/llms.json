@@ -2,7 +2,7 @@
  "name": "Skills on AI",
  "url": "https://skills-on-ai.org/",
  "repository": "https://github.com/skills-on-ai/skills-on-ai",
- "skillCount": 1197,
+ "skillCount": 1198,
  "categories": [
   {
    "title": "Accessibility & inclusion",
@@ -1300,6 +1300,13 @@
      "description": "Use when asked to compose, structure, teach, or check a METHANE report (also written M/ETHANE) — the standard message first responders and control rooms use to pass critical information in the opening minutes of a major incident, from the UK's Joint Emergency Services Interoperability Principles (JESIP). Distinct from [[medical-sbar-handoff]] (a clinical handover of one patient), [[incident-response-plan]] (a plan, not a live message), [[crisis-communication-plan]] (external messaging to media and the public), and [[government-emergency-management-plan]] (the whole-of-government plan); this skill is the short, live, structured report.",
      "page": "https://skills-on-ai.org/skills/methane-emergency-communication/",
      "raw": "https://skills-on-ai.org/skills/methane-emergency-communication/SKILL.md"
+    },
+    {
+     "name": "public-relations-emergency-response",
+     "title": "Public Relations Emergency Response",
+     "description": "Use when asked to plan, draft, or check media relations and public information during an emergency — holding statements, spokesperson roles, media briefings, joint multi-agency messaging, social media, and rumor handling — across the response and recovery phases. Distinct from [[stakeholder-engagement-emergency-response]] (all groups to engage, not only media and public messaging), [[crisis-communication-plan]] (one organization's own crisis, not a multi-agency emergency), [[public-relations-manager]] (the PR role in everyday work), [[press-release]] (the single document), and [[jesip-emergency-response]] (how agencies work together).",
+     "page": "https://skills-on-ai.org/skills/public-relations-emergency-response/",
+     "raw": "https://skills-on-ai.org/skills/public-relations-emergency-response/SKILL.md"
     },
     {
      "name": "stakeholder-engagement-emergency-response",

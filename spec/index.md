@@ -232,6 +232,7 @@ Skills:
 - iimarch-emergency-briefing
 - jesip-emergency-response
 - joint-decision-model-emergency-response
+- public-relations-emergency-response
 - stakeholder-engagement-emergency-response
 - {project,program,portfolio,practice,product}-management
 - {critical-path,critical-chain}

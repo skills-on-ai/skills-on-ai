@@ -176,6 +176,7 @@ Then add:
 - [Civil Contingencies Act 2004 (legislation.gov.uk)](https://www.legislation.gov.uk/ukpga/2004/36/contents)
   and its 2005 Contingency Planning Regulations, for the UK duty to
   warn, inform, and advise the public.
+- [[public-relations-emergency-response]] for media and public messaging.
 - [[stakeholder-analysis]] for the full mapping method.
 - [[raci-matrix]] for assigning responsibility.
 - [[jesip-emergency-response]] for how responding agencies work
