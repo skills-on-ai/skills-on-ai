@@ -248,6 +248,7 @@ and every skill is listed once, in alphabetical order.
 - [jesip-emergency-response](skills/jesip-emergency-response/)
 - [joint-decision-model-emergency-response](skills/joint-decision-model-emergency-response/)
 - [methane-emergency-communication](skills/methane-emergency-communication/)
+- [stakeholder-engagement-emergency-response](skills/stakeholder-engagement-emergency-response/)
 - [urgent-emergency-care](skills/urgent-emergency-care/)
 
 ## Health care

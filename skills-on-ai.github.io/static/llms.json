@@ -2,7 +2,7 @@
  "name": "Skills on AI",
  "url": "https://skills-on-ai.org/",
  "repository": "https://github.com/skills-on-ai/skills-on-ai",
- "skillCount": 1196,
+ "skillCount": 1197,
  "categories": [
   {
    "title": "Accessibility & inclusion",
@@ -1300,6 +1300,13 @@
      "description": "Use when asked to compose, structure, teach, or check a METHANE report (also written M/ETHANE) — the standard message first responders and control rooms use to pass critical information in the opening minutes of a major incident, from the UK's Joint Emergency Services Interoperability Principles (JESIP). Distinct from [[medical-sbar-handoff]] (a clinical handover of one patient), [[incident-response-plan]] (a plan, not a live message), [[crisis-communication-plan]] (external messaging to media and the public), and [[government-emergency-management-plan]] (the whole-of-government plan); this skill is the short, live, structured report.",
      "page": "https://skills-on-ai.org/skills/methane-emergency-communication/",
      "raw": "https://skills-on-ai.org/skills/methane-emergency-communication/SKILL.md"
+    },
+    {
+     "name": "stakeholder-engagement-emergency-response",
+     "title": "Stakeholder Engagement Emergency Response",
+     "description": "Use when asked to plan, run, or check who needs to be informed, consulted, or involved during an emergency — responders, partner agencies, affected people, vulnerable groups, community leaders, businesses, media, and officials — across the preparation, response, and recovery phases. Distinct from [[stakeholder-analysis]] (the general method of mapping stakeholders, with no emergency timing), [[crisis-communication-plan]] (an organization's external messaging in its own crisis), [[jesip-emergency-response]] (how responding agencies work with each other), [[government-emergency-management-plan]] (the whole plan), and [[raci-matrix]] (who is responsible for what once the groups are known).",
+     "page": "https://skills-on-ai.org/skills/stakeholder-engagement-emergency-response/",
+     "raw": "https://skills-on-ai.org/skills/stakeholder-engagement-emergency-response/SKILL.md"
     },
     {
      "name": "urgent-emergency-care",

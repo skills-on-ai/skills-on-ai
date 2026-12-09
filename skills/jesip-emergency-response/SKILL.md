@@ -205,6 +205,7 @@ Review: [next review time or trigger]
   [[ethane-emergency-communication]] for the scene report.
 - [[iimarch-emergency-briefing]] for the briefing.
 - [[joint-decision-model-emergency-response]] for running and recording a joint decision.
+- [[stakeholder-engagement-emergency-response]] for engaging the wider stakeholders.
 - [[government-emergency-management-plan]] for the wider plan.
 - [[incident-response-plan]] for internal operational response.
 - [[ooda-loop]] for a general decision cycle.
