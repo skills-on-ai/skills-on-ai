@@ -47,6 +47,7 @@ Skills:
 - {c-sharp,dot-net,delphi,r,julia,go,pascal,lisp,scheme,zig}-programming
 - {c-plus-plus,c,objective-c,swift,kotlin}-programming
 - {svelte,angular,react,vue,blazor,nunjucks}-programming
+- web-framework-from-{svelte,react,vue,angular,nunjucks,solid,alpine}-into-{svelte,react,vue,angular,nunjucks,solid,alpine} (every ordered pair of two different frameworks)
 - programming-from-{rust,go,java,c,cpp,csharp,javascript,typescript,delphi,swift,python,kotlin,elixir,ruby,zig}-into-{rust,go,java,c,cpp,csharp,javascript,typescript,delphi,swift,python,kotlin,elixir,ruby,zig} (every ordered pair of two different languages)
 - task-analysis
 - {cognitive,hierarchical}-task-analysis

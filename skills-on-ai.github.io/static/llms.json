@@ -2,7 +2,7 @@
  "name": "Skills on AI",
  "url": "https://skills-on-ai.org/",
  "repository": "https://github.com/skills-on-ai/skills-on-ai",
- "skillCount": 1412,
+ "skillCount": 1454,
  "categories": [
   {
    "title": "Accessibility & inclusion",
@@ -6536,6 +6536,305 @@
      "description": "Use when asked to write, explain, or debug general-purpose Vue code — the Composition API, reactivity (ref/reactive), single-file components, directives — as a JavaScript/TypeScript UI framework, distinct from lily-design-system-vue's specific component package built on it.",
      "page": "https://skills-on-ai.org/skills/vue-programming/",
      "raw": "https://skills-on-ai.org/skills/vue-programming/SKILL.md"
+    }
+   ]
+  },
+  {
+   "title": "Software Engineering › Web Framework Conversion",
+   "skills": [
+    {
+     "name": "web-framework-from-alpine-into-angular",
+     "title": "Web Framework From Alpine Into Angular",
+     "description": "Use when asked to convert, port, migrate, or rewrite a web UI from Alpine into Angular, including components, templates, state, effects, props and events, forms, styling, routing, rendering mode, and tests, while keeping behavior and accessibility the same. Distinct from [[angular-programming]] (writing in the framework itself), [[web-framework-from-angular-into-alpine]] (the reverse direction), [[refactoring]] (restructuring code within one framework), and [[programming-from-javascript-into-typescript]] (converting a language, not a framework).",
+     "page": "https://skills-on-ai.org/skills/web-framework-from-alpine-into-angular/",
+     "raw": "https://skills-on-ai.org/skills/web-framework-from-alpine-into-angular/SKILL.md"
+    },
+    {
+     "name": "web-framework-from-alpine-into-nunjucks",
+     "title": "Web Framework From Alpine Into Nunjucks",
+     "description": "Use when asked to convert, port, migrate, or rewrite a web UI from Alpine into Nunjucks, including components, templates, state, effects, props and events, forms, styling, routing, rendering mode, and tests, while keeping behavior and accessibility the same. Distinct from [[nunjucks-programming]] (writing in the framework itself), [[web-framework-from-nunjucks-into-alpine]] (the reverse direction), [[refactoring]] (restructuring code within one framework), and [[programming-from-javascript-into-typescript]] (converting a language, not a framework).",
+     "page": "https://skills-on-ai.org/skills/web-framework-from-alpine-into-nunjucks/",
+     "raw": "https://skills-on-ai.org/skills/web-framework-from-alpine-into-nunjucks/SKILL.md"
+    },
+    {
+     "name": "web-framework-from-alpine-into-react",
+     "title": "Web Framework From Alpine Into React",
+     "description": "Use when asked to convert, port, migrate, or rewrite a web UI from Alpine into React, including components, templates, state, effects, props and events, forms, styling, routing, rendering mode, and tests, while keeping behavior and accessibility the same. Distinct from [[react-programming]] (writing in the framework itself), [[web-framework-from-react-into-alpine]] (the reverse direction), [[refactoring]] (restructuring code within one framework), and [[programming-from-javascript-into-typescript]] (converting a language, not a framework).",
+     "page": "https://skills-on-ai.org/skills/web-framework-from-alpine-into-react/",
+     "raw": "https://skills-on-ai.org/skills/web-framework-from-alpine-into-react/SKILL.md"
+    },
+    {
+     "name": "web-framework-from-alpine-into-solid",
+     "title": "Web Framework From Alpine Into Solid",
+     "description": "Use when asked to convert, port, migrate, or rewrite a web UI from Alpine into Solid, including components, templates, state, effects, props and events, forms, styling, routing, rendering mode, and tests, while keeping behavior and accessibility the same. Distinct from  (writing in the framework itself), [[web-framework-from-solid-into-alpine]] (the reverse direction), [[refactoring]] (restructuring code within one framework), and [[programming-from-javascript-into-typescript]] (converting a language, not a framework).",
+     "page": "https://skills-on-ai.org/skills/web-framework-from-alpine-into-solid/",
+     "raw": "https://skills-on-ai.org/skills/web-framework-from-alpine-into-solid/SKILL.md"
+    },
+    {
+     "name": "web-framework-from-alpine-into-svelte",
+     "title": "Web Framework From Alpine Into Svelte",
+     "description": "Use when asked to convert, port, migrate, or rewrite a web UI from Alpine into Svelte, including components, templates, state, effects, props and events, forms, styling, routing, rendering mode, and tests, while keeping behavior and accessibility the same. Distinct from [[svelte-programming]] (writing in the framework itself), [[web-framework-from-svelte-into-alpine]] (the reverse direction), [[refactoring]] (restructuring code within one framework), and [[programming-from-javascript-into-typescript]] (converting a language, not a framework).",
+     "page": "https://skills-on-ai.org/skills/web-framework-from-alpine-into-svelte/",
+     "raw": "https://skills-on-ai.org/skills/web-framework-from-alpine-into-svelte/SKILL.md"
+    },
+    {
+     "name": "web-framework-from-alpine-into-vue",
+     "title": "Web Framework From Alpine Into Vue",
+     "description": "Use when asked to convert, port, migrate, or rewrite a web UI from Alpine into Vue, including components, templates, state, effects, props and events, forms, styling, routing, rendering mode, and tests, while keeping behavior and accessibility the same. Distinct from [[vue-programming]] (writing in the framework itself), [[web-framework-from-vue-into-alpine]] (the reverse direction), [[refactoring]] (restructuring code within one framework), and [[programming-from-javascript-into-typescript]] (converting a language, not a framework).",
+     "page": "https://skills-on-ai.org/skills/web-framework-from-alpine-into-vue/",
+     "raw": "https://skills-on-ai.org/skills/web-framework-from-alpine-into-vue/SKILL.md"
+    },
+    {
+     "name": "web-framework-from-angular-into-alpine",
+     "title": "Web Framework From Angular Into Alpine",
+     "description": "Use when asked to convert, port, migrate, or rewrite a web UI from Angular into Alpine, including components, templates, state, effects, props and events, forms, styling, routing, rendering mode, and tests, while keeping behavior and accessibility the same. Distinct from [[angular-programming]] (writing in the framework itself), [[web-framework-from-alpine-into-angular]] (the reverse direction), [[refactoring]] (restructuring code within one framework), and [[programming-from-javascript-into-typescript]] (converting a language, not a framework).",
+     "page": "https://skills-on-ai.org/skills/web-framework-from-angular-into-alpine/",
+     "raw": "https://skills-on-ai.org/skills/web-framework-from-angular-into-alpine/SKILL.md"
+    },
+    {
+     "name": "web-framework-from-angular-into-nunjucks",
+     "title": "Web Framework From Angular Into Nunjucks",
+     "description": "Use when asked to convert, port, migrate, or rewrite a web UI from Angular into Nunjucks, including components, templates, state, effects, props and events, forms, styling, routing, rendering mode, and tests, while keeping behavior and accessibility the same. Distinct from [[angular-programming]] and [[nunjucks-programming]] (writing in the framework itself), [[web-framework-from-nunjucks-into-angular]] (the reverse direction), [[refactoring]] (restructuring code within one framework), and [[programming-from-javascript-into-typescript]] (converting a language, not a framework).",
+     "page": "https://skills-on-ai.org/skills/web-framework-from-angular-into-nunjucks/",
+     "raw": "https://skills-on-ai.org/skills/web-framework-from-angular-into-nunjucks/SKILL.md"
+    },
+    {
+     "name": "web-framework-from-angular-into-react",
+     "title": "Web Framework From Angular Into React",
+     "description": "Use when asked to convert, port, migrate, or rewrite a web UI from Angular into React, including components, templates, state, effects, props and events, forms, styling, routing, rendering mode, and tests, while keeping behavior and accessibility the same. Distinct from [[angular-programming]] and [[react-programming]] (writing in the framework itself), [[web-framework-from-react-into-angular]] (the reverse direction), [[refactoring]] (restructuring code within one framework), and [[programming-from-javascript-into-typescript]] (converting a language, not a framework).",
+     "page": "https://skills-on-ai.org/skills/web-framework-from-angular-into-react/",
+     "raw": "https://skills-on-ai.org/skills/web-framework-from-angular-into-react/SKILL.md"
+    },
+    {
+     "name": "web-framework-from-angular-into-solid",
+     "title": "Web Framework From Angular Into Solid",
+     "description": "Use when asked to convert, port, migrate, or rewrite a web UI from Angular into Solid, including components, templates, state, effects, props and events, forms, styling, routing, rendering mode, and tests, while keeping behavior and accessibility the same. Distinct from [[angular-programming]] (writing in the framework itself), [[web-framework-from-solid-into-angular]] (the reverse direction), [[refactoring]] (restructuring code within one framework), and [[programming-from-javascript-into-typescript]] (converting a language, not a framework).",
+     "page": "https://skills-on-ai.org/skills/web-framework-from-angular-into-solid/",
+     "raw": "https://skills-on-ai.org/skills/web-framework-from-angular-into-solid/SKILL.md"
+    },
+    {
+     "name": "web-framework-from-angular-into-svelte",
+     "title": "Web Framework From Angular Into Svelte",
+     "description": "Use when asked to convert, port, migrate, or rewrite a web UI from Angular into Svelte, including components, templates, state, effects, props and events, forms, styling, routing, rendering mode, and tests, while keeping behavior and accessibility the same. Distinct from [[angular-programming]] and [[svelte-programming]] (writing in the framework itself), [[web-framework-from-svelte-into-angular]] (the reverse direction), [[refactoring]] (restructuring code within one framework), and [[programming-from-javascript-into-typescript]] (converting a language, not a framework).",
+     "page": "https://skills-on-ai.org/skills/web-framework-from-angular-into-svelte/",
+     "raw": "https://skills-on-ai.org/skills/web-framework-from-angular-into-svelte/SKILL.md"
+    },
+    {
+     "name": "web-framework-from-angular-into-vue",
+     "title": "Web Framework From Angular Into Vue",
+     "description": "Use when asked to convert, port, migrate, or rewrite a web UI from Angular into Vue, including components, templates, state, effects, props and events, forms, styling, routing, rendering mode, and tests, while keeping behavior and accessibility the same. Distinct from [[angular-programming]] and [[vue-programming]] (writing in the framework itself), [[web-framework-from-vue-into-angular]] (the reverse direction), [[refactoring]] (restructuring code within one framework), and [[programming-from-javascript-into-typescript]] (converting a language, not a framework).",
+     "page": "https://skills-on-ai.org/skills/web-framework-from-angular-into-vue/",
+     "raw": "https://skills-on-ai.org/skills/web-framework-from-angular-into-vue/SKILL.md"
+    },
+    {
+     "name": "web-framework-from-nunjucks-into-alpine",
+     "title": "Web Framework From Nunjucks Into Alpine",
+     "description": "Use when asked to convert, port, migrate, or rewrite a web UI from Nunjucks into Alpine, including components, templates, state, effects, props and events, forms, styling, routing, rendering mode, and tests, while keeping behavior and accessibility the same. Distinct from [[nunjucks-programming]] (writing in the framework itself), [[web-framework-from-alpine-into-nunjucks]] (the reverse direction), [[refactoring]] (restructuring code within one framework), and [[programming-from-javascript-into-typescript]] (converting a language, not a framework).",
+     "page": "https://skills-on-ai.org/skills/web-framework-from-nunjucks-into-alpine/",
+     "raw": "https://skills-on-ai.org/skills/web-framework-from-nunjucks-into-alpine/SKILL.md"
+    },
+    {
+     "name": "web-framework-from-nunjucks-into-angular",
+     "title": "Web Framework From Nunjucks Into Angular",
+     "description": "Use when asked to convert, port, migrate, or rewrite a web UI from Nunjucks into Angular, including components, templates, state, effects, props and events, forms, styling, routing, rendering mode, and tests, while keeping behavior and accessibility the same. Distinct from [[nunjucks-programming]] and [[angular-programming]] (writing in the framework itself), [[web-framework-from-angular-into-nunjucks]] (the reverse direction), [[refactoring]] (restructuring code within one framework), and [[programming-from-javascript-into-typescript]] (converting a language, not a framework).",
+     "page": "https://skills-on-ai.org/skills/web-framework-from-nunjucks-into-angular/",
+     "raw": "https://skills-on-ai.org/skills/web-framework-from-nunjucks-into-angular/SKILL.md"
+    },
+    {
+     "name": "web-framework-from-nunjucks-into-react",
+     "title": "Web Framework From Nunjucks Into React",
+     "description": "Use when asked to convert, port, migrate, or rewrite a web UI from Nunjucks into React, including components, templates, state, effects, props and events, forms, styling, routing, rendering mode, and tests, while keeping behavior and accessibility the same. Distinct from [[nunjucks-programming]] and [[react-programming]] (writing in the framework itself), [[web-framework-from-react-into-nunjucks]] (the reverse direction), [[refactoring]] (restructuring code within one framework), and [[programming-from-javascript-into-typescript]] (converting a language, not a framework).",
+     "page": "https://skills-on-ai.org/skills/web-framework-from-nunjucks-into-react/",
+     "raw": "https://skills-on-ai.org/skills/web-framework-from-nunjucks-into-react/SKILL.md"
+    },
+    {
+     "name": "web-framework-from-nunjucks-into-solid",
+     "title": "Web Framework From Nunjucks Into Solid",
+     "description": "Use when asked to convert, port, migrate, or rewrite a web UI from Nunjucks into Solid, including components, templates, state, effects, props and events, forms, styling, routing, rendering mode, and tests, while keeping behavior and accessibility the same. Distinct from [[nunjucks-programming]] (writing in the framework itself), [[web-framework-from-solid-into-nunjucks]] (the reverse direction), [[refactoring]] (restructuring code within one framework), and [[programming-from-javascript-into-typescript]] (converting a language, not a framework).",
+     "page": "https://skills-on-ai.org/skills/web-framework-from-nunjucks-into-solid/",
+     "raw": "https://skills-on-ai.org/skills/web-framework-from-nunjucks-into-solid/SKILL.md"
+    },
+    {
+     "name": "web-framework-from-nunjucks-into-svelte",
+     "title": "Web Framework From Nunjucks Into Svelte",
+     "description": "Use when asked to convert, port, migrate, or rewrite a web UI from Nunjucks into Svelte, including components, templates, state, effects, props and events, forms, styling, routing, rendering mode, and tests, while keeping behavior and accessibility the same. Distinct from [[nunjucks-programming]] and [[svelte-programming]] (writing in the framework itself), [[web-framework-from-svelte-into-nunjucks]] (the reverse direction), [[refactoring]] (restructuring code within one framework), and [[programming-from-javascript-into-typescript]] (converting a language, not a framework).",
+     "page": "https://skills-on-ai.org/skills/web-framework-from-nunjucks-into-svelte/",
+     "raw": "https://skills-on-ai.org/skills/web-framework-from-nunjucks-into-svelte/SKILL.md"
+    },
+    {
+     "name": "web-framework-from-nunjucks-into-vue",
+     "title": "Web Framework From Nunjucks Into Vue",
+     "description": "Use when asked to convert, port, migrate, or rewrite a web UI from Nunjucks into Vue, including components, templates, state, effects, props and events, forms, styling, routing, rendering mode, and tests, while keeping behavior and accessibility the same. Distinct from [[nunjucks-programming]] and [[vue-programming]] (writing in the framework itself), [[web-framework-from-vue-into-nunjucks]] (the reverse direction), [[refactoring]] (restructuring code within one framework), and [[programming-from-javascript-into-typescript]] (converting a language, not a framework).",
+     "page": "https://skills-on-ai.org/skills/web-framework-from-nunjucks-into-vue/",
+     "raw": "https://skills-on-ai.org/skills/web-framework-from-nunjucks-into-vue/SKILL.md"
+    },
+    {
+     "name": "web-framework-from-react-into-alpine",
+     "title": "Web Framework From React Into Alpine",
+     "description": "Use when asked to convert, port, migrate, or rewrite a web UI from React into Alpine, including components, templates, state, effects, props and events, forms, styling, routing, rendering mode, and tests, while keeping behavior and accessibility the same. Distinct from [[react-programming]] (writing in the framework itself), [[web-framework-from-alpine-into-react]] (the reverse direction), [[refactoring]] (restructuring code within one framework), and [[programming-from-javascript-into-typescript]] (converting a language, not a framework).",
+     "page": "https://skills-on-ai.org/skills/web-framework-from-react-into-alpine/",
+     "raw": "https://skills-on-ai.org/skills/web-framework-from-react-into-alpine/SKILL.md"
+    },
+    {
+     "name": "web-framework-from-react-into-angular",
+     "title": "Web Framework From React Into Angular",
+     "description": "Use when asked to convert, port, migrate, or rewrite a web UI from React into Angular, including components, templates, state, effects, props and events, forms, styling, routing, rendering mode, and tests, while keeping behavior and accessibility the same. Distinct from [[react-programming]] and [[angular-programming]] (writing in the framework itself), [[web-framework-from-angular-into-react]] (the reverse direction), [[refactoring]] (restructuring code within one framework), and [[programming-from-javascript-into-typescript]] (converting a language, not a framework).",
+     "page": "https://skills-on-ai.org/skills/web-framework-from-react-into-angular/",
+     "raw": "https://skills-on-ai.org/skills/web-framework-from-react-into-angular/SKILL.md"
+    },
+    {
+     "name": "web-framework-from-react-into-nunjucks",
+     "title": "Web Framework From React Into Nunjucks",
+     "description": "Use when asked to convert, port, migrate, or rewrite a web UI from React into Nunjucks, including components, templates, state, effects, props and events, forms, styling, routing, rendering mode, and tests, while keeping behavior and accessibility the same. Distinct from [[react-programming]] and [[nunjucks-programming]] (writing in the framework itself), [[web-framework-from-nunjucks-into-react]] (the reverse direction), [[refactoring]] (restructuring code within one framework), and [[programming-from-javascript-into-typescript]] (converting a language, not a framework).",
+     "page": "https://skills-on-ai.org/skills/web-framework-from-react-into-nunjucks/",
+     "raw": "https://skills-on-ai.org/skills/web-framework-from-react-into-nunjucks/SKILL.md"
+    },
+    {
+     "name": "web-framework-from-react-into-solid",
+     "title": "Web Framework From React Into Solid",
+     "description": "Use when asked to convert, port, migrate, or rewrite a web UI from React into Solid, including components, templates, state, effects, props and events, forms, styling, routing, rendering mode, and tests, while keeping behavior and accessibility the same. Distinct from [[react-programming]] (writing in the framework itself), [[web-framework-from-solid-into-react]] (the reverse direction), [[refactoring]] (restructuring code within one framework), and [[programming-from-javascript-into-typescript]] (converting a language, not a framework).",
+     "page": "https://skills-on-ai.org/skills/web-framework-from-react-into-solid/",
+     "raw": "https://skills-on-ai.org/skills/web-framework-from-react-into-solid/SKILL.md"
+    },
+    {
+     "name": "web-framework-from-react-into-svelte",
+     "title": "Web Framework From React Into Svelte",
+     "description": "Use when asked to convert, port, migrate, or rewrite a web UI from React into Svelte, including components, templates, state, effects, props and events, forms, styling, routing, rendering mode, and tests, while keeping behavior and accessibility the same. Distinct from [[react-programming]] and [[svelte-programming]] (writing in the framework itself), [[web-framework-from-svelte-into-react]] (the reverse direction), [[refactoring]] (restructuring code within one framework), and [[programming-from-javascript-into-typescript]] (converting a language, not a framework).",
+     "page": "https://skills-on-ai.org/skills/web-framework-from-react-into-svelte/",
+     "raw": "https://skills-on-ai.org/skills/web-framework-from-react-into-svelte/SKILL.md"
+    },
+    {
+     "name": "web-framework-from-react-into-vue",
+     "title": "Web Framework From React Into Vue",
+     "description": "Use when asked to convert, port, migrate, or rewrite a web UI from React into Vue, including components, templates, state, effects, props and events, forms, styling, routing, rendering mode, and tests, while keeping behavior and accessibility the same. Distinct from [[react-programming]] and [[vue-programming]] (writing in the framework itself), [[web-framework-from-vue-into-react]] (the reverse direction), [[refactoring]] (restructuring code within one framework), and [[programming-from-javascript-into-typescript]] (converting a language, not a framework).",
+     "page": "https://skills-on-ai.org/skills/web-framework-from-react-into-vue/",
+     "raw": "https://skills-on-ai.org/skills/web-framework-from-react-into-vue/SKILL.md"
+    },
+    {
+     "name": "web-framework-from-solid-into-alpine",
+     "title": "Web Framework From Solid Into Alpine",
+     "description": "Use when asked to convert, port, migrate, or rewrite a web UI from Solid into Alpine, including components, templates, state, effects, props and events, forms, styling, routing, rendering mode, and tests, while keeping behavior and accessibility the same. Distinct from  (writing in the framework itself), [[web-framework-from-alpine-into-solid]] (the reverse direction), [[refactoring]] (restructuring code within one framework), and [[programming-from-javascript-into-typescript]] (converting a language, not a framework).",
+     "page": "https://skills-on-ai.org/skills/web-framework-from-solid-into-alpine/",
+     "raw": "https://skills-on-ai.org/skills/web-framework-from-solid-into-alpine/SKILL.md"
+    },
+    {
+     "name": "web-framework-from-solid-into-angular",
+     "title": "Web Framework From Solid Into Angular",
+     "description": "Use when asked to convert, port, migrate, or rewrite a web UI from Solid into Angular, including components, templates, state, effects, props and events, forms, styling, routing, rendering mode, and tests, while keeping behavior and accessibility the same. Distinct from [[angular-programming]] (writing in the framework itself), [[web-framework-from-angular-into-solid]] (the reverse direction), [[refactoring]] (restructuring code within one framework), and [[programming-from-javascript-into-typescript]] (converting a language, not a framework).",
+     "page": "https://skills-on-ai.org/skills/web-framework-from-solid-into-angular/",
+     "raw": "https://skills-on-ai.org/skills/web-framework-from-solid-into-angular/SKILL.md"
+    },
+    {
+     "name": "web-framework-from-solid-into-nunjucks",
+     "title": "Web Framework From Solid Into Nunjucks",
+     "description": "Use when asked to convert, port, migrate, or rewrite a web UI from Solid into Nunjucks, including components, templates, state, effects, props and events, forms, styling, routing, rendering mode, and tests, while keeping behavior and accessibility the same. Distinct from [[nunjucks-programming]] (writing in the framework itself), [[web-framework-from-nunjucks-into-solid]] (the reverse direction), [[refactoring]] (restructuring code within one framework), and [[programming-from-javascript-into-typescript]] (converting a language, not a framework).",
+     "page": "https://skills-on-ai.org/skills/web-framework-from-solid-into-nunjucks/",
+     "raw": "https://skills-on-ai.org/skills/web-framework-from-solid-into-nunjucks/SKILL.md"
+    },
+    {
+     "name": "web-framework-from-solid-into-react",
+     "title": "Web Framework From Solid Into React",
+     "description": "Use when asked to convert, port, migrate, or rewrite a web UI from Solid into React, including components, templates, state, effects, props and events, forms, styling, routing, rendering mode, and tests, while keeping behavior and accessibility the same. Distinct from [[react-programming]] (writing in the framework itself), [[web-framework-from-react-into-solid]] (the reverse direction), [[refactoring]] (restructuring code within one framework), and [[programming-from-javascript-into-typescript]] (converting a language, not a framework).",
+     "page": "https://skills-on-ai.org/skills/web-framework-from-solid-into-react/",
+     "raw": "https://skills-on-ai.org/skills/web-framework-from-solid-into-react/SKILL.md"
+    },
+    {
+     "name": "web-framework-from-solid-into-svelte",
+     "title": "Web Framework From Solid Into Svelte",
+     "description": "Use when asked to convert, port, migrate, or rewrite a web UI from Solid into Svelte, including components, templates, state, effects, props and events, forms, styling, routing, rendering mode, and tests, while keeping behavior and accessibility the same. Distinct from [[svelte-programming]] (writing in the framework itself), [[web-framework-from-svelte-into-solid]] (the reverse direction), [[refactoring]] (restructuring code within one framework), and [[programming-from-javascript-into-typescript]] (converting a language, not a framework).",
+     "page": "https://skills-on-ai.org/skills/web-framework-from-solid-into-svelte/",
+     "raw": "https://skills-on-ai.org/skills/web-framework-from-solid-into-svelte/SKILL.md"
+    },
+    {
+     "name": "web-framework-from-solid-into-vue",
+     "title": "Web Framework From Solid Into Vue",
+     "description": "Use when asked to convert, port, migrate, or rewrite a web UI from Solid into Vue, including components, templates, state, effects, props and events, forms, styling, routing, rendering mode, and tests, while keeping behavior and accessibility the same. Distinct from [[vue-programming]] (writing in the framework itself), [[web-framework-from-vue-into-solid]] (the reverse direction), [[refactoring]] (restructuring code within one framework), and [[programming-from-javascript-into-typescript]] (converting a language, not a framework).",
+     "page": "https://skills-on-ai.org/skills/web-framework-from-solid-into-vue/",
+     "raw": "https://skills-on-ai.org/skills/web-framework-from-solid-into-vue/SKILL.md"
+    },
+    {
+     "name": "web-framework-from-svelte-into-alpine",
+     "title": "Web Framework From Svelte Into Alpine",
+     "description": "Use when asked to convert, port, migrate, or rewrite a web UI from Svelte into Alpine, including components, templates, state, effects, props and events, forms, styling, routing, rendering mode, and tests, while keeping behavior and accessibility the same. Distinct from [[svelte-programming]] (writing in the framework itself), [[web-framework-from-alpine-into-svelte]] (the reverse direction), [[refactoring]] (restructuring code within one framework), and [[programming-from-javascript-into-typescript]] (converting a language, not a framework).",
+     "page": "https://skills-on-ai.org/skills/web-framework-from-svelte-into-alpine/",
+     "raw": "https://skills-on-ai.org/skills/web-framework-from-svelte-into-alpine/SKILL.md"
+    },
+    {
+     "name": "web-framework-from-svelte-into-angular",
+     "title": "Web Framework From Svelte Into Angular",
+     "description": "Use when asked to convert, port, migrate, or rewrite a web UI from Svelte into Angular, including components, templates, state, effects, props and events, forms, styling, routing, rendering mode, and tests, while keeping behavior and accessibility the same. Distinct from [[svelte-programming]] and [[angular-programming]] (writing in the framework itself), [[web-framework-from-angular-into-svelte]] (the reverse direction), [[refactoring]] (restructuring code within one framework), and [[programming-from-javascript-into-typescript]] (converting a language, not a framework).",
+     "page": "https://skills-on-ai.org/skills/web-framework-from-svelte-into-angular/",
+     "raw": "https://skills-on-ai.org/skills/web-framework-from-svelte-into-angular/SKILL.md"
+    },
+    {
+     "name": "web-framework-from-svelte-into-nunjucks",
+     "title": "Web Framework From Svelte Into Nunjucks",
+     "description": "Use when asked to convert, port, migrate, or rewrite a web UI from Svelte into Nunjucks, including components, templates, state, effects, props and events, forms, styling, routing, rendering mode, and tests, while keeping behavior and accessibility the same. Distinct from [[svelte-programming]] and [[nunjucks-programming]] (writing in the framework itself), [[web-framework-from-nunjucks-into-svelte]] (the reverse direction), [[refactoring]] (restructuring code within one framework), and [[programming-from-javascript-into-typescript]] (converting a language, not a framework).",
+     "page": "https://skills-on-ai.org/skills/web-framework-from-svelte-into-nunjucks/",
+     "raw": "https://skills-on-ai.org/skills/web-framework-from-svelte-into-nunjucks/SKILL.md"
+    },
+    {
+     "name": "web-framework-from-svelte-into-react",
+     "title": "Web Framework From Svelte Into React",
+     "description": "Use when asked to convert, port, migrate, or rewrite a web UI from Svelte into React, including components, templates, state, effects, props and events, forms, styling, routing, rendering mode, and tests, while keeping behavior and accessibility the same. Distinct from [[svelte-programming]] and [[react-programming]] (writing in the framework itself), [[web-framework-from-react-into-svelte]] (the reverse direction), [[refactoring]] (restructuring code within one framework), and [[programming-from-javascript-into-typescript]] (converting a language, not a framework).",
+     "page": "https://skills-on-ai.org/skills/web-framework-from-svelte-into-react/",
+     "raw": "https://skills-on-ai.org/skills/web-framework-from-svelte-into-react/SKILL.md"
+    },
+    {
+     "name": "web-framework-from-svelte-into-solid",
+     "title": "Web Framework From Svelte Into Solid",
+     "description": "Use when asked to convert, port, migrate, or rewrite a web UI from Svelte into Solid, including components, templates, state, effects, props and events, forms, styling, routing, rendering mode, and tests, while keeping behavior and accessibility the same. Distinct from [[svelte-programming]] (writing in the framework itself), [[web-framework-from-solid-into-svelte]] (the reverse direction), [[refactoring]] (restructuring code within one framework), and [[programming-from-javascript-into-typescript]] (converting a language, not a framework).",
+     "page": "https://skills-on-ai.org/skills/web-framework-from-svelte-into-solid/",
+     "raw": "https://skills-on-ai.org/skills/web-framework-from-svelte-into-solid/SKILL.md"
+    },
+    {
+     "name": "web-framework-from-svelte-into-vue",
+     "title": "Web Framework From Svelte Into Vue",
+     "description": "Use when asked to convert, port, migrate, or rewrite a web UI from Svelte into Vue, including components, templates, state, effects, props and events, forms, styling, routing, rendering mode, and tests, while keeping behavior and accessibility the same. Distinct from [[svelte-programming]] and [[vue-programming]] (writing in the framework itself), [[web-framework-from-vue-into-svelte]] (the reverse direction), [[refactoring]] (restructuring code within one framework), and [[programming-from-javascript-into-typescript]] (converting a language, not a framework).",
+     "page": "https://skills-on-ai.org/skills/web-framework-from-svelte-into-vue/",
+     "raw": "https://skills-on-ai.org/skills/web-framework-from-svelte-into-vue/SKILL.md"
+    },
+    {
+     "name": "web-framework-from-vue-into-alpine",
+     "title": "Web Framework From Vue Into Alpine",
+     "description": "Use when asked to convert, port, migrate, or rewrite a web UI from Vue into Alpine, including components, templates, state, effects, props and events, forms, styling, routing, rendering mode, and tests, while keeping behavior and accessibility the same. Distinct from [[vue-programming]] (writing in the framework itself), [[web-framework-from-alpine-into-vue]] (the reverse direction), [[refactoring]] (restructuring code within one framework), and [[programming-from-javascript-into-typescript]] (converting a language, not a framework).",
+     "page": "https://skills-on-ai.org/skills/web-framework-from-vue-into-alpine/",
+     "raw": "https://skills-on-ai.org/skills/web-framework-from-vue-into-alpine/SKILL.md"
+    },
+    {
+     "name": "web-framework-from-vue-into-angular",
+     "title": "Web Framework From Vue Into Angular",
+     "description": "Use when asked to convert, port, migrate, or rewrite a web UI from Vue into Angular, including components, templates, state, effects, props and events, forms, styling, routing, rendering mode, and tests, while keeping behavior and accessibility the same. Distinct from [[vue-programming]] and [[angular-programming]] (writing in the framework itself), [[web-framework-from-angular-into-vue]] (the reverse direction), [[refactoring]] (restructuring code within one framework), and [[programming-from-javascript-into-typescript]] (converting a language, not a framework).",
+     "page": "https://skills-on-ai.org/skills/web-framework-from-vue-into-angular/",
+     "raw": "https://skills-on-ai.org/skills/web-framework-from-vue-into-angular/SKILL.md"
+    },
+    {
+     "name": "web-framework-from-vue-into-nunjucks",
+     "title": "Web Framework From Vue Into Nunjucks",
+     "description": "Use when asked to convert, port, migrate, or rewrite a web UI from Vue into Nunjucks, including components, templates, state, effects, props and events, forms, styling, routing, rendering mode, and tests, while keeping behavior and accessibility the same. Distinct from [[vue-programming]] and [[nunjucks-programming]] (writing in the framework itself), [[web-framework-from-nunjucks-into-vue]] (the reverse direction), [[refactoring]] (restructuring code within one framework), and [[programming-from-javascript-into-typescript]] (converting a language, not a framework).",
+     "page": "https://skills-on-ai.org/skills/web-framework-from-vue-into-nunjucks/",
+     "raw": "https://skills-on-ai.org/skills/web-framework-from-vue-into-nunjucks/SKILL.md"
+    },
+    {
+     "name": "web-framework-from-vue-into-react",
+     "title": "Web Framework From Vue Into React",
+     "description": "Use when asked to convert, port, migrate, or rewrite a web UI from Vue into React, including components, templates, state, effects, props and events, forms, styling, routing, rendering mode, and tests, while keeping behavior and accessibility the same. Distinct from [[vue-programming]] and [[react-programming]] (writing in the framework itself), [[web-framework-from-react-into-vue]] (the reverse direction), [[refactoring]] (restructuring code within one framework), and [[programming-from-javascript-into-typescript]] (converting a language, not a framework).",
+     "page": "https://skills-on-ai.org/skills/web-framework-from-vue-into-react/",
+     "raw": "https://skills-on-ai.org/skills/web-framework-from-vue-into-react/SKILL.md"
+    },
+    {
+     "name": "web-framework-from-vue-into-solid",
+     "title": "Web Framework From Vue Into Solid",
+     "description": "Use when asked to convert, port, migrate, or rewrite a web UI from Vue into Solid, including components, templates, state, effects, props and events, forms, styling, routing, rendering mode, and tests, while keeping behavior and accessibility the same. Distinct from [[vue-programming]] (writing in the framework itself), [[web-framework-from-solid-into-vue]] (the reverse direction), [[refactoring]] (restructuring code within one framework), and [[programming-from-javascript-into-typescript]] (converting a language, not a framework).",
+     "page": "https://skills-on-ai.org/skills/web-framework-from-vue-into-solid/",
+     "raw": "https://skills-on-ai.org/skills/web-framework-from-vue-into-solid/SKILL.md"
+    },
+    {
+     "name": "web-framework-from-vue-into-svelte",
+     "title": "Web Framework From Vue Into Svelte",
+     "description": "Use when asked to convert, port, migrate, or rewrite a web UI from Vue into Svelte, including components, templates, state, effects, props and events, forms, styling, routing, rendering mode, and tests, while keeping behavior and accessibility the same. Distinct from [[vue-programming]] and [[svelte-programming]] (writing in the framework itself), [[web-framework-from-svelte-into-vue]] (the reverse direction), [[refactoring]] (restructuring code within one framework), and [[programming-from-javascript-into-typescript]] (converting a language, not a framework).",
+     "page": "https://skills-on-ai.org/skills/web-framework-from-vue-into-svelte/",
+     "raw": "https://skills-on-ai.org/skills/web-framework-from-vue-into-svelte/SKILL.md"
     }
    ]
   },

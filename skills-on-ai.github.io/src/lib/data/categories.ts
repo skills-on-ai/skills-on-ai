@@ -63,6 +63,7 @@ export const categories: Category[] = [
 	{ slug: "software-engineering-programming-languages", title: "Software Engineering › Programming Languages" },
 	{ slug: "software-engineering-programming-language-conversion", title: "Software Engineering › Programming Language Conversion" },
 	{ slug: "software-engineering-web-frameworks", title: "Software Engineering › Web frameworks" },
+	{ slug: "software-engineering-web-framework-conversion", title: "Software Engineering › Web Framework Conversion" },
 	{ slug: "software-engineering-playwright-testing", title: "Software Engineering › Playwright testing" },
 	{ slug: "software-engineering-selenium-testing", title: "Software Engineering › Selenium testing" },
 	{ slug: "software-engineering-editors", title: "Software Engineering › Editors" },
