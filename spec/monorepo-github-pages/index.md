@@ -50,7 +50,7 @@ site's own `README.md` at [`skills-on-ai.github.io/`](../../skills-on-ai.github.
 
 | What | Where |
 | --- | --- |
-| Monorepo (source of truth) | the local clone of `skills-on-ai/skills-on-ai` (GitHub, GitLab, Codeberg) |
+| Monorepo (source of truth) | the local clone of `skills-on-ai/skills-on-ai` (GitHub, GitLab, Codeberg, Codefloe) |
 | Docs site subproject (edit here) | `skills-on-ai.github.io/` at the monorepo root |
 | Standalone export (read-only, derived) | `skills-on-ai/skills-on-ai.github.io` on GitHub |
 | Live site | <https://skills-on-ai.org/> (custom domain; GitHub Pages repo is still named `skills-on-ai.github.io` per the platform naming requirement) |

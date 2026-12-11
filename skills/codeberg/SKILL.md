@@ -28,7 +28,8 @@ version-control commands this builds on.
   GitLab — pushing to multiple remotes for redundancy or as a stance
   against depending entirely on any single commercially-owned platform
   (this monorepo's own multi-forge push setup, fanning out `origin` to
-  GitHub, GitLab, and Codeberg, is a real example of that pattern).
+  GitHub, GitLab, Codeberg, and Codefloe, is a real example of that
+  pattern).
 
 ## Pull requests
 

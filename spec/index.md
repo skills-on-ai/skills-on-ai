@@ -589,7 +589,7 @@ followed automatically by, without a separate ask each time:
 1. Regenerate the generated site data: `bin/generate-skills-data`.
 2. Commit the change on a short-lived branch.
 3. Merge that branch into `main` (fast-forward when possible).
-4. Push `main` to the `origin` remotes (GitHub, GitLab, Codeberg).
+4. Push `main` to the `origin` remotes (GitHub, GitLab, Codeberg, and Codefloe).
 5. Publish the site: `make github-pages` (see
    [monorepo-github-pages](monorepo-github-pages/index.md)).
 
@@ -598,10 +598,14 @@ cover structural or destructive git operations (rewriting history,
 force-pushing, deleting skills, changing remotes) — those still require
 an explicit ask.
 
-`origin` has one fetch URL (GitHub) and three push URLs (GitHub, GitLab, and
-Codeberg, all `skills-on-ai/skills-on-ai`), so one `git push` fans out to all
-three. The Codeberg push has previously failed with "Forgejo: Cannot find
-repository" — check each push's result rather than assuming all three succeed.
+`origin` has one fetch URL (GitHub) and four push URLs (GitHub, GitLab,
+Codeberg, and Codefloe, all `skills-on-ai/skills-on-ai`), so one `git push`
+fans out to all four, in that order. The Codeberg push has previously failed
+with "Forgejo: Cannot find repository" (a short-term outage), and a failed
+push stops the ones after it, so Codefloe is then skipped. Check each push's
+result rather than assuming all four succeed, and push any missed mirror
+directly (for example
+`git push git@codefloe.com:skills-on-ai/skills-on-ai.git main:main`).
 
 After the site is published, confirm the deploy: the standalone repo's
 "Deploy to GitHub Pages" workflow must finish with `success`
