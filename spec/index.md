@@ -600,11 +600,10 @@ an explicit ask.
 
 `origin` has one fetch URL (GitHub) and four push URLs (GitHub, GitLab,
 Codeberg, and Codefloe, all `skills-on-ai/skills-on-ai`), so one `git push`
-fans out to all four, in that order. The Codeberg push has previously failed
-with "Forgejo: Cannot find repository" (a short-term outage), and a failed
-push stops the ones after it, so Codefloe is then skipped. Check each push's
-result rather than assuming all four succeed, and push any missed mirror
-directly (for example
+fans out to all four. The Codeberg push has previously failed with "Forgejo:
+Cannot find repository" (a short-term outage), and a mirror has been left
+behind after such a failure. Check each push's result rather than assuming
+all four succeed, and push any missed mirror directly (for example
 `git push git@codefloe.com:skills-on-ai/skills-on-ai.git main:main`).
 
 After the site is published, confirm the deploy: the standalone repo's
