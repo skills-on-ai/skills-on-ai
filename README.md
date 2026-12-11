@@ -139,6 +139,18 @@ and every skill is listed once, in alphabetical order.
 - [inclusive-language](skills/inclusive-language/)
 - [systems-thinking](skills/systems-thinking/)
 
+## Communication Frameworks
+
+- [bottom-line-up-front-communication-framework](skills/bottom-line-up-front-communication-framework/)
+- [now-next-later-communication-framework](skills/now-next-later-communication-framework/)
+- [past-present-future-communication-framework](skills/past-present-future-communication-framework/)
+- [point-reason-example-point-communication-framework](skills/point-reason-example-point-communication-framework/)
+- [problem-solution-benefit-communication-framework](skills/problem-solution-benefit-communication-framework/)
+- [situation-complication-question-answer-communication-framework](skills/situation-complication-question-answer-communication-framework/)
+- [situation-task-action-result-communication-framework](skills/situation-task-action-result-communication-framework/)
+- [the-rule-of-three-communication-framework](skills/the-rule-of-three-communication-framework/)
+- [what-so-what-now-what-communication-framework](skills/what-so-what-now-what-communication-framework/)
+
 ## Consent & end-of-life care
 
 - [medical-advance-directive](skills/medical-advance-directive/)

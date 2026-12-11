@@ -70,6 +70,7 @@ Skills:
 - web-content-accessibility-guidelines
 - {typography,copywriting,microcopy,iconography,mobile-first-design}
 - {giving,getting}-feedback
+- {point-reason-example-point,situation-task-action-result,what-so-what-now-what,bottom-line-up-front,the-rule-of-three,situation-complication-question-answer,problem-solution-benefit,past-present-future,now-next-later}-communication-framework
 - {joint-venture,spinoff,spinout,business-development}
 - strategic-{network,platform,flywheel,viral,moat,threshold,scale,leverage,monopoly}-effects
 - {business-model-canvas,venture-capital,angel-investor,business-model-innovation,market-expansion,product-line-extension}

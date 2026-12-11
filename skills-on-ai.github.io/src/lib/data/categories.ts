@@ -18,6 +18,7 @@ export const categories: Category[] = [
 	{ slug: "citations", title: "Citations" },
 	{ slug: "clinical-workforce", title: "Clinical workforce" },
 	{ slug: "communication-thinking", title: "Communication & thinking" },
+	{ slug: "communication-frameworks", title: "Communication Frameworks" },
 	{ slug: "consent-end-of-life-care", title: "Consent & end-of-life care" },
 	{ slug: "creative-thinking", title: "Creative thinking" },
 	{ slug: "decision-making", title: "Decision making" },
