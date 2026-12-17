@@ -41,6 +41,7 @@ export const categories: Category[] = [
 	{ slug: "legal-skills", title: "Legal skills" },
 	{ slug: "legal-contracts", title: "Legal › Contracts" },
 	{ slug: "lily-design-system", title: "Lily Design System" },
+	{ slug: "lily-design-system-ui-framework-conversion", title: "Lily Design System › UI Framework Conversion" },
 	{ slug: "management-disciplines", title: "Management disciplines" },
 	{ slug: "marketing-content", title: "Marketing & content" },
 	{ slug: "medical-communication", title: "Medical › Communication" },

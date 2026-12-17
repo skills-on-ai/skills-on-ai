@@ -2,7 +2,7 @@
  "name": "Skills on AI",
  "url": "https://skills-on-ai.org/",
  "repository": "https://github.com/skills-on-ai/skills-on-ai",
- "skillCount": 1470,
+ "skillCount": 1497,
  "categories": [
   {
    "title": "Accessibility & inclusion",
@@ -3539,6 +3539,186 @@
    ]
   },
   {
+   "title": "Lily Design System › UI Framework Conversion",
+   "skills": [
+    {
+     "name": "ui-framework-from-angular-material-into-lily",
+     "title": "UI Framework From Angular Material Into Lily",
+     "description": "Use when replacing Angular Material components (@angular/material, mat- elements and directives, MatDialog, MatSnackBar, mat-form-field, mat-table) or Angular CDK behavior with Lily Design System Angular components, or reviewing a partial conversion for behavior, accessibility, forms, and styling parity. Differs from [[ui-framework-from-material-ui-into-lily]], which covers the React MUI library, because Angular Material relies on injectable services, directives, the CDK overlay, and Angular forms. Use [[lily-design-system-angular]] for the target binding and [[angular-programming]] for general Angular work.",
+     "page": "https://skills-on-ai.org/skills/ui-framework-from-angular-material-into-lily/",
+     "raw": "https://skills-on-ai.org/skills/ui-framework-from-angular-material-into-lily/SKILL.md"
+    },
+    {
+     "name": "ui-framework-from-ant-design-into-lily",
+     "title": "UI Framework From Ant Design Into Lily",
+     "description": "Use when replacing Ant Design (antd) components, ConfigProvider theming, design tokens, Form validation, or imperative message, notification, and Modal APIs with Lily Design System in a React app, or reviewing such a conversion for behavior, accessibility, form data, and appearance. Distinct from [[ui-framework-from-material-ui-into-lily]], [[ui-framework-from-chakra-ui-into-lily]], and [[ui-framework-from-mantine-into-lily]] (other styled React kits) and [[ui-framework-from-base-ui-into-lily]] (unstyled primitives); this one covers moving Ant's built-in validation, data handling, and default locale text into application code. Use [[lily-design-system-react]] for the target binding.",
+     "page": "https://skills-on-ai.org/skills/ui-framework-from-ant-design-into-lily/",
+     "raw": "https://skills-on-ai.org/skills/ui-framework-from-ant-design-into-lily/SKILL.md"
+    },
+    {
+     "name": "ui-framework-from-ark-ui-into-lily",
+     "title": "UI Framework From Ark UI Into Lily",
+     "description": "Use when replacing Ark UI components (React, Vue, Svelte, or Solid, built on Zag.js state machines) or direct Zag.js machines with Lily Design System, or reviewing a partial conversion for behavior, forms, accessibility, and styling. Keeps the host framework. Differs from [[ui-framework-from-base-ui-into-lily]] (React-only primitives) and [[ui-framework-from-skeleton-into-lily]] (Zag.js plus Tailwind presets); use [[lily-design-system-react]], [[lily-design-system-vue]], or [[lily-design-system-svelte]] for the target binding.",
+     "page": "https://skills-on-ai.org/skills/ui-framework-from-ark-ui-into-lily/",
+     "raw": "https://skills-on-ai.org/skills/ui-framework-from-ark-ui-into-lily/SKILL.md"
+    },
+    {
+     "name": "ui-framework-from-base-ui-into-lily",
+     "title": "UI Framework From Base UI Into Lily",
+     "description": "Use when replacing Base UI primitives, compound components, or local wrappers with Lily Design System, or reviewing a partial conversion for behavior, accessibility, and styling. Keep the current web framework unless a change is requested. Use [[lily-design-system-react]] or [[lily-design-system-svelte]] for one binding, and [[web-framework-from-react-into-svelte]] for a framework conversion.",
+     "page": "https://skills-on-ai.org/skills/ui-framework-from-base-ui-into-lily/",
+     "raw": "https://skills-on-ai.org/skills/ui-framework-from-base-ui-into-lily/SKILL.md"
+    },
+    {
+     "name": "ui-framework-from-bits-ui-into-lily",
+     "title": "UI Framework From Bits UI Into Lily",
+     "description": "Use when replacing Bits UI components in Svelte 5 (bits-ui, often under shadcn-svelte) with Lily Design System Svelte components, or reviewing such a conversion for behavior, forms, accessibility, and styling. Differs from [[ui-framework-from-melt-ui-into-lily]] (builders rather than components) and [[ui-framework-from-shadcn-ui-into-lily]] (copy-in component wrappers); use [[lily-design-system-svelte]] for the target binding.",
+     "page": "https://skills-on-ai.org/skills/ui-framework-from-bits-ui-into-lily/",
+     "raw": "https://skills-on-ai.org/skills/ui-framework-from-bits-ui-into-lily/SKILL.md"
+    },
+    {
+     "name": "ui-framework-from-bootstrap-into-lily",
+     "title": "UI Framework From Bootstrap Into Lily",
+     "description": "Use when replacing Bootstrap 5 classes, data-bs-* JavaScript plugins, Sass variables, or wrappers such as React-Bootstrap with Lily Design System, or reviewing such a migration for behavior, accessibility, and styling. Unlike [[ui-framework-from-base-ui-into-lily]], the source is a stylesheet plus imperative plugins rather than components; use [[lily-design-system-html]], [[lily-design-system-react]], [[lily-design-system-svelte]], or [[lily-design-system-vue]] for the target binding, and [[ui-framework-from-daisyui-into-lily]] for a Tailwind class library.",
+     "page": "https://skills-on-ai.org/skills/ui-framework-from-bootstrap-into-lily/",
+     "raw": "https://skills-on-ai.org/skills/ui-framework-from-bootstrap-into-lily/SKILL.md"
+    },
+    {
+     "name": "ui-framework-from-carbon-into-lily",
+     "title": "UI Framework From Carbon Into Lily",
+     "description": "Use when replacing IBM Carbon Design System components (@carbon/react, @carbon/web-components, cds- classes, Sass tokens, UI Shell) with Lily Design System headless components, or reviewing a partial Carbon-to-Lily conversion for behavior, accessibility, and styling parity. Differs from [[ui-framework-from-base-ui-into-lily]] because Carbon ships styled components, a Sass token system, and a product shell, so the work splits into behavior, theme, and layout. Use [[lily-design-system-react]] or [[lily-design-system-web-components]] for the target binding.",
+     "page": "https://skills-on-ai.org/skills/ui-framework-from-carbon-into-lily/",
+     "raw": "https://skills-on-ai.org/skills/ui-framework-from-carbon-into-lily/SKILL.md"
+    },
+    {
+     "name": "ui-framework-from-chakra-ui-into-lily",
+     "title": "UI Framework From Chakra UI Into Lily",
+     "description": "Use when replacing Chakra UI (v2 or v3) components, style props, recipes, or a ChakraProvider theme with Lily Design System in a React app, or reviewing such a conversion for behavior, accessibility, form data, and appearance. Distinct from [[ui-framework-from-ark-ui-into-lily]] (the unstyled Ark UI layer that Chakra v3 builds on), [[ui-framework-from-material-ui-into-lily]] and [[ui-framework-from-mantine-into-lily]] (other styled React kits), and [[ui-framework-from-base-ui-into-lily]] (unstyled primitives); this one covers style props, Chakra's two major API generations, and its details-object callbacks. Use [[lily-design-system-react]] for the target binding.",
+     "page": "https://skills-on-ai.org/skills/ui-framework-from-chakra-ui-into-lily/",
+     "raw": "https://skills-on-ai.org/skills/ui-framework-from-chakra-ui-into-lily/SKILL.md"
+    },
+    {
+     "name": "ui-framework-from-daisyui-into-lily",
+     "title": "UI Framework From Daisyui Into Lily",
+     "description": "Use when replacing daisyUI component classes, its Tailwind plugin, CSS-only interaction tricks, or data-theme themes with Lily Design System in any web framework, or reviewing such a migration. daisyUI supplies class names but little behavior, so the work is mostly adding real semantics; see [[ui-framework-from-flowbite-into-lily]] for Tailwind components with JavaScript, [[ui-framework-from-bootstrap-into-lily]] for a non-Tailwind class library, and [[lily-design-system-svelte]], [[lily-design-system-react]], [[lily-design-system-vue]], or [[lily-design-system-html]] for the target binding.",
+     "page": "https://skills-on-ai.org/skills/ui-framework-from-daisyui-into-lily/",
+     "raw": "https://skills-on-ai.org/skills/ui-framework-from-daisyui-into-lily/SKILL.md"
+    },
+    {
+     "name": "ui-framework-from-flowbite-into-lily",
+     "title": "UI Framework From Flowbite Into Lily",
+     "description": "Use when replacing Flowbite Tailwind components, flowbite JavaScript data attributes, flowbite-react, or flowbite-svelte with Lily Design System, or reviewing such a migration for behavior, accessibility, and styling. Flowbite mixes copied Tailwind markup with a script or component layer, so both need replacing; see [[ui-framework-from-daisyui-into-lily]] for a class-only Tailwind library, [[ui-framework-from-base-ui-into-lily]] for headless React primitives, and [[lily-design-system-react]], [[lily-design-system-svelte]], [[lily-design-system-vue]], or [[lily-design-system-html]] for the target binding.",
+     "page": "https://skills-on-ai.org/skills/ui-framework-from-flowbite-into-lily/",
+     "raw": "https://skills-on-ai.org/skills/ui-framework-from-flowbite-into-lily/SKILL.md"
+    },
+    {
+     "name": "ui-framework-from-govuk-frontend-into-lily",
+     "title": "UI Framework From Govuk Frontend Into Lily",
+     "description": "Use when replacing GOV.UK Frontend (govuk-frontend Nunjucks macros, govuk- BEM classes, data-module scripts, and Sass settings) with Lily Design System, or reviewing such a conversion for form behaviour, error handling, and accessibility. Distinct from [[ui-framework-from-nhsuk-frontend-into-lily]] and [[ui-framework-from-ons-design-system-into-lily]], which cover related UK systems, and from [[ui-framework-from-base-ui-into-lily]], which covers React primitives. Use [[lily-design-system-nunjucks]] or [[lily-design-system-html]] for the target binding itself.",
+     "page": "https://skills-on-ai.org/skills/ui-framework-from-govuk-frontend-into-lily/",
+     "raw": "https://skills-on-ai.org/skills/ui-framework-from-govuk-frontend-into-lily/SKILL.md"
+    },
+    {
+     "name": "ui-framework-from-headless-ui-into-lily",
+     "title": "UI Framework From Headless UI Into Lily",
+     "description": "Use when replacing Headless UI by Tailwind Labs (@headlessui/react or @headlessui/vue), its render props, slots, as prop, anchor positioning, Transition components, and data-* state attributes, with Lily Design System components in the same framework, or reviewing such a conversion. Use [[lily-design-system-react]] or [[lily-design-system-vue]] for the target binding, [[ui-framework-from-radix-ui-into-lily]] or [[ui-framework-from-react-aria-into-lily]] for other headless sources, and [[web-framework-from-vue-into-react]] or similar only when the framework itself changes.",
+     "page": "https://skills-on-ai.org/skills/ui-framework-from-headless-ui-into-lily/",
+     "raw": "https://skills-on-ai.org/skills/ui-framework-from-headless-ui-into-lily/SKILL.md"
+    },
+    {
+     "name": "ui-framework-from-mantine-into-lily",
+     "title": "UI Framework From Mantine Into Lily",
+     "description": "Use when replacing Mantine components, MantineProvider theming, the Styles API, style props, or Mantine extensions such as notifications and modals with Lily Design System in a React app, or reviewing such a conversion for behavior, accessibility, form data, and appearance. Distinct from [[ui-framework-from-material-ui-into-lily]] and [[ui-framework-from-chakra-ui-into-lily]] (other styled React kits) and [[ui-framework-from-base-ui-into-lily]] (unstyled primitives); this one covers Mantine's CSS modules and data attributes, its form library, and deciding which framework-neutral Mantine hooks may stay. Use [[lily-design-system-react]] for the target binding.",
+     "page": "https://skills-on-ai.org/skills/ui-framework-from-mantine-into-lily/",
+     "raw": "https://skills-on-ai.org/skills/ui-framework-from-mantine-into-lily/SKILL.md"
+    },
+    {
+     "name": "ui-framework-from-material-ui-into-lily",
+     "title": "UI Framework From Material UI Into Lily",
+     "description": "Use when replacing Material UI (MUI) components, Emotion styling, the sx prop, a createTheme theme, or MUI X grids and pickers with Lily Design System in a React app, or reviewing such a conversion for behavior, accessibility, form data, and appearance. Distinct from [[ui-framework-from-base-ui-into-lily]] (unstyled primitives) and from [[ui-framework-from-chakra-ui-into-lily]] and [[ui-framework-from-mantine-into-lily]] (other styled React kits); this one handles what MUI bundles and Lily omits, such as a styling engine, Material Design visuals, and event signatures with a second value argument. Use [[lily-design-system-react]] for the target binding.",
+     "page": "https://skills-on-ai.org/skills/ui-framework-from-material-ui-into-lily/",
+     "raw": "https://skills-on-ai.org/skills/ui-framework-from-material-ui-into-lily/SKILL.md"
+    },
+    {
+     "name": "ui-framework-from-melt-ui-into-lily",
+     "title": "UI Framework From Melt UI Into Lily",
+     "description": "Use when replacing Melt UI builders in Svelte, either the store-based `@melt-ui/svelte` (createDialog, use:melt) or the Svelte 5 `melt` package (class builders and spread attributes), with Lily Design System Svelte components, or reviewing such a conversion. Differs from [[ui-framework-from-bits-ui-into-lily]] (Bits UI components built on Melt ideas) and [[ui-framework-from-base-ui-into-lily]] (React); use [[lily-design-system-svelte]] for the target binding.",
+     "page": "https://skills-on-ai.org/skills/ui-framework-from-melt-ui-into-lily/",
+     "raw": "https://skills-on-ai.org/skills/ui-framework-from-melt-ui-into-lily/SKILL.md"
+    },
+    {
+     "name": "ui-framework-from-nhsuk-frontend-into-lily",
+     "title": "UI Framework From Nhsuk Frontend Into Lily",
+     "description": "Use when replacing NHS.UK frontend (nhsuk-frontend Nunjucks macros, nhsuk- classes, initAll scripts, and Sass) with Lily Design System, or reviewing such a conversion for clinical content, forms, and accessibility. Distinct from [[ui-framework-from-govuk-frontend-into-lily]], which shares the macro lineage but not the NHS components, and from [[ui-framework-from-base-ui-into-lily]], which covers React primitives. Use [[lily-design-system-nunjucks]] or [[lily-design-system-html]] for the target binding itself.",
+     "page": "https://skills-on-ai.org/skills/ui-framework-from-nhsuk-frontend-into-lily/",
+     "raw": "https://skills-on-ai.org/skills/ui-framework-from-nhsuk-frontend-into-lily/SKILL.md"
+    },
+    {
+     "name": "ui-framework-from-ons-design-system-into-lily",
+     "title": "UI Framework From Ons Design System Into Lily",
+     "description": "Use when replacing the ONS Design System (@ons/design-system ons-prefixed Nunjucks macros, ons- classes, CDN-loaded CSS and JavaScript, and survey patterns such as mutually exclusive answers) with Lily Design System, or reviewing such a conversion for survey data, validation, and accessibility. Distinct from [[ui-framework-from-govuk-frontend-into-lily]] and [[ui-framework-from-nhsuk-frontend-into-lily]], which cover other UK systems with different macro conventions, and from [[ui-framework-from-base-ui-into-lily]]. Use [[lily-design-system-nunjucks]] or [[lily-design-system-html]] for the target binding itself.",
+     "page": "https://skills-on-ai.org/skills/ui-framework-from-ons-design-system-into-lily/",
+     "raw": "https://skills-on-ai.org/skills/ui-framework-from-ons-design-system-into-lily/SKILL.md"
+    },
+    {
+     "name": "ui-framework-from-radix-ui-into-lily",
+     "title": "UI Framework From Radix UI Into Lily",
+     "description": "Use when replacing Radix UI Primitives (the radix-ui package or @radix-ui/react-* packages), their Slot and asChild composition, or local wrappers around them with Lily Design System components, or reviewing such a conversion for behavior, accessibility, form data, and styling. Keep the current web framework unless a change is requested. Use [[ui-framework-from-shadcn-ui-into-lily]] when the Radix parts arrived as shadcn/ui copy-in files, [[ui-framework-from-base-ui-into-lily]] for Base UI, and [[lily-design-system-react]] for the target binding itself.",
+     "page": "https://skills-on-ai.org/skills/ui-framework-from-radix-ui-into-lily/",
+     "raw": "https://skills-on-ai.org/skills/ui-framework-from-radix-ui-into-lily/SKILL.md"
+    },
+    {
+     "name": "ui-framework-from-react-aria-into-lily",
+     "title": "UI Framework From React ARIA Into Lily",
+     "description": "Use when replacing React Aria Components (react-aria-components), React Aria hooks (react-aria with react-stately), or local wrappers built on them with Lily Design System components, or reviewing such a conversion for behavior, accessibility, internationalization, validation, and styling. Covers onPress, isSelected-style props, slots, collections with keys, render-prop class names, and data-* states. Use [[ui-framework-from-base-ui-into-lily]] or [[ui-framework-from-radix-ui-into-lily]] for other headless sources and [[lily-design-system-react]] for the target binding.",
+     "page": "https://skills-on-ai.org/skills/ui-framework-from-react-aria-into-lily/",
+     "raw": "https://skills-on-ai.org/skills/ui-framework-from-react-aria-into-lily/SKILL.md"
+    },
+    {
+     "name": "ui-framework-from-shadcn-ui-into-lily",
+     "title": "UI Framework From Shadcn UI Into Lily",
+     "description": "Use when replacing shadcn/ui copy-in components (files under components/ui built on Radix UI or Base UI, styled with Tailwind CSS, cn, and class-variance-authority) with Lily Design System components and a Lily theme, or reviewing such a conversion. Covers the vendored files, their third-party helpers such as Sonner, vaul, cmdk, and react-hook-form, and the CSS variable theme. Use [[ui-framework-from-radix-ui-into-lily]] or [[ui-framework-from-base-ui-into-lily]] for the underlying primitives without shadcn files, and [[lily-design-system-react]] for the target binding.",
+     "page": "https://skills-on-ai.org/skills/ui-framework-from-shadcn-ui-into-lily/",
+     "raw": "https://skills-on-ai.org/skills/ui-framework-from-shadcn-ui-into-lily/SKILL.md"
+    },
+    {
+     "name": "ui-framework-from-skeleton-into-lily",
+     "title": "UI Framework From Skeleton Into Lily",
+     "description": "Use when replacing Skeleton (`@skeletonlabs/skeleton` Tailwind presets and themes, plus `@skeletonlabs/skeleton-svelte` or `@skeletonlabs/skeleton-react` Zag.js components, or the older Svelte-only v2 stores and AppShell) with Lily Design System, or reviewing such a conversion. Differs from [[ui-framework-from-ark-ui-into-lily]] (unstyled Zag.js components) and [[ui-framework-from-daisyui-into-lily]] (Tailwind classes only); use [[lily-design-system-svelte]] or [[lily-design-system-react]] for the target binding.",
+     "page": "https://skills-on-ai.org/skills/ui-framework-from-skeleton-into-lily/",
+     "raw": "https://skills-on-ai.org/skills/ui-framework-from-skeleton-into-lily/SKILL.md"
+    },
+    {
+     "name": "ui-framework-from-spectrum-into-lily",
+     "title": "UI Framework From Spectrum Into Lily",
+     "description": "Use when replacing Adobe Spectrum implementations (React Spectrum @adobe/react-spectrum or @react-spectrum/s2, Spectrum Web Components sp-*, or Spectrum CSS classes) with Lily Design System headless components, or reviewing a partial conversion for behavior, accessibility, and styling parity. Differs from [[ui-framework-from-react-aria-into-lily]], which covers unstyled React Aria hooks and components, because Spectrum adds a Provider, style props, and Adobe's visual language. Use [[lily-design-system-react]] or [[lily-design-system-web-components]] for the target binding.",
+     "page": "https://skills-on-ai.org/skills/ui-framework-from-spectrum-into-lily/",
+     "raw": "https://skills-on-ai.org/skills/ui-framework-from-spectrum-into-lily/SKILL.md"
+    },
+    {
+     "name": "ui-framework-from-uswds-into-lily",
+     "title": "UI Framework From Uswds Into Lily",
+     "description": "Use when replacing the U.S. Web Design System (@uswds/uswds, usa- BEM classes, utility classes, Sass theme settings, and auto-initialised JavaScript) with Lily Design System, or reviewing such a conversion for forms, required federal site elements, and accessibility. Distinct from [[ui-framework-from-govuk-frontend-into-lily]], which converts a UK macro-based system, and from [[ui-framework-from-base-ui-into-lily]], which covers React primitives. Use [[lily-design-system-html]], [[lily-design-system-react]], or another Lily binding skill for the target itself.",
+     "page": "https://skills-on-ai.org/skills/ui-framework-from-uswds-into-lily/",
+     "raw": "https://skills-on-ai.org/skills/ui-framework-from-uswds-into-lily/SKILL.md"
+    },
+    {
+     "name": "ui-framework-from-vuetify-into-lily",
+     "title": "UI Framework From Vuetify Into Lily",
+     "description": "Use when replacing Vuetify components (v-btn, v-text-field, v-dialog, v-data-table, and other v- components configured by createVuetify) with Lily Design System Vue components, or reviewing a partial conversion for behavior, accessibility, form validation, and styling parity. Differs from [[ui-framework-from-material-ui-into-lily]] and [[ui-framework-from-angular-material-into-lily]], which cover other Material Design libraries, because Vuetify adds a layout system, global defaults, utility classes, and its own validation rules. Use [[lily-design-system-vue]] for the target binding and [[vue-programming]] for general Vue work.",
+     "page": "https://skills-on-ai.org/skills/ui-framework-from-vuetify-into-lily/",
+     "raw": "https://skills-on-ai.org/skills/ui-framework-from-vuetify-into-lily/SKILL.md"
+    },
+    {
+     "name": "ui-framework-from-web-awesome-into-lily",
+     "title": "UI Framework From Web Awesome Into Lily",
+     "description": "Use when replacing Web Awesome or Shoelace web components (wa-* or sl-* tags) with Lily Design System, or reviewing such a migration for behavior, form participation, accessibility, and styling. The source is shadow-DOM custom elements styled through parts, slots, and --wa-* tokens, so the natural target is [[lily-design-system-web-components]], with [[lily-design-system-react]], [[lily-design-system-svelte]], or [[lily-design-system-vue]] when the app has a framework; see [[ui-framework-from-base-ui-into-lily]] for headless React primitives.",
+     "page": "https://skills-on-ai.org/skills/ui-framework-from-web-awesome-into-lily/",
+     "raw": "https://skills-on-ai.org/skills/ui-framework-from-web-awesome-into-lily/SKILL.md"
+    }
+   ]
+  },
+  {
    "title": "Management disciplines",
    "skills": [
     {
@@ -6784,6 +6964,20 @@
      "description": "Use when asked to convert, port, migrate, or rewrite a web UI from Nunjucks into Vue, including components, templates, state, effects, props and events, forms, styling, routing, rendering mode, and tests, while keeping behavior and accessibility the same. Distinct from [[nunjucks-programming]] and [[vue-programming]] (writing in the framework itself), [[web-framework-from-vue-into-nunjucks]] (the reverse direction), [[refactoring]] (restructuring code within one framework), and [[programming-from-javascript-into-typescript]] (converting a language, not a framework).",
      "page": "https://skills-on-ai.org/skills/web-framework-from-nunjucks-into-vue/",
      "raw": "https://skills-on-ai.org/skills/web-framework-from-nunjucks-into-vue/SKILL.md"
+    },
+    {
+     "name": "web-framework-from-react-base-ui-into-svelte-lily",
+     "title": "Web Framework From React Base UI Into Svelte Lily",
+     "description": "Use when planning, implementing, resuming, or reviewing a port from React with Base UI to Svelte with Lily Design System, including SvelteKit routes when present. Use [[web-framework-from-react-into-svelte]] for general framework conversion and [[lily-design-system-svelte]] for Lily package selection alone.",
+     "page": "https://skills-on-ai.org/skills/web-framework-from-react-base-ui-into-svelte-lily/",
+     "raw": "https://skills-on-ai.org/skills/web-framework-from-react-base-ui-into-svelte-lily/SKILL.md"
+    },
+    {
+     "name": "web-framework-from-react-base-ui-into-sveltekit-lily",
+     "title": "Web Framework From React Base UI Into Sveltekit Lily",
+     "description": "Use when migrating, resuming, or reviewing a React application with Base UI in SvelteKit with Lily UI, including file-based routes, rendering, runes, forms, caches, preloading, and deployment. Use [[web-framework-from-react-into-svelte]] for a component conversion and [[lily-design-system-svelte]] for choosing Lily controls in an existing Svelte application.",
+     "page": "https://skills-on-ai.org/skills/web-framework-from-react-base-ui-into-sveltekit-lily/",
+     "raw": "https://skills-on-ai.org/skills/web-framework-from-react-base-ui-into-sveltekit-lily/SKILL.md"
     },
     {
      "name": "web-framework-from-react-into-alpine",

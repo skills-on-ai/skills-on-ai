@@ -1,5 +1,5 @@
 ---
-name: ui-framework-from-base-ui-into-lily-ui
+name: ui-framework-from-base-ui-into-lily
 description: Use when replacing Base UI primitives, compound components, or local wrappers with Lily Design System, or reviewing a partial conversion for behavior, accessibility, and styling. Keep the current web framework unless a change is requested. Use [[lily-design-system-react]] or [[lily-design-system-svelte]] for one binding, and [[web-framework-from-react-into-svelte]] for a framework conversion.
 ---
 

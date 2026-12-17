@@ -1,5 +1,5 @@
 ---
-name: web-framework-from-react-base-ui-into-svelte-lily-ui
+name: web-framework-from-react-base-ui-into-svelte-lily
 description: Use when planning, implementing, resuming, or reviewing a port from React with Base UI to Svelte with Lily Design System, including SvelteKit routes when present. Use [[web-framework-from-react-into-svelte]] for general framework conversion and [[lily-design-system-svelte]] for Lily package selection alone.
 ---
 

@@ -53,6 +53,8 @@ Skills:
 - {c-plus-plus,c,objective-c,swift,kotlin}-programming
 - {svelte,angular,react,vue,blazor,nunjucks,solid,alpine}-programming
 - web-framework-from-{svelte,react,vue,angular,nunjucks,solid,alpine}-into-{svelte,react,vue,angular,nunjucks,solid,alpine} (every ordered pair of two different frameworks)
+- web-framework-from-react-base-ui-into-{svelte,sveltekit}-lily
+- ui-framework-from-{angular-material,ant-design,ark-ui,base-ui,bits-ui,bootstrap,carbon,chakra-ui,daisyui,flowbite,govuk-frontend,headless-ui,mantine,material-ui,melt-ui,nhsuk-frontend,ons-design-system,radix-ui,react-aria,shadcn-ui,skeleton,spectrum,uswds,vuetify,web-awesome}-into-lily
 - programming-from-{rust,go,java,c,cpp,csharp,javascript,typescript,delphi,swift,python,kotlin,elixir,ruby,zig}-into-{rust,go,java,c,cpp,csharp,javascript,typescript,delphi,swift,python,kotlin,elixir,ruby,zig} (every ordered pair of two different languages)
 - task-analysis
 - {cognitive,hierarchical}-task-analysis

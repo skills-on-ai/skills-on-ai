@@ -598,6 +598,34 @@ and every skill is listed once, in alphabetical order.
 - [lily-design-system-vue](skills/lily-design-system-vue/)
 - [lily-design-system-web-components](skills/lily-design-system-web-components/)
 
+### UI Framework Conversion
+
+- [ui-framework-from-angular-material-into-lily](skills/ui-framework-from-angular-material-into-lily/)
+- [ui-framework-from-ant-design-into-lily](skills/ui-framework-from-ant-design-into-lily/)
+- [ui-framework-from-ark-ui-into-lily](skills/ui-framework-from-ark-ui-into-lily/)
+- [ui-framework-from-base-ui-into-lily](skills/ui-framework-from-base-ui-into-lily/)
+- [ui-framework-from-bits-ui-into-lily](skills/ui-framework-from-bits-ui-into-lily/)
+- [ui-framework-from-bootstrap-into-lily](skills/ui-framework-from-bootstrap-into-lily/)
+- [ui-framework-from-carbon-into-lily](skills/ui-framework-from-carbon-into-lily/)
+- [ui-framework-from-chakra-ui-into-lily](skills/ui-framework-from-chakra-ui-into-lily/)
+- [ui-framework-from-daisyui-into-lily](skills/ui-framework-from-daisyui-into-lily/)
+- [ui-framework-from-flowbite-into-lily](skills/ui-framework-from-flowbite-into-lily/)
+- [ui-framework-from-govuk-frontend-into-lily](skills/ui-framework-from-govuk-frontend-into-lily/)
+- [ui-framework-from-headless-ui-into-lily](skills/ui-framework-from-headless-ui-into-lily/)
+- [ui-framework-from-mantine-into-lily](skills/ui-framework-from-mantine-into-lily/)
+- [ui-framework-from-material-ui-into-lily](skills/ui-framework-from-material-ui-into-lily/)
+- [ui-framework-from-melt-ui-into-lily](skills/ui-framework-from-melt-ui-into-lily/)
+- [ui-framework-from-nhsuk-frontend-into-lily](skills/ui-framework-from-nhsuk-frontend-into-lily/)
+- [ui-framework-from-ons-design-system-into-lily](skills/ui-framework-from-ons-design-system-into-lily/)
+- [ui-framework-from-radix-ui-into-lily](skills/ui-framework-from-radix-ui-into-lily/)
+- [ui-framework-from-react-aria-into-lily](skills/ui-framework-from-react-aria-into-lily/)
+- [ui-framework-from-shadcn-ui-into-lily](skills/ui-framework-from-shadcn-ui-into-lily/)
+- [ui-framework-from-skeleton-into-lily](skills/ui-framework-from-skeleton-into-lily/)
+- [ui-framework-from-spectrum-into-lily](skills/ui-framework-from-spectrum-into-lily/)
+- [ui-framework-from-uswds-into-lily](skills/ui-framework-from-uswds-into-lily/)
+- [ui-framework-from-vuetify-into-lily](skills/ui-framework-from-vuetify-into-lily/)
+- [ui-framework-from-web-awesome-into-lily](skills/ui-framework-from-web-awesome-into-lily/)
+
 ## Management disciplines
 
 - [critical-chain](skills/critical-chain/)
@@ -1118,6 +1146,8 @@ and every skill is listed once, in alphabetical order.
 - [web-framework-from-nunjucks-into-solid](skills/web-framework-from-nunjucks-into-solid/)
 - [web-framework-from-nunjucks-into-svelte](skills/web-framework-from-nunjucks-into-svelte/)
 - [web-framework-from-nunjucks-into-vue](skills/web-framework-from-nunjucks-into-vue/)
+- [web-framework-from-react-base-ui-into-svelte-lily](skills/web-framework-from-react-base-ui-into-svelte-lily/)
+- [web-framework-from-react-base-ui-into-sveltekit-lily](skills/web-framework-from-react-base-ui-into-sveltekit-lily/)
 - [web-framework-from-react-into-alpine](skills/web-framework-from-react-into-alpine/)
 - [web-framework-from-react-into-angular](skills/web-framework-from-react-into-angular/)
 - [web-framework-from-react-into-nunjucks](skills/web-framework-from-react-into-nunjucks/)
