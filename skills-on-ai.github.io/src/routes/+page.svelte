@@ -19,18 +19,28 @@
 		categories.map((cat) => [cat.slug, skills.filter((s) => s.category === cat.title)])
 	);
 
-	const searching = $derived(query.trim() !== '');
+	// Match each search term against the slug, title, and description, treating
+	// hyphens, underscores, and spaces alike, so a pasted slug such as
+	// "web-framework-from-react-into-svelte" finds its skill.
+	const normalize = (text: string) => text.toLowerCase().replace(/[-_\s]+/g, ' ').trim();
+
+	const haystacks = new Map(
+		skills.map((s) => [s.slug, normalize(`${s.slug} ${s.title} ${s.description}`)])
+	);
+
+	const terms = $derived(normalize(query).split(' ').filter(Boolean));
+
+	const searching = $derived(terms.length > 0);
 
 	const filtered = $derived(
 		searching
 			? categories
 					.map((cat) => ({
 						...cat,
-						skills: (skillsByCategory.get(cat.slug) ?? []).filter(
-							(s) =>
-								s.title.toLowerCase().includes(query.toLowerCase()) ||
-								s.description.toLowerCase().includes(query.toLowerCase())
-						)
+						skills: (skillsByCategory.get(cat.slug) ?? []).filter((s) => {
+							const haystack = haystacks.get(s.slug) ?? '';
+							return terms.every((term) => haystack.includes(term));
+						})
 					}))
 					.filter((cat) => cat.skills.length > 0)
 			: categories.map((cat) => ({ ...cat, skills: skillsByCategory.get(cat.slug) ?? [] }))
