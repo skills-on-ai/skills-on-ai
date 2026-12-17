@@ -53,9 +53,8 @@ in [catalog](../catalog/index.md).
   than the bar allows (pnpm 12 ignores `pnpm.overrides` in `package.json`).
   Remove the override once the bar's own range includes it.
 - **Search:** the header search picker navigates to `/?<terms>`; the home page
-  reads those terms into its filter. A skill matches when every term appears
-  in its slug, title, or description, case-insensitively, with hyphens,
-  underscores, and spaces treated alike (so a pasted skill name matches).
+  reads those terms into its filter. Matching rules are in
+  [search](../search/index.md).
 - **Machine-readable routes:** `/skills/<name>/SKILL.md` (raw skill),
   `/sitemap.xml`, `/robots.txt`, `/llms.txt`, and `/llms.json`.
 - **Accessibility:** target WCAG 2.2 AA or better; every control has an
@@ -81,6 +80,7 @@ prints `prerender_http_error` warnings and continues
 ## Related topics
 
 - [catalog](../catalog/index.md)
+- [search](../search/index.md)
 - [monorepo-github-pages](../monorepo-github-pages/index.md)
 
 ## Sources

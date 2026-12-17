@@ -579,6 +579,7 @@ Topics:
 - [skill-format](skill-format/index.md) — what a `SKILL.md` file must contain.
 - [catalog](catalog/index.md) — categories, the README, and generated files.
 - [site](site/index.md) — the SvelteKit site's stack, tooling, and deploy.
+- [search](search/index.md) — how site search matches skills.
 - [agent-files](agent-files/index.md) — `AGENTS.md`, `CLAUDE.md`, and `llms.*`.
 - [monorepo-github-pages](monorepo-github-pages/index.md) — publishing the site.
 - [serial-comma](serial-comma/index.md) — prose style.
